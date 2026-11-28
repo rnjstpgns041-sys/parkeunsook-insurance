@@ -1003,11 +1003,51 @@ coverage-ends-at-80-next | 80세 만기 보험 끝나면 그 뒤엔 어떻게 �
 care-insurance-in-fifties | 50대인데 간병보험 지금 준비해야 할까
 first-insurance-in-fifties | 50대에 보험 처음 들어도 늦지 않을까
 pension-or-protection-first | 은퇴 준비, 연금과 보장보험 중 뭐가 먼저일까
+correctional-officer-insurance | 교도관 보험, 수용자 폭행 부상과 공무상 재해
+potter-craft-studio-insurance | 도예가·공방 운영자 보험, 가마 화상과 수강생 사고
+journalist-insurance | 취재기자 보험, 현장 취재 중 부상과 고지
+pro-athlete-insurance | 운동선수 보험, 경기 중 부상과 가입 제한
+drone-pilot-insurance | 드론 조종사 보험, 방제·촬영 중 사고와 배상
 colon-polyp | 대장 용종 제거, 수술비 특약으로 보장될까
 prostate-cancer | 전립선암은 일반암일까, 소액암일까
 aortic-disease | 대동맥 질환, 심장 진단비로 보장될까
 arrhythmia | 부정맥 진단과 보험 보장 확인 포인트
 diabetes-complications | 당뇨 합병증, 대비할 수 있는 보장 정리
+cervical-conization-recommended | 자궁경부 원추절제술 권유받았을 때 보험 확인
+pelvic-prolapse-surgery-recommended | 자궁탈출증 수술 권유받았을 때 보험 확인
+hemifacial-spasm-surgery-recommended | 안면경련 수술 권유받았을 때 보험 확인
+ankle-ligament-surgery-recommended | 발목 인대 수술 권유받았을 때 보험 확인
+knee-stem-cell-recommended | 무릎 줄기세포 치료 권유받았을 때 보험 확인
+silson-otitis-externa | 외이도염 실비 청구, 귀 염증 치료비
+silson-cat-scratch | 고양이에게 물리거나 할퀴었을 때 실비
+silson-neck-lymph-node | 목 림프절 부었을 때 실비, 검사비까지
+silson-pelvic-inflammatory | 골반염 진단받았을 때 실비 청구
+silson-elbow-bursitis | 팔꿈치 점액낭염 실비 청구, 물혹 치료
+soldier-injured-during-service | 군대에서 다쳤을 때 보험, 현역병이 볼 것
+after-discharge-military-record-join | 전역 후 보험 가입, 군 진료 기록 고지할까
+college-mt-club-injury | 대학 MT·동아리 활동 중 다쳤을 때 보험
+internship-practicum-injury | 현장실습·인턴 중 다쳤을 때 보험과 산재
+part-timer-damaged-customer-item | 알바하다 손님 물건 망가뜨렸을 때 보험
+basal-cell-carcinoma-diagnosed | 기저세포암 진단받았을 때 보험 확인
+cholesteatoma-diagnosed | 진주종 진단받았을 때 보험 확인
+vocal-cord-nodule-diagnosed | 성대결절 진단받았을 때 보험 확인
+pemphigus-diagnosed | 천포창 진단받았을 때 보험 확인
+keratoconus-diagnosed | 원추각막 진단받았을 때 보험 확인
+sfts-tick-virus-diagnosed | SFTS 진단받았을 때 보험 확인, 진드기 감염
+dengue-fever-after-travel | 뎅기열 진단받았을 때 보험, 여행 후 귀국 치료
+hepatitis-a-diagnosed | A형간염 진단받았을 때 보험 청구 정리
+vibrio-sepsis-diagnosed | 비브리오패혈증 진단받았을 때 보험 확인
+malaria-diagnosed-claim | 말라리아 진단받았을 때 보험 청구 정리
+adult-dental-insurance-need | 성인도 치아보험 꼭 필요할까
+dementia-insurance-need | 치매보험 꼭 들어야 할까
+surgery-rider-need-with-silson | 실비 있는데 수술비 특약도 필요할까
+disease-disability-rider-need | 질병후유장해 특약 꼭 필요할까
+pet-insurance-need | 펫보험 꼭 들어야 할까
+disability-grade-abolished-policy | 장애등급제 폐지, 예전 보험 약관은 어떻게 볼까
+caregiver-own-insurance | 가족 돌보는 보호자, 내 보험은 무엇부터 볼까
+disability-insurance-refusal | 장애가 있다고 보험 거절되면 차별인가요
+disability-dedicated-insurance | 장애인 전용 보험, 따로 가입해야 하나요
+disabled-adult-child-policy | 발달장애 자녀 성인 되면 보험은 누가 관리할까
 liver-disease | 간질환 보장, 어떤 특약을 봐야 할까
 appendicitis | 맹장 수술, 보험금 받을 수 있는 항목
 ligament-injury | 인대 손상·염좌, 보험으로 보장되는 것
