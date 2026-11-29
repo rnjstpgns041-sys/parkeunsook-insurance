@@ -1048,11 +1048,51 @@ caregiver-own-insurance | 가족 돌보는 보호자, 내 보험은 무엇부터
 disability-insurance-refusal | 장애가 있다고 보험 거절되면 차별인가요
 disability-dedicated-insurance | 장애인 전용 보험, 따로 가입해야 하나요
 disabled-adult-child-policy | 발달장애 자녀 성인 되면 보험은 누가 관리할까
+infant-hemangioma-diagnosed | 영아 혈관종 진단받은 아기, 보험 확인
+hypospadias-surgery-baby | 요도하열 수술 앞둔 아기, 보험 확인
+cleft-lip-palate-baby | 구순구개열 아기, 단계별 수술과 보험
+retinopathy-of-prematurity | 미숙아 망막증 진단, 치료와 보험 확인
+infant-hip-dysplasia | 아기 고관절 이형성증 진단, 보험 확인
+thyroid-eye-disease-diagnosed | 갑상선안병증 진단받았을 때 보험 확인
+parotid-tumor-diagnosed | 이하선 종양 진단받았을 때 보험 확인
+retinal-vein-occlusion-diagnosed | 망막정맥폐쇄 진단받았을 때 보험 확인
+optic-neuritis-diagnosed | 시신경염 진단받았을 때 보험 확인
+myasthenia-gravis-diagnosed | 중증근무력증 진단받았을 때 보험 확인
+ptsd-after-accident-insurance | 사고 후 PTSD 진단, 보험 청구와 고지
+ocd-treatment-insurance | 강박장애 치료 중 실비와 보험 가입
+eating-disorder-treatment-insurance | 섭식장애 치료 실비, 입원 전 확인할 것
+counseling-center-silson | 심리상담센터 비용 실비 될까
+adjustment-disorder-leave-insurance | 적응장애 진단받고 휴직할 때 보험 확인
 liver-disease | 간질환 보장, 어떤 특약을 봐야 할까
 appendicitis | 맹장 수술, 보험금 받을 수 있는 항목
 ligament-injury | 인대 손상·염좌, 보험으로 보장되는 것
 insurance-payout-tax | 보험금에도 세금이 붙을까
 insured-vs-holder | 계약자와 피보험자가 다를 때 알아둘 점
+battery-charging-fire | 보조배터리·킥보드 충전 중 불났을 때 보험
+campfire-burned-neighbor-tent | 캠핑장 불씨로 옆 텐트 태웠을 때 보험
+borrowed-item-broken | 빌린 물건 망가뜨렸을 때 보험 될까
+shopping-cart-scratched-car | 마트 카트로 남의 차 긁었을 때 보험
+sports-injured-other-player | 운동하다 상대를 다치게 했을 때 보험
+silson-wrist-fracture | 손목 골절 실비 청구, 깁스부터 수술까지
+silson-patellar-dislocation | 무릎뼈 빠졌을 때 실비 청구, 슬개골 탈구
+silson-nail-injury | 손톱 빠졌을 때 실비 청구, 손톱 밑 피멍까지
+silson-neck-strain | 목에 담 걸렸을 때 실비 청구, 치료별 정리
+silson-tonsillitis | 급성 편도염 실비 청구, 수액·입원까지
+pickleball-injury | 피클볼 치다 다쳤을 때 보험 확인
+table-tennis-injury | 탁구 치다 다쳤을 때 보험 청구
+triathlon-insurance | 철인3종 대회 나가기 전 보험 확인
+rec-baseball-injury | 사회인야구 하다 다쳤을 때 보험
+mtb-trail-crash | 산악자전거 타다 넘어졌을 때 보험
+car-self-injury-vs-auto-injury | 자기신체사고와 자동차상해 차이는 뭔가요
+bodily-liability-one-vs-two | 대인배상1과 대인배상2 차이가 뭐예요
+special-copay-vs-ceiling | 산정특례와 본인부담상한제 차이는
+copay-vs-deductible | 본인부담금과 자기부담금 차이가 뭐예요
+confirmed-vs-suspected-diagnosis | 확진과 의증 차이, 보험금 달라지나요
+parents-move-in-together | 부모님과 같이 살게 되면 보험은 어떻게 하나
+silver-town-move-in | 실버타운 입주하면 보험 다시 봐야 할까
+shared-house-insurance | 셰어하우스 살게 되면 보험 필요할까
+weekend-couple-two-homes | 주말부부라 집이 두 곳이면 보험은
+retiree-volunteer-insurance | 은퇴 후 봉사활동 시작하면 보험은
 coverage-analysis-how | 내 보험 한눈에 보는 법, 가입내역 조회와 보장 분석
 fetal-insurance-timing | 태아보험, 언제 가입하고 무엇을 볼까
 child-insurance-maturity | 어린이보험 만기와 보장 구성 고르는 법
