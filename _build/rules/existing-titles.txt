@@ -1148,11 +1148,51 @@ thirties-parents-or-mine-first | 30대, 부모님 보험과 내 보험 뭐가 �
 single-thirties-beneficiary | 30대 미혼, 보험 수익자는 누구로 둘까
 thirties-coverage-inflation | 30대에 든 진단비, 나중엔 부족해질까
 thirties-dollar-insurance | 30대에 달러보험 들어도 괜찮을까
+oral-leukoplakia-diagnosed | 구강 백반증 진단받았을 때 보험 확인
+oral-lichen-planus-diagnosed | 구강 편평태선 진단받았을 때 보험
+jaw-cyst-diagnosed | 턱뼈 낭종 진단받았을 때 보험 확인
+jaw-fracture-diagnosed | 턱뼈 골절 진단받았을 때 보험 확인
+jaw-osteonecrosis-diagnosed | 턱뼈 괴사 진단받았을 때 보험 확인
+thumb-arthritis-surgery-recommended | 엄지 기저관절염 수술 권유받았을 때
+knee-osteotomy-recommended | 휜다리 교정술 권유받았을 때 보험 확인
+cubital-tunnel-surgery-recommended | 팔꿈치 척골신경 수술 권유받았을 때
+hip-arthroscopy-recommended | 고관절 관절경 수술 권유받았을 때
+ankle-cartilage-surgery-recommended | 발목 연골 수술 권유받았을 때 보험 확인
+co-poisoning-heater | 일산화탄소 중독 치료받았을 때 보험
+heavy-snow-roof-collapse | 폭설로 지붕·비닐하우스 무너졌을 때
+falling-icicle-snow-injury | 고드름·지붕 눈이 떨어져 다쳤을 때
+electric-heater-house-fire | 전기난로 켜두다 집에 불났을 때 보험
+flu-trip-cancellation | 독감으로 여행 취소했을 때 보험 확인
+silson-kids-laceration-stitches | 아이 얼굴 찢어져 꿰맸을 때 실비 청구
+silson-kids-tic-disorder | 아이 틱장애 진단, 치료비 실비 될까
+silson-kids-nebulizer | 아이 네뷸라이저 치료, 실비 청구 정리
+silson-kids-molluscum | 아이 물사마귀 제거, 실비 청구 될까
+silson-kids-myopia-dreamlens | 아이 근시 드림렌즈 권유받았을 때 실비
+senior-job-program-injury | 노인일자리 하다 다쳤을 때 보험
+forest-fire-watcher-insurance | 산불감시원 보험, 산길 낙상과 산재
+school-security-officer-insurance | 학교보안관 보험, 위촉직인지 먼저 확인
+parking-attendant-insurance | 주차관리원 보험, 차량 사고와 직업 고지
+subway-courier-insurance | 지하철 택배원 보험, 계단 낙상과 파손 배상
+senior-driver-insurance-70s | 70대 부모님 운전자보험 가입, 가능할까
+senior-travel-insurance-visit-children | 고령 부모님 해외 자녀집 방문, 여행자보험
+parents-signup-family-present | 70대 부모님 보험 가입, 자녀가 함께할까
+parents-limited-mobility-care-insurance | 거동 불편해진 부모님 간병보험, 지금 될까
+parents-nursing-home-entry-policies | 요양원 입소 앞둔 부모님 보험 정리
+polyp-removed-join-timing | 용종 제거하고 바로 보험 가입해도 될까
+skip-checkup-disclosure | 검진 안 받으면 고지할 것도 없나요
+checkup-result-after-contract | 가입한 뒤에 검진 결과가 나오면 어떻게 되나요
+hospital-visit-during-underwriting | 보험 심사 중에 병원 가도 되나요
+checkup-right-after-joining | 보험 가입하자마자 건강검진 받아도 될까
 family-policy-review | 가족 보험을 한 번에 정리하는 방법
 reduce-coverage-order | 보험료를 줄여야 할 때, 보장을 줄이는 순서
 remodel-mistakes | 보험 리모델링에서 흔히 하는 실수
 overlap-check | 중복된 보장, 스스로 찾는 법
 compare-proposals | 보험 설계서 비교할 때 볼 항목
+variable-loss-cancel | 변액보험 손실 중인데 해지할까
+savings-early-cancel-tax | 저축보험 10년 전에 해지하면 세금 내나요
+cancel-after-past-payout | 보험 해지하면 받은 보험금 돌려줘야 하나요
+keep-for-maturity-refund | 만기환급금 받으려고 보험 유지해야 할까
+reserve-premium-reduce | 적립보험료 줄이면 보험료 낮아지나요
 military-child | 자녀가 군대 갈 때 확인할 보험 점검
 remarried-family | 재혼 가정 보험, 수익자부터 다시 보기
 parents-claim-help | 부모님 보험금, 자녀가 대신 청구하기
