@@ -1,6 +1,6 @@
 # 박은숙 보험상담
 
-> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 1575가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
+> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 1615가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
 
 - 운영자: 박은숙 (보험설계사)
 - 상담: 무료 전화 상담, 가입 권유 없음, 전화 010-6378-6964
@@ -224,6 +224,11 @@
 - [아이 네뷸라이저 치료, 실비 청구 정리](https://parkeunsook-insurance.netlify.app/guide/silson-kids-nebulizer.html): 기관지염이나 천식으로 아이가 병원에서 네뷸라이저 흡입치료를 받았을 때 실비 청구 방법과 가정용 기기 구입비, 흡입약 약값을 어떻게 구분하는지 정리했습니다.
 - [아이 물사마귀 제거, 실비 청구 될까](https://parkeunsook-insurance.netlify.app/guide/silson-kids-molluscum.html): 아이 몸에 물사마귀(전염성 연속종)가 번져 피부과에서 제거했을 때 실비 청구 방법, 반복 방문 시 통원 계산, 비급여 시술 항목 확인할 점을 정리했습니다.
 - [아이 근시 드림렌즈 권유받았을 때 실비](https://parkeunsook-insurance.netlify.app/guide/silson-kids-myopia-dreamlens.html): 아이 근시로 안과에서 드림렌즈나 근시 억제 안약을 권유받았을 때 실비로 되는 것과 어려운 것, 검사비와 렌즈 비용 구분, 결제 전 확인할 점을 정리했습니다.
+- [퇴원약 실비 청구, 입원비에 들어갈까](https://parkeunsook-insurance.netlify.app/guide/silson-discharge-medication.html): 퇴원할 때 받은 퇴원약 실비 청구가 입원으로 되는지 통원으로 되는지, 원내 조제와 원외 처방의 차이, 영수증에서 확인할 점과 자주 하는 실수를 정리했습니다.
+- [입원 중 중간정산 실비 청구하는 법](https://parkeunsook-insurance.netlify.app/guide/silson-interim-hospital-bill.html): 입원 중 중간정산 영수증으로 실비를 먼저 청구할 때 순서, 기간이 겹치지 않게 서류를 나누는 법, 자기부담금 계산과 퇴원 후 최종 청구 때 자주 하는 실수를 정리했습니다.
+- [입원 중 다른 병원 진료 실비, 입원일까](https://parkeunsook-insurance.netlify.app/guide/silson-outpatient-visit-during-stay.html): 입원 중 다른 병원 외래 진료를 다녀왔을 때 실비가 입원으로 처리되는지 통원으로 처리되는지, 병원 간 의뢰 절차와 서류, 자주 하는 실수를 보험설계사가 정리했습니다.
+- [입원 중 기저귀·물품비 실비 될까](https://parkeunsook-insurance.netlify.app/guide/silson-inpatient-supplies.html): 입원 중 기저귀, 위생용품, 환자복, 보호자 침대 같은 물품비가 실비가 되는지, 진료비와 생활비의 구분 기준, 영수증에서 확인할 점과 흔한 실수를 정리했습니다.
+- [수술 전 검사비 실비, 입원비와 따로일까](https://parkeunsook-insurance.netlify.app/guide/silson-pre-surgery-tests.html): 수술 전 검사비 실비 청구가 입원으로 되는지 통원으로 되는지, 입원 전에 외래에서 받은 검사와 서류 준비, 공제금액이 달라지는 이유와 자주 하는 실수를 정리했습니다.
 
 ## 진단비 · 특약
 
@@ -1004,6 +1009,21 @@
 - [70대 부모님 보험 가입, 자녀가 함께할까](https://parkeunsook-insurance.netlify.app/guide/parents-signup-family-present.html): 70대 부모님이 보험에 가입하실 때 자녀가 함께해야 하는지, 고령자 가입 시 설명과 확인 절차, 청약서와 해피콜에서 볼 점, 가입 후 취소 방법까지 정리했습니다.
 - [거동 불편해진 부모님 간병보험, 지금 될까](https://parkeunsook-insurance.netlify.app/guide/parents-limited-mobility-care-insurance.html): 거동이 불편해지신 부모님 간병보험을 지금 가입할 수 있는지, 고지 질문과 장기요양등급 신청 시점, 기존 보험의 간병 담보 확인까지 서두르기 전에 볼 점을 정리했습니다.
 - [요양원 입소 앞둔 부모님 보험 정리](https://parkeunsook-insurance.netlify.app/guide/parents-nursing-home-entry-policies.html): 요양원 입소를 앞둔 부모님 보험을 해지할지 유지할지, 실손과 간병 담보 확인, 장기요양등급 연계 보장과 보험료 납입 관리까지 입소 전 점검할 점을 정리했습니다.
+- [외국인 근로자 일하다 다쳤을 때 보험](https://parkeunsook-insurance.netlify.app/guide/foreign-worker-injured-at-work.html): 외국인 근로자가 일하다 다쳤을 때 산재 신청과 개인 상해보험, 실손 청구를 어떤 순서로 확인할지, 체류 자격 걱정과 흔한 실수까지 보험설계사가 정리했습니다.
+- [초청한 외국인 부모님이 아프실 때](https://parkeunsook-insurance.netlify.app/guide/visiting-foreign-parents-sick.html): 한국에 초청한 외국인 부모님이 머무는 중 아프실 때 건강보험 적용 여부와 여행자보험 확인, 병원비 정리와 흔한 실수를 보험설계사가 차분히 정리했습니다.
+- [건강보험 적용 전 외국인 배우자 병원비](https://parkeunsook-insurance.netlify.app/guide/foreign-spouse-no-nhis-silson.html): 외국인 배우자가 국민건강보험 적용 전에 병원에 다녀왔을 때 실손 청구가 되는지, 보상 방식이 어떻게 달라지는지, 확인할 서류와 흔한 실수를 정리했습니다.
+- [결혼이민자 보험 청구, 한국어 서류 막힐 때](https://parkeunsook-insurance.netlify.app/guide/marriage-migrant-claim-korean-docs.html): 결혼이민자가 보험금을 청구하려는데 한국어 서류와 안내문이 어려울 때 무엇부터 확인하고 어떤 도움을 받을지, 흔한 실수와 준비물을 차근차근 정리했습니다.
+- [외국인 배우자 본국 병력으로 보험금 거절될 때](https://parkeunsook-insurance.netlify.app/guide/foreign-spouse-claim-denied-past-illness.html): 외국인 배우자의 보험금이 본국 진료 이력이나 고지 의무 위반을 이유로 거절되었을 때 확인할 통지서 내용과 서류, 흔한 실수, 도움받을 곳을 정리했습니다.
+- [웹툰 작가 보험, 손목·허리와 마감 과로](https://parkeunsook-insurance.netlify.app/guide/webtoon-artist-insurance.html): 웹툰 작가 보험을 점검할 때 손목·허리 같은 근골격계 질환 보장, 실손 청구, 프리랜서 소득 공백 대비와 가입 시 직업 고지까지 보험설계사가 정리했습니다.
+- [프리랜서 개발자 보험, 거북목·눈과 공백](https://parkeunsook-insurance.netlify.app/guide/freelance-developer-insurance.html): 프리랜서 개발자 보험을 점검할 때 거북목·손목·눈 질환 실손 청구, 프로젝트가 끊길 때의 소득 공백, 직장 단체보험 해지 후 공백까지 보험설계사가 정리했습니다.
+- [사진작가 보험, 촬영 중 사고와 배상](https://parkeunsook-insurance.netlify.app/guide/photographer-insurance.html): 사진작가 보험을 점검할 때 촬영 중 넘어지거나 다친 경우의 상해 보장, 조명·장비로 남을 다치게 했을 때의 배상책임, 직업 고지까지 보험설계사가 정리했습니다.
+- [성우·가수 보험, 목 질환과 활동 공백](https://parkeunsook-insurance.netlify.app/guide/voice-actor-singer-insurance.html): 성우·보컬리스트·가수가 보험을 점검할 때 성대 질환 치료의 실손 처리, 목을 쓰지 못하는 기간의 소득 공백, 가입 시 진료 이력 고지까지 보험설계사가 정리했습니다.
+- [번역가·통역사 보험, 눈·손목과 출장](https://parkeunsook-insurance.netlify.app/guide/translator-interpreter-insurance.html): 번역가·통역사가 보험을 점검할 때 장시간 작업으로 생기는 눈·손목 질환 실손 청구, 해외 출장 통역 중 사고 대비, 프리랜서 소득 공백까지 보험설계사가 정리했습니다.
+- [기숙사에서 아이가 다쳤을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/boarding-school-dorm-injury.html): 기숙사 생활 중 아이가 다쳤을 때 학교안전공제 대상인지, 실손과 어린이보험에서 확인할 담보, 사감 보고와 서류 준비, 룸메이트가 얽힌 사고의 처리 순서를 정리했습니다.
+- [학교 급식 먹고 아이가 식중독 걸렸을 때](https://parkeunsook-insurance.netlify.app/guide/school-lunch-food-poisoning.html): 학교 급식 후 아이가 식중독 증상을 보일 때 먼저 할 일, 학교안전공제와 실손·어린이보험 확인 순서, 집단 발생 시 기록 남기는 법과 서두르면 안 되는 점을 정리했습니다.
+- [등하굣길 아이가 교통사고 났을 때 보험](https://parkeunsook-insurance.netlify.app/guide/school-commute-traffic-accident.html): 등하굣길에 아이가 차에 치이거나 자전거·킥보드에 다쳤을 때 상대 보험, 학교안전공제, 내 아이 보험을 확인하는 순서와 합의 전 주의할 점을 차분히 정리했습니다.
+- [학교폭력 후 아이 심리치료비, 보험 될까](https://parkeunsook-insurance.netlify.app/guide/school-violence-counseling-cost.html): 학교폭력 피해 뒤 아이가 정신건강의학과 진료나 심리상담을 받을 때 실손 청구 가능성, 학교안전공제와 가해 측 배상의 관계, 기록을 남기는 방법과 주의점을 정리했습니다.
+- [과학실험 시간에 아이가 화상 입었을 때](https://parkeunsook-insurance.netlify.app/guide/school-science-lab-burn.html): 학교 과학실험이나 실습 수업 중 아이가 화상을 입었을 때 학교안전공제 신청, 실손과 화상 담보 확인, 흉터 치료 청구에서 헷갈리는 점과 미리 챙길 서류를 정리했습니다.
 
 ## 상품별 가이드
 
@@ -1404,6 +1424,16 @@
 - [고드름·지붕 눈이 떨어져 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/falling-icicle-snow-injury.html): 건물에서 떨어진 고드름이나 지붕 눈에 맞아 다치거나 차가 부서졌을 때 내 실비와 상해 담보, 건물 관리자 배상책임, 자동차보험을 확인하는 순서를 정리했습니다.
 - [전기난로 켜두다 집에 불났을 때 보험](https://parkeunsook-insurance.netlify.app/guide/electric-heater-house-fire.html): 전기난로나 온열기를 켜두다 집에 불이 났을 때 내 화재보험, 세입자 배상, 이웃 피해 배상책임, 화상 치료까지 확인할 순서와 흔한 실수를 정리했습니다.
 - [독감으로 여행 취소했을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/flu-trip-cancellation.html): 연말 여행을 앞두고 독감에 걸려 여행을 취소하거나 여행지에서 앓게 되었을 때 여행자보험 취소 담보, 해외 의료비, 실손 청구를 확인하는 순서를 정리했습니다.
+- [아나필락시스로 응급실 갔을 때 보험](https://parkeunsook-insurance.netlify.app/guide/anaphylaxis-er-claim.html): 아나필락시스로 응급실에 다녀왔다면 실손 청구와 진단비·입원 특약을 어떻게 확인해야 하는지, 원인이 불분명할 때 챙길 기록과 자주 하는 실수를 정리했습니다.
+- [조영제 부작용 생겼을 때 보험 청구](https://parkeunsook-insurance.netlify.app/guide/contrast-media-reaction.html): CT나 MRI 촬영 중 조영제 부작용으로 추가 치료를 받았다면 실손 청구, 병원 책임 문제, 다음 검사 때 알릴 기록까지 무엇을 먼저 확인할지 정리했습니다.
+- [스티븐스존슨 증후군 입원, 보험 확인할 것](https://parkeunsook-insurance.netlify.app/guide/sjs-drug-reaction-admission.html): 약물 부작용으로 스티븐스존슨 증후군 진단을 받고 입원했다면 실손과 입원 특약, 의약품 부작용 피해구제, 눈·피부 후유증 대비까지 차례로 정리했습니다.
+- [혈관부종으로 얼굴이 부었을 때 보험](https://parkeunsook-insurance.netlify.app/guide/angioedema-face-swelling.html): 갑자기 입술이나 눈이 붓는 혈관부종으로 응급실이나 병원 치료를 받았다면 실손 청구, 반복될 때의 검사비, 복용 중인 약과 관련해 확인할 점을 정리했습니다.
+- [마취 중 알레르기로 수술 중단됐을 때](https://parkeunsook-insurance.netlify.app/guide/anesthesia-allergy-surgery-stopped.html): 수술을 앞두고 마취약이나 항생제 알레르기 반응으로 수술이 중단되거나 연기됐다면 실손 청구와 수술비 특약, 다시 수술할 때 챙길 기록을 정리했습니다.
+- [초진기록지는 왜 달라고 하나요](https://parkeunsook-insurance.netlify.app/guide/first-visit-record-request.html): 보험사가 초진기록지를 요청하는 이유, 초진기록지에 적히는 내용과 고지의무·발병 시점 확인과의 관계, 요청을 받았을 때 확인할 점을 보험설계사가 정리했습니다.
+- [진단서 발병일과 진단일, 왜 중요할까](https://parkeunsook-insurance.netlify.app/guide/onset-vs-diagnosis-date.html): 진단서에 적힌 발병일과 진단일의 차이, 보험금 청구에서 각각 어떤 기준으로 쓰이는지, 날짜가 예상과 다르게 적혔을 때 확인할 점을 보험설계사가 정리했습니다.
+- [진단서 내용 틀리면 고칠 수 있나요](https://parkeunsook-insurance.netlify.app/guide/diagnosis-cert-correction.html): 진단서에 이름이나 날짜, 병명이 잘못 적혔을 때 정정을 요청하는 방법과 고칠 수 있는 것과 없는 것의 차이, 이미 보험사에 냈을 때 대처법을 정리했습니다.
+- [검사 판독지 결과지는 왜 내라고 하나요](https://parkeunsook-insurance.netlify.app/guide/test-report-request.html): 보험금 청구 때 영상 판독지나 조직검사 결과지를 요구하는 이유, 진단서와 무엇이 다른지, 어떤 보장에서 주로 필요한지와 발급 시 확인할 점을 정리했습니다.
+- [예전에 뗀 진단서로 청구해도 되나요](https://parkeunsook-insurance.netlify.app/guide/old-diagnosis-cert-claim.html): 예전에 발급받은 진단서로 보험금을 청구할 수 있는지, 발급일보다 중요한 기준, 청구 기한과 새 진단서를 요청받는 경우를 보험설계사가 정리했습니다.
 
 ## 가입 · 계약 제도
 
@@ -1606,3 +1636,13 @@
 - [가입한 뒤에 검진 결과가 나오면 어떻게 되나요](https://parkeunsook-insurance.netlify.app/guide/checkup-result-after-contract.html): 검진을 받고 결과가 나오기 전에 보험에 가입했는데 나중에 이상 소견이 나왔다면 어떻게 되는지, 고지 기준 시점과 미리 확인할 점을 보험설계사가 정리했습니다.
 - [보험 심사 중에 병원 가도 되나요](https://parkeunsook-insurance.netlify.app/guide/hospital-visit-during-underwriting.html): 보험 청약 후 심사가 끝나기 전에 병원 진료나 검사를 받아도 되는지, 알려야 하는 경우와 청약철회 같은 선택지, 미리 확인할 점을 보험설계사가 정리했습니다.
 - [보험 가입하자마자 건강검진 받아도 될까](https://parkeunsook-insurance.netlify.app/guide/checkup-right-after-joining.html): 보험에 가입하자마자 건강검진을 받아도 괜찮은지, 가입 직후 병이 발견되면 보장은 어떻게 되는지, 면책기간과 청구 때 확인할 점을 보험설계사가 정리했습니다.
+- [항응고제 복용 시작했을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/anticoagulant-started.html): 항응고제를 처음 처방받았을 때 보험에서 무엇이 달라지는지, 새 가입 시 고지할 내용과 기존 보험에서 확인할 담보, 흔한 실수까지 상담 경험을 바탕으로 정리했습니다.
+- [아스피린 매일 복용 시작, 보험 고지할까](https://parkeunsook-insurance.netlify.app/guide/daily-aspirin-disclosure.html): 의사 권유로 저용량 아스피린을 매일 먹기 시작했을 때 보험 가입 고지에 해당하는지, 처방약과 직접 산 약의 차이, 기존 보험에서 확인할 점을 정리했습니다.
+- [비만 치료 주사 시작했을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/obesity-injection-started.html): 비만 치료 주사를 맞기 시작했을 때 보험 가입 고지에 해당하는지, 실손보험 청구가 어려운 이유와 확인할 점, 흔히 하는 실수를 보험설계사가 차분히 정리했습니다.
+- [스테로이드 장기 복용 시작, 보험 확인](https://parkeunsook-insurance.netlify.app/guide/long-term-steroid-started.html): 스테로이드를 오래 먹게 되었을 때 보험 가입 고지와 기존 보장에서 확인할 점, 부작용 치료 청구에서 헷갈리는 부분과 흔한 실수를 보험설계사가 차분히 정리했습니다.
+- [탈모약 먹는 중, 보험 가입 때 알려야 할까](https://parkeunsook-insurance.netlify.app/guide/hair-loss-pill-disclosure.html): 병원에서 탈모약을 처방받아 먹고 있을 때 보험 가입 고지에 해당하는지, 처방 기간과 진단명 확인법, 흔한 실수와 기존 보험에서 볼 점을 상담 경험으로 정리했습니다.
+- [보험 승낙 전에 사고 나면 보장되나요](https://parkeunsook-insurance.netlify.app/guide/accident-before-acceptance.html): 청약은 했지만 보험사 승낙 전에 사고나 진단이 생겼을 때 보장되는지, 첫 보험료 납입과 책임개시, 보장되지 않을 수 있는 경우와 확인할 점을 정리했습니다.
+- [배우자 사망보험, 본인 서명 꼭 필요한가요](https://parkeunsook-insurance.netlify.app/guide/spouse-life-policy-consent.html): 배우자나 부모를 피보험자로 사망보험에 가입할 때 피보험자 본인의 서면 동의가 왜 필요한지, 동의가 없으면 어떻게 되는지와 안전한 서명 방법을 정리했습니다.
+- [청약철회하고 다시 가입하면 불리한가요](https://parkeunsook-insurance.netlify.app/guide/rejoin-after-withdrawal.html): 청약철회 후 같은 보험이나 다른 보험에 다시 가입할 때 불이익이 있는지, 철회 이력과 심사, 보험료와 보장 개시일이 어떻게 달라지는지 정리했습니다.
+- [보험 가입 때 적합성 설문은 왜 하나요](https://parkeunsook-insurance.netlify.app/guide/suitability-questionnaire.html): 보험 가입 과정에서 소득, 가입 목적, 투자 성향 등을 묻는 적합성 설문을 왜 하는지, 사실과 다르게 답하면 생기는 문제와 답하기 전 확인할 점을 정리했습니다.
+- [보험 가입했는데 증권을 못 받았어요](https://parkeunsook-insurance.netlify.app/guide/policy-not-received.html): 보험에 가입했는데 증권을 받지 못했을 때 아직 심사 중인지, 모바일이나 이메일로 이미 발송됐는지 확인하는 법과 청약철회 기간, 약관 미수령 시 확인할 점을 정리했습니다.
