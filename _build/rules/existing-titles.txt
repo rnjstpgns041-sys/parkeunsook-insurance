@@ -1193,6 +1193,46 @@ savings-early-cancel-tax | 저축보험 10년 전에 해지하면 세금 내나�
 cancel-after-past-payout | 보험 해지하면 받은 보험금 돌려줘야 하나요
 keep-for-maturity-refund | 만기환급금 받으려고 보험 유지해야 할까
 reserve-premium-reduce | 적립보험료 줄이면 보험료 낮아지나요
+anaphylaxis-er-claim | 아나필락시스로 응급실 갔을 때 보험
+contrast-media-reaction | 조영제 부작용 생겼을 때 보험 청구
+sjs-drug-reaction-admission | 스티븐스존슨 증후군 입원, 보험 확인할 것
+angioedema-face-swelling | 혈관부종으로 얼굴이 부었을 때 보험
+anesthesia-allergy-surgery-stopped | 마취 중 알레르기로 수술 중단됐을 때
+anticoagulant-started | 항응고제 복용 시작했을 때 보험 확인
+daily-aspirin-disclosure | 아스피린 매일 복용 시작, 보험 고지할까
+obesity-injection-started | 비만 치료 주사 시작했을 때 보험 확인
+long-term-steroid-started | 스테로이드 장기 복용 시작, 보험 확인
+hair-loss-pill-disclosure | 탈모약 먹는 중, 보험 가입 때 알려야 할까
+foreign-worker-injured-at-work | 외국인 근로자 일하다 다쳤을 때 보험
+visiting-foreign-parents-sick | 초청한 외국인 부모님이 아프실 때
+foreign-spouse-no-nhis-silson | 건강보험 적용 전 외국인 배우자 병원비
+marriage-migrant-claim-korean-docs | 결혼이민자 보험 청구, 한국어 서류 막힐 때
+foreign-spouse-claim-denied-past-illness | 외국인 배우자 본국 병력으로 보험금 거절될 때
+webtoon-artist-insurance | 웹툰 작가 보험, 손목·허리와 마감 과로
+freelance-developer-insurance | 프리랜서 개발자 보험, 거북목·눈과 공백
+photographer-insurance | 사진작가 보험, 촬영 중 사고와 배상
+voice-actor-singer-insurance | 성우·가수 보험, 목 질환과 활동 공백
+translator-interpreter-insurance | 번역가·통역사 보험, 눈·손목과 출장
+silson-discharge-medication | 퇴원약 실비 청구, 입원비에 들어갈까
+silson-interim-hospital-bill | 입원 중 중간정산 실비 청구하는 법
+silson-outpatient-visit-during-stay | 입원 중 다른 병원 진료 실비, 입원일까
+silson-inpatient-supplies | 입원 중 기저귀·물품비 실비 될까
+silson-pre-surgery-tests | 수술 전 검사비 실비, 입원비와 따로일까
+boarding-school-dorm-injury | 기숙사에서 아이가 다쳤을 때 보험 확인
+school-lunch-food-poisoning | 학교 급식 먹고 아이가 식중독 걸렸을 때
+school-commute-traffic-accident | 등하굣길 아이가 교통사고 났을 때 보험
+school-violence-counseling-cost | 학교폭력 후 아이 심리치료비, 보험 될까
+school-science-lab-burn | 과학실험 시간에 아이가 화상 입었을 때
+accident-before-acceptance | 보험 승낙 전에 사고 나면 보장되나요
+spouse-life-policy-consent | 배우자 사망보험, 본인 서명 꼭 필요한가요
+rejoin-after-withdrawal | 청약철회하고 다시 가입하면 불리한가요
+suitability-questionnaire | 보험 가입 때 적합성 설문은 왜 하나요
+policy-not-received | 보험 가입했는데 증권을 못 받았어요
+first-visit-record-request | 초진기록지는 왜 달라고 하나요
+onset-vs-diagnosis-date | 진단서 발병일과 진단일, 왜 중요할까
+diagnosis-cert-correction | 진단서 내용 틀리면 고칠 수 있나요
+test-report-request | 검사 판독지 결과지는 왜 내라고 하나요
+old-diagnosis-cert-claim | 예전에 뗀 진단서로 청구해도 되나요
 military-child | 자녀가 군대 갈 때 확인할 보험 점검
 remarried-family | 재혼 가정 보험, 수익자부터 다시 보기
 parents-claim-help | 부모님 보험금, 자녀가 대신 청구하기
