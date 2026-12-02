@@ -1,6 +1,6 @@
 # 박은숙 보험상담
 
-> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 1615가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
+> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 1655가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
 
 - 운영자: 박은숙 (보험설계사)
 - 상담: 무료 전화 상담, 가입 권유 없음, 전화 010-6378-6964
@@ -229,6 +229,11 @@
 - [입원 중 다른 병원 진료 실비, 입원일까](https://parkeunsook-insurance.netlify.app/guide/silson-outpatient-visit-during-stay.html): 입원 중 다른 병원 외래 진료를 다녀왔을 때 실비가 입원으로 처리되는지 통원으로 처리되는지, 병원 간 의뢰 절차와 서류, 자주 하는 실수를 보험설계사가 정리했습니다.
 - [입원 중 기저귀·물품비 실비 될까](https://parkeunsook-insurance.netlify.app/guide/silson-inpatient-supplies.html): 입원 중 기저귀, 위생용품, 환자복, 보호자 침대 같은 물품비가 실비가 되는지, 진료비와 생활비의 구분 기준, 영수증에서 확인할 점과 흔한 실수를 정리했습니다.
 - [수술 전 검사비 실비, 입원비와 따로일까](https://parkeunsook-insurance.netlify.app/guide/silson-pre-surgery-tests.html): 수술 전 검사비 실비 청구가 입원으로 되는지 통원으로 되는지, 입원 전에 외래에서 받은 검사와 서류 준비, 공제금액이 달라지는 이유와 자주 하는 실수를 정리했습니다.
+- [생리통·월경과다 진료 실비 청구 정리](https://parkeunsook-insurance.netlify.app/guide/silson-menstrual-pain.html): 생리통이나 월경과다로 산부인과 진료를 받았을 때 실비 청구가 되는지, 급여·비급여 구분과 약값, 함께 받은 검사, 청구 전 확인할 서류를 정리했습니다.
+- [미레나 시술 실비 될까, 피임과 치료 구분](https://parkeunsook-insurance.netlify.app/guide/silson-mirena.html): 미레나 시술 실비 청구가 되는지, 피임 목적과 월경과다·자궁선근증 치료 목적의 차이, 진료기록에서 확인할 점과 청구 전 준비할 서류를 정리했습니다.
+- [자궁내막 용종 제거 실비 청구 정리](https://parkeunsook-insurance.netlify.app/guide/silson-endometrial-polyp.html): 자궁내막 용종을 자궁경으로 제거했을 때 실비 청구가 되는지, 입원과 통원 구분, 수술비 담보 확인, 조직검사 결과에 따라 달라지는 점을 정리했습니다.
+- [산부인과 초음파 실비 청구, 검진과 진료 구분](https://parkeunsook-insurance.netlify.app/guide/silson-pelvic-ultrasound.html): 산부인과에서 질초음파나 골반 초음파를 받았을 때 실비 청구가 되는지, 급여·비급여 구분과 검진 목적 제외, 청구 전 확인할 서류를 정리했습니다.
+- [유방 초음파 실비 청구, 멍울·통증으로 검사할 때](https://parkeunsook-insurance.netlify.app/guide/silson-breast-ultrasound.html): 유방 멍울이나 통증으로 유방 초음파를 받았을 때 실비 청구가 되는지, 검진 초음파와의 차이, 조직검사까지 이어질 때 확인할 서류를 정리했습니다.
 
 ## 진단비 · 특약
 
@@ -523,6 +528,16 @@
 - [팔꿈치 척골신경 수술 권유받았을 때](https://parkeunsook-insurance.netlify.app/guide/cubital-tunnel-surgery-recommended.html): 팔꿈치 척골신경 포착(주관증후군)으로 감압술이나 신경 전위술을 권유받았을 때 질병·상해 구분, 신경 검사비와 실손, 수술비 담보에서 확인할 점을 정리했습니다.
 - [고관절 관절경 수술 권유받았을 때](https://parkeunsook-insurance.netlify.app/guide/hip-arthroscopy-recommended.html): 고관절 비구순 파열이나 충돌증후군으로 관절경 수술을 권유받았을 때 질병·상해 구분, 검사비와 실손, 수술비 담보와 고지 문제까지 미리 볼 점을 정리했습니다.
 - [발목 연골 수술 권유받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/ankle-cartilage-surgery-recommended.html): 발목 거골 연골 손상으로 미세천공술이나 연골 이식 수술을 권유받았을 때 과거 염좌와 상해 인정, 수술비와 실손, 비급여 치료 확인점과 준비할 서류를 정리했습니다.
+- [흑색종 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/melanoma-diagnosed.html): 점 조직검사에서 흑색종 진단을 받았다면 일반암인지 소액암인지, 실손과 수술비는 어떻게 되는지, 새 가입은 가능한지 순서대로 확인할 점을 정리했습니다.
+- [피부 편평세포암 진단받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/skin-squamous-cell-carcinoma-diagnosed.html): 피부 편평세포암 진단을 받았을 때 기타피부암 분류와 암 진단비 차이, 수술비와 실손 청구, 재발 시 보장과 새 가입 고지까지 확인할 순서를 정리했습니다.
+- [보웬병 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/bowen-disease-diagnosed.html): 보웬병 진단을 받았다면 제자리암으로 볼지 기타피부암으로 볼지, 진단비와 수술비, 실손 청구, 새 보험 가입 때 고지할 점까지 순서대로 정리했습니다.
+- [원형탈모 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/alopecia-areata-diagnosed.html): 원형탈모 진단을 받았을 때 실손에서 치료비가 되는지, 미용 목적 탈모와 무엇이 다른지, 주사·약 치료 청구와 새 보험 가입 시 고지할 점을 정리했습니다.
+- [성인 중증 아토피 진단받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/severe-adult-atopic-diagnosed.html): 성인이 되어 아토피가 악화돼 중증으로 진단받거나 입원했을 때, 실손 입원·주사 치료 청구와 생물학적제제 비용, 새 보험 고지까지 확인할 점을 정리했습니다.
+- [직장 신경내분비종양 진단받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/rectal-net-diagnosed.html): 대장내시경에서 직장 신경내분비종양(유암종)을 진단받았을 때 암 진단비가 어떻게 판단되는지, 조직검사 결과지와 질병코드, 청구 전 확인할 점을 정리했습니다.
+- [식도 정맥류 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/esophageal-varices-diagnosed.html): 위내시경에서 식도 정맥류를 진단받았을 때 실손과 입원·수술비 담보로 확인할 점, 결찰술 청구 서류, 기존 계약 유지와 새 가입 시 주의할 점을 정리했습니다.
+- [담관염 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/cholangitis-diagnosed.html): 급성 담관염으로 입원해 내시경 시술을 받았을 때 실손과 입원·수술비 담보로 확인할 점, 담석 등 원인 질환 서류와 이후 보험 가입 시 고지할 점을 정리했습니다.
+- [식도 이완불능증 진단받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/achalasia-diagnosed.html): 삼킴 곤란으로 검사받고 식도 이완불능증을 진단받았을 때 실손과 수술비 담보로 확인할 점, 내시경 시술 청구 서류, 이후 보험 가입 시 고지할 점을 정리했습니다.
+- [허혈성 대장염 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/ischemic-colitis-diagnosed.html): 갑작스러운 복통과 혈변으로 허혈성 대장염을 진단받았을 때 실손과 입원일당으로 확인할 점, 대장내시경·CT 청구 서류, 이후 보험 가입 시 고지할 점을 정리했습니다.
 
 ## 보험 구조 이해
 
@@ -1133,6 +1148,16 @@
 - [빌린 물건 망가뜨렸을 때 보험 될까](https://parkeunsook-insurance.netlify.app/guide/borrowed-item-broken.html): 친구에게 빌린 카메라나 노트북, 렌탈 제품을 망가뜨렸을 때 일상생활배상책임으로 보상되는지, 빌린 물건이 빠지는 이유와 확인할 약관 조항을 정리했습니다.
 - [마트 카트로 남의 차 긁었을 때 보험](https://parkeunsook-insurance.netlify.app/guide/shopping-cart-scratched-car.html): 마트 주차장에서 쇼핑카트가 굴러가 남의 차를 긁거나 찌그러뜨렸을 때, 자동차보험과 일상생활배상책임 중 무엇을 볼지, 확인할 서류와 흔한 실수를 정리했습니다.
 - [운동하다 상대를 다치게 했을 때 보험](https://parkeunsook-insurance.netlify.app/guide/sports-injured-other-player.html): 축구나 농구 같은 운동을 하다 상대방을 다치게 했을 때, 일상생활배상책임으로 볼 수 있는지와 경기 중 사고의 특수성, 합의 전 확인할 것을 정리했습니다.
+- [반려견 슬개골 탈구 수술 펫보험 확인](https://parkeunsook-insurance.netlify.app/guide/pet-dog-patella-surgery.html): 반려견 슬개골 탈구 수술을 앞두고 펫보험 보장 여부를 확인하는 순서를 정리했습니다. 특약 가입 여부, 면책기간, 기존 증상 고지, 수술 전 챙길 서류를 설명합니다.
+- [반려묘 신장병 진단받았을 때 펫보험](https://parkeunsook-insurance.netlify.app/guide/pet-cat-kidney-disease.html): 반려묘가 만성 신장병 진단을 받았을 때 펫보험에서 확인할 순서를 정리했습니다. 장기 통원 치료의 보장 한도, 갱신 시 조건 변경, 처방식과 수액 처리 방식을 설명합니다.
+- [반려견 이물 삼킴 응급수술 펫보험](https://parkeunsook-insurance.netlify.app/guide/pet-dog-foreign-body-surgery.html): 반려견이 양말이나 장난감을 삼켜 응급수술을 받을 때 펫보험에서 확인할 점을 정리했습니다. 내시경과 개복 수술, 야간 진료비, 청구 서류를 차례로 설명합니다.
+- [노령견 펫보험 갱신 안내 받았을 때](https://parkeunsook-insurance.netlify.app/guide/senior-dog-pet-insurance-renewal.html): 노령견 펫보험 갱신 안내문을 받았을 때 확인할 점을 정리했습니다. 보험료 인상, 보장 조건 변경, 갱신 거절 가능성, 해지 전에 살펴봐야 할 부분을 설명합니다.
+- [반려동물 치과 치료 펫보험 될까](https://parkeunsook-insurance.netlify.app/guide/pet-dental-treatment-insurance.html): 반려견·반려묘 발치나 치주 치료를 앞두고 펫보험 보장 여부를 확인하는 방법을 정리했습니다. 스케일링과 치료 목적 발치의 차이, 치과 특약, 마취비 처리를 설명합니다.
+- [종신연금형과 확정기간형, 뭘 골라야 할까](https://parkeunsook-insurance.netlify.app/guide/annuity-lifetime-vs-fixed-term.html): 연금보험의 종신연금형과 확정기간형은 무엇이 다른지, 건강과 다른 노후 소득, 가족 상황에 따라 어떻게 고르면 좋은지 보험설계사가 차분히 정리했습니다.
+- [국민연금 있으면 개인연금도 필요할까](https://parkeunsook-insurance.netlify.app/guide/national-pension-private-annuity.html): 국민연금만으로 노후 생활비가 충분한지, 개인연금이 어떤 빈틈을 채우는지, 개인연금 준비 전에 무엇을 확인하면 좋은지 보험설계사가 쉽게 정리했습니다.
+- [연금 받다가 사망하면 남은 연금은](https://parkeunsook-insurance.netlify.app/guide/annuity-death-during-payout.html): 연금보험에서 연금을 받던 중 사망하면 남은 연금이 어떻게 되는지, 종신형·확정형·상속형별 차이와 보증기간, 가족이 확인할 서류까지 함께 정리했습니다.
+- [50대에 연금보험 가입, 늦은 걸까](https://parkeunsook-insurance.netlify.app/guide/annuity-join-in-fifties.html): 50대에 연금보험을 시작해도 의미가 있는지, 적립 기간이 짧을 때 달라지는 점과 상품 고르는 기준, 가입 전 따져볼 것을 보험설계사가 정리했습니다.
+- [변액연금 최저보증, 원금이 보장될까](https://parkeunsook-insurance.netlify.app/guide/variable-annuity-minimum-guarantee.html): 변액연금의 최저보증이 무엇을 보장하는지, 중도 해지 때는 왜 적용되지 않을 수 있는지, 보증 수수료와 확인할 약관 내용을 보험설계사가 정리했습니다.
 
 ## 보험금 청구
 
@@ -1434,6 +1459,21 @@
 - [진단서 내용 틀리면 고칠 수 있나요](https://parkeunsook-insurance.netlify.app/guide/diagnosis-cert-correction.html): 진단서에 이름이나 날짜, 병명이 잘못 적혔을 때 정정을 요청하는 방법과 고칠 수 있는 것과 없는 것의 차이, 이미 보험사에 냈을 때 대처법을 정리했습니다.
 - [검사 판독지 결과지는 왜 내라고 하나요](https://parkeunsook-insurance.netlify.app/guide/test-report-request.html): 보험금 청구 때 영상 판독지나 조직검사 결과지를 요구하는 이유, 진단서와 무엇이 다른지, 어떤 보장에서 주로 필요한지와 발급 시 확인할 점을 정리했습니다.
 - [예전에 뗀 진단서로 청구해도 되나요](https://parkeunsook-insurance.netlify.app/guide/old-diagnosis-cert-claim.html): 예전에 발급받은 진단서로 보험금을 청구할 수 있는지, 발급일보다 중요한 기준, 청구 기한과 새 진단서를 요청받는 경우를 보험설계사가 정리했습니다.
+- [상속포기 앞두고 사망보험금 확인할 것](https://parkeunsook-insurance.netlify.app/guide/renounce-inheritance-death-benefit.html): 고인에게 빚이 있어 상속포기나 한정승인을 고민할 때 사망보험금을 받아도 되는지, 수익자 지정에 따라 달라지는 점과 결정 전 피해야 할 행동을 정리했습니다.
+- [돌아가신 가족 병원비 실비 청구하는 법](https://parkeunsook-insurance.netlify.app/guide/deceased-medical-bills-silson.html): 고인이 생전에 낸 입원비와 치료비를 실손보험으로 청구하는 방법, 상속인이 여럿일 때 필요한 서류, 청구 기한과 상속포기 전 주의할 점을 정리했습니다.
+- [사망진단서 사인 미상일 때 보험금](https://parkeunsook-insurance.netlify.app/guide/death-cause-unknown-claim.html): 사망진단서나 시체검안서에 사인이 미상으로 적혔을 때 사망보험금 청구가 어떻게 진행되는지, 재해와 질병 구분, 부검과 추가 서류를 차례로 정리했습니다.
+- [고인 명의 자동차보험, 차 정리 전 확인](https://parkeunsook-insurance.netlify.app/guide/deceased-car-insurance.html): 돌아가신 가족 명의 차를 다른 가족이 운전해도 되는지, 운전자 범위 특약과 보험 승계, 명의이전 전후 보험 공백과 해지할 때 확인할 점을 정리했습니다.
+- [연락 안 되는 상속인 있을 때 사망보험금](https://parkeunsook-insurance.netlify.app/guide/heir-unreachable-death-benefit.html): 수익자가 법정상속인인 사망보험금을 청구할 때 연락이 끊긴 형제나 가족이 있다면 내 몫만 먼저 청구할 수 있는지, 필요한 서류와 주의할 점을 정리했습니다.
+- [해외에서 맹장 수술 받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/appendectomy-abroad.html): 해외여행 중 맹장 수술을 받았을 때 여행자보험 해외의료비와 수술비·입원비 담보를 어떻게 확인하는지, 현지에서 꼭 받아둘 서류와 귀국 후 청구 순서를 정리했습니다.
+- [크루즈 여행 중 아팠을 때 보험 처리](https://parkeunsook-insurance.netlify.app/guide/cruise-medical-emergency.html): 크루즈 여행 중 선상 의무실 진료를 받거나 중간 기항지에서 하선해 병원에 간 경우, 여행자보험 해외의료비와 이송비, 일정 중단 비용을 어떻게 확인하는지 정리했습니다.
+- [고산병으로 현지 치료받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/altitude-sickness-abroad.html): 해외 고지대 여행 중 고산병으로 산소 치료나 입원을 했을 때 여행자보험 해외의료비와 이송비, 등반 관련 면책 조항, 챙겨야 할 서류와 귀국 후 청구 순서를 정리했습니다.
+- [해외여행 중 치아 깨졌을 때 보험](https://parkeunsook-insurance.netlify.app/guide/dental-emergency-abroad.html): 해외여행 중 치아가 깨지거나 극심한 치통으로 현지 치과에 간 경우, 여행자보험의 치과 치료 제한, 상해와 질병의 구분, 귀국 후 치료 청구 방법을 정리했습니다.
+- [해외에서 소매치기·강도 당해 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/robbery-injury-abroad.html): 해외여행 중 소매치기나 강도를 당해 다치고 물건까지 잃었을 때 현지 경찰 신고서, 해외의료비와 휴대품 손해 담보, 법적 문제에서 확인할 점을 정리했습니다.
+- [한방병원에서 입원하라는데 괜찮을까요](https://parkeunsook-insurance.netlify.app/guide/korean-hospital-admission-advice.html): 교통사고 뒤 한방병원에서 입원을 권할 때 괜찮은지, 입원이 필요한 경우와 조심할 경우, 외출·외박 기록과 보험 처리 흐름, 확인할 점을 보험설계사가 정리했습니다.
+- [정비소가 보험으로 공짜 수리 해준다는데](https://parkeunsook-insurance.netlify.app/guide/body-shop-free-repair-offer.html): 정비소가 보험 처리로 공짜 수리를 해주겠다고 할 때 괜찮은지, 기존 흠집 끼워 넣기와 자기부담금 면제 제안의 위험, 견적서 확인법과 공식 신고 창구를 정리했습니다.
+- [차에 타기만 하면 된다는 고액 알바, 괜찮나요](https://parkeunsook-insurance.netlify.app/guide/staged-accident-job-offer.html): 차에 타기만 하면 돈을 준다는 고액 알바 제안이 왜 위험한지, 고의 사고 공모의 구조와 동승자 책임, 이미 연락을 받았을 때 대처법과 신고 창구를 정리했습니다.
+- [모르고 받은 보험금도 사기가 되나요](https://parkeunsook-insurance.netlify.app/guide/unknowingly-received-claim.html): 모르고 받은 보험금도 사기가 되는지, 착오 지급과 보험사기의 차이, 잘못 받은 사실을 알았을 때 먼저 할 일과 피해야 할 행동, 보험사에 알리는 방법을 정리했습니다.
+- [실비 없는 가족, 내 이름으로 진료받아도 될까](https://parkeunsook-insurance.netlify.app/guide/treatment-under-family-name.html): 실손보험이 없는 가족이 내 이름으로 진료받아도 되는지, 다른 사람 명의 진료가 문제가 되는 이유와 내 의료기록·고지에 남는 영향, 대신 확인할 방법을 정리했습니다.
 
 ## 가입 · 계약 제도
 
