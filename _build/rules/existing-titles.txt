@@ -1233,11 +1233,51 @@ onset-vs-diagnosis-date | 진단서 발병일과 진단일, 왜 중요할까
 diagnosis-cert-correction | 진단서 내용 틀리면 고칠 수 있나요
 test-report-request | 검사 판독지 결과지는 왜 내라고 하나요
 old-diagnosis-cert-claim | 예전에 뗀 진단서로 청구해도 되나요
+melanoma-diagnosed | 흑색종 진단받았을 때 보험 확인
+skin-squamous-cell-carcinoma-diagnosed | 피부 편평세포암 진단받았을 때 보험
+bowen-disease-diagnosed | 보웬병 진단받았을 때 보험 확인
+alopecia-areata-diagnosed | 원형탈모 진단받았을 때 보험 확인
+severe-adult-atopic-diagnosed | 성인 중증 아토피 진단받았을 때 보험
 military-child | 자녀가 군대 갈 때 확인할 보험 점검
 remarried-family | 재혼 가정 보험, 수익자부터 다시 보기
 parents-claim-help | 부모님 보험금, 자녀가 대신 청구하기
 family-caregiving | 가족이 간병할 때 보험으로 받을 수 있는 것
 early-retirement | 조기 은퇴 전에 보험 정리하는 순서
+rectal-net-diagnosed | 직장 신경내분비종양 진단받았을 때 보험
+esophageal-varices-diagnosed | 식도 정맥류 진단받았을 때 보험 확인
+cholangitis-diagnosed | 담관염 진단받았을 때 보험 확인
+achalasia-diagnosed | 식도 이완불능증 진단받았을 때 보험
+ischemic-colitis-diagnosed | 허혈성 대장염 진단받았을 때 보험 확인
+renounce-inheritance-death-benefit | 상속포기 앞두고 사망보험금 확인할 것
+deceased-medical-bills-silson | 돌아가신 가족 병원비 실비 청구하는 법
+death-cause-unknown-claim | 사망진단서 사인 미상일 때 보험금
+deceased-car-insurance | 고인 명의 자동차보험, 차 정리 전 확인
+heir-unreachable-death-benefit | 연락 안 되는 상속인 있을 때 사망보험금
+pet-dog-patella-surgery | 반려견 슬개골 탈구 수술 펫보험 확인
+pet-cat-kidney-disease | 반려묘 신장병 진단받았을 때 펫보험
+pet-dog-foreign-body-surgery | 반려견 이물 삼킴 응급수술 펫보험
+senior-dog-pet-insurance-renewal | 노령견 펫보험 갱신 안내 받았을 때
+pet-dental-treatment-insurance | 반려동물 치과 치료 펫보험 될까
+appendectomy-abroad | 해외에서 맹장 수술 받았을 때 보험 확인
+cruise-medical-emergency | 크루즈 여행 중 아팠을 때 보험 처리
+altitude-sickness-abroad | 고산병으로 현지 치료받았을 때 보험
+dental-emergency-abroad | 해외여행 중 치아 깨졌을 때 보험
+robbery-injury-abroad | 해외에서 소매치기·강도 당해 다쳤을 때
+silson-menstrual-pain | 생리통·월경과다 진료 실비 청구 정리
+silson-mirena | 미레나 시술 실비 될까, 피임과 치료 구분
+silson-endometrial-polyp | 자궁내막 용종 제거 실비 청구 정리
+silson-pelvic-ultrasound | 산부인과 초음파 실비 청구, 검진과 진료 구분
+silson-breast-ultrasound | 유방 초음파 실비 청구, 멍울·통증으로 검사할 때
+annuity-lifetime-vs-fixed-term | 종신연금형과 확정기간형, 뭘 골라야 할까
+national-pension-private-annuity | 국민연금 있으면 개인연금도 필요할까
+annuity-death-during-payout | 연금 받다가 사망하면 남은 연금은
+annuity-join-in-fifties | 50대에 연금보험 가입, 늦은 걸까
+variable-annuity-minimum-guarantee | 변액연금 최저보증, 원금이 보장될까
+korean-hospital-admission-advice | 한방병원에서 입원하라는데 괜찮을까요
+body-shop-free-repair-offer | 정비소가 보험으로 공짜 수리 해준다는데
+staged-accident-job-offer | 차에 타기만 하면 된다는 고액 알바, 괜찮나요
+unknowingly-received-claim | 모르고 받은 보험금도 사기가 되나요
+treatment-under-family-name | 실비 없는 가족, 내 이름으로 진료받아도 될까
 foreign-resident-insurance | 국내 거주 외국인 가족, 보험 가입 전 확인할 점
 disabled-family | 장애가 있는 가족, 보험 준비할 때 확인할 것
 health-vs-cancer-only | 암보험 단독 가입과 종합 건강보험의 차이
