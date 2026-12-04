@@ -1278,11 +1278,51 @@ body-shop-free-repair-offer | 정비소가 보험으로 공짜 수리 해준다�
 staged-accident-job-offer | 차에 타기만 하면 된다는 고액 알바, 괜찮나요
 unknowingly-received-claim | 모르고 받은 보험금도 사기가 되나요
 treatment-under-family-name | 실비 없는 가족, 내 이름으로 진료받아도 될까
+pheochromocytoma-diagnosed | 갈색세포종 진단받았을 때 보험 확인
+primary-aldosteronism-diagnosed | 원발성 알도스테론증 진단받았을 때 보험
+cushing-syndrome-diagnosed | 쿠싱 증후군 진단받았을 때 보험 확인
+acromegaly-diagnosed | 말단비대증 진단받았을 때 보험 확인
+prolactinoma-diagnosed | 프로락틴종 진단받았을 때 보험 확인
+eustachian-tube-patulous | 이관개방증 진단받았을 때 보험 확인
+acoustic-neuroma-diagnosed | 청신경종양 진단받았을 때 보험 확인
+noise-induced-hearing-loss | 소음성 난청 진단받았을 때 보험 확인
+rem-sleep-behavior-disorder | 렘수면행동장애 진단받았을 때 보험
+join-after-sudden-hearing-loss | 돌발성 난청 치료 후 보험 가입할 때
+dermatomyositis-diagnosed | 피부근염·다발성근염 진단받았을 때 보험
+polymyalgia-rheumatica-diagnosed | 류마티스 다발근통 진단받았을 때 보험
+psoriatic-arthritis-diagnosed | 건선 관절염 진단받았을 때 보험 확인
+adult-onset-still-disease-diagnosed | 성인형 스틸병 진단받았을 때 보험 확인
+femoral-head-avn-diagnosed | 대퇴골두 무혈성 괴사 진단받았을 때 보험
 foreign-resident-insurance | 국내 거주 외국인 가족, 보험 가입 전 확인할 점
 disabled-family | 장애가 있는 가족, 보험 준비할 때 확인할 것
 health-vs-cancer-only | 암보험 단독 가입과 종합 건강보험의 차이
 inheritance-life-insurance | 상속 대비 종신보험, 가입 전 따져볼 것
 senior-cancer-insurance | 60대 이후 암보험 가입, 꼭 확인할 점
+tractor-tiller-accident-injury | 경운기·트랙터 사고로 다쳤을 때 보험
+greenhouse-work-heatstroke | 비닐하우스 작업 중 쓰러졌을 때 보험
+pesticide-spraying-poisoning | 농약 살포 중 중독 증상 생겼을 때
+aquaculture-farm-worker-injury | 양식장 작업 중 다쳤을 때 보험 확인
+rebar-formwork-worker-insurance | 철근공·형틀목수 보험, 추락과 직업 등급
+silson-swallowing-rehab | 삼킴장애 재활치료 실비 청구, 연하재활 정리
+silson-occupational-therapy | 뇌졸중 후 작업치료 실비 청구, 확인할 점
+silson-aphasia-speech-rehab | 실어증 언어재활 실비, 성인 뇌졸중 후
+silson-joint-replacement-rehab | 인공관절 수술 후 재활 실비 청구 정리
+silson-robotic-gait-therapy | 로봇 보행재활 실비 청구, 확인할 점
+fiance-illness-found | 예비 배우자 지병 알게 됐을 때 보험 확인
+newlywed-move-damaged-appliance | 신혼집 이사 중 혼수 가전 파손됐을 때
+spouse-car-accident-driver-range | 결혼 후 배우자 차 운전하다 사고 났을 때
+couple-both-liability-cover | 부부 둘 다 일상배상책임 있을 때 정리법
+spouse-overseas-posting-move | 배우자 해외 발령 따라 출국할 때 보험
+tenant-landlord-policy-subrogation | 집주인 보험 있으면 세입자는 안 들어도 되나요
+tenant-liability-coverage-meaning | 임차자배상책임이 뭐예요, 일상배상과 차이
+jeonse-contract-insurance-check | 전세 계약할 때 보험은 뭘 확인하나요
+upstairs-leak-tenant-belongings | 윗집 누수로 세입자 내 짐이 젖었다면
+rental-mold-condensation-insurance | 월세방 곰팡이·결로, 보험으로 될까요
+drunk-driving-driver-insurance | 음주운전 사고도 운전자보험 나오나요
+driver-injury-grade-rider | 운전자보험 자부상 특약이 뭐예요
+license-suspension-rider | 운전자보험 면허정지 위로금 필요할까
+twelve-gross-negligence-driver | 12대 중과실 사고, 운전자보험 왜 필요해요
+abroad-driving-driver-insurance | 해외에서 운전해도 운전자보험 되나요
 accident-insurance | 상해보험, 질병보험과 함께 준비할 때 알아둘 점
 leisure-insurance | 등산·캠핑·수상레저, 레저 보험 확인하기
 high-risk-job | 위험 직업군도 보험 가입할 수 있을까
