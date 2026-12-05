@@ -1323,11 +1323,51 @@ driver-injury-grade-rider | 운전자보험 자부상 특약이 뭐예요
 license-suspension-rider | 운전자보험 면허정지 위로금 필요할까
 twelve-gross-negligence-driver | 12대 중과실 사고, 운전자보험 왜 필요해요
 abroad-driving-driver-insurance | 해외에서 운전해도 운전자보험 되나요
+cml-diagnosed | 만성 골수성 백혈병 진단받았을 때 보험
+cll-diagnosed | 만성 림프구성 백혈병 진단받았을 때 보험
+multiple-myeloma-diagnosed | 다발골수종 진단받았을 때 보험 확인
+polycythemia-thrombocythemia-diagnosed | 진성적혈구증가증·혈소판증가증 진단 보험
+mgus-diagnosed | MGUS 단클론감마글로불린병증 진단 보험
+ntm-lung-disease-diagnosed | 비결핵 항산균 폐질환 진단받았을 때 보험
+sarcoidosis-diagnosed | 사르코이도시스 진단받았을 때 보험 확인
+pulmonary-hypertension-diagnosed | 폐동맥 고혈압 진단받았을 때 보험 확인
+pleural-effusion-diagnosed | 흉수 차서 늑막염 진단받았을 때 보험
+lung-aspergillosis-diagnosed | 폐 아스페르길루스증 진단받았을 때 보험
+teen-self-harm-treatment-insurance | 자녀 자해로 병원 치료받을 때 보험 확인
+osgood-schlatter-teen-silson | 오스굿씨병 진단, 운동하는 자녀 실비 청구
+teen-type1-diabetes-diagnosed | 자녀 1형 당뇨 진단받았을 때 보험 확인
+teen-delivery-job-motorcycle-accident | 미성년 자녀 배달 알바 중 오토바이 사고
+teen-fainting-at-school-tests | 자녀가 학교에서 쓰러졌을 때 검사비 실비
+emt-paramedic-insurance | 응급구조사 보험, 이송 중 부상과 직업 고지
+needlestick-injury-insurance | 주사침에 찔렸을 때 보험, 산재와 실비
+clinical-lab-technician-insurance | 임상병리사 보험, 검체 감염과 직업 고지
+hospital-patient-transporter-insurance | 병원 이송요원 보험, 허리 부상과 산재
+nurse-malpractice-liability-insurance | 간호사 의료배상책임보험, 개인 가입 필요할까
+year-end-alcohol-er-silson | 술 취해 응급실 갔을 때 실비 청구
+holiday-open-clinic-silson | 연휴에 문 연 병원 진료비 실비 청구
+holiday-flight-delay-travel-insurance | 연휴 항공편 지연·결항, 여행자보험 될까
+holiday-driver-scope-check | 연휴 운전 교대 전, 자동차보험 운전자 범위
+pre-price-hike-sales-pitch | 보험료 오르기 전 가입하라는 권유 받았을 때
 accident-insurance | 상해보험, 질병보험과 함께 준비할 때 알아둘 점
 leisure-insurance | 등산·캠핑·수상레저, 레저 보험 확인하기
 high-risk-job | 위험 직업군도 보험 가입할 수 있을까
 whole-life-cancel | 종신보험 해지를 고민할 때 먼저 볼 것
 discharge-documents | 퇴원할 때 챙겨야 할 보험 청구 서류
+silson-pet-ct | PET-CT 검사 실비 청구, 검진과 진료 구분
+silson-cancer-gene-panel | 암 유전자 패널검사 실비 청구, NGS 확인
+silson-surgery-sedation | 수술 수면마취 비용 실비 청구, 확인할 점
+silson-bone-density-test | 골밀도 검사 실비 청구, 급여 기준 차이
+silson-coronary-ct | 관상동맥 CT 실비 청구, 증상과 검진 구분
+preset-plan-vs-custom | 보험 추천 플랜 그대로 가입해도 될까
+product-type-number-meaning | 보험 상품 1종 2종 차이가 뭐예요
+mixed-renewal-policy | 갱신형 비갱신형 섞인 보험, 괜찮을까
+coverage-vs-rider-terms | 보험 담보와 특약, 같은 말인가요
+silson-standalone-why | 실손보험은 왜 따로 가입해야 하나요
+mydata-insurance-link | 마이데이터로 보험 연결해도 안전할까
+insurance-check-no-certificate | 공동인증서 없이 내 보험 조회될까
+mobile-notice-switch | 보험 우편 안내 모바일로 바꿔도 될까
+lost-phone-insurance-check | 휴대폰 잃어버렸을 때 보험은 괜찮을까
+insurer-chatbot-answer | 보험사 챗봇 답변 그대로 믿어도 될까
 partial-payment | 보험금이 일부만 나왔을 때 확인할 것
 medical-advisory | 보험사 의료자문 요청, 알아둘 점
 overseas-claim-docs | 해외 치료 후 보험금 청구 서류 정리
