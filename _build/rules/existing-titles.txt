@@ -1368,11 +1368,51 @@ insurance-check-no-certificate | 공동인증서 없이 내 보험 조회될까
 mobile-notice-switch | 보험 우편 안내 모바일로 바꿔도 될까
 lost-phone-insurance-check | 휴대폰 잃어버렸을 때 보험은 괜찮을까
 insurer-chatbot-answer | 보험사 챗봇 답변 그대로 믿어도 될까
+pericarditis-diagnosed | 심낭염 진단받았을 때 보험 확인
+pulmonary-embolism-diagnosed | 폐색전증 진단받았을 때 보험 확인
+mitral-regurgitation-diagnosed | 승모판 역류 진단받았을 때 보험 확인
+pfo-closure-recommended | 난원공 폐쇄술 권유받았을 때 보험 확인
+cardiac-rehab-after-mi | 심근경색 후 심장재활 받을 때 보험 확인
+guillain-barre-diagnosed | 길랭-바레 증후군 진단받았을 때 보험 확인
+multiple-sclerosis-diagnosed | 다발성경화증 진단받았을 때 보험 확인
+silson-post-stroke-spasticity-botox | 뇌졸중 후 경직 보톡스 주사 실비 청구
+nph-shunt-surgery-recommended | 정상압수두증 션트 수술 권유받았을 때
+fainting-er-workup | 실신해서 응급실 다녀왔을 때 보험 확인
+varicocele-surgery-recommended | 정계정맥류 수술 권유받았을 때 보험 확인
+testicular-torsion-surgery | 고환염전 응급수술 받았을 때 보험 확인
+overactive-bladder-diagnosed | 과민성방광 진단받았을 때 보험 확인
+urethral-stricture-diagnosed | 요도협착 진단받았을 때 보험 확인
+kidney-donor-insurance | 신장 기증 앞두고 확인할 보험
+shop-flooded-heavy-rain | 폭우로 가게가 침수됐을 때 보험
+shop-burglary-theft-claim | 가게에 도둑 들었을 때 보험 처리
+restaurant-owner-injured-at-work | 식당 사장님이 일하다 다쳤을 때 보험
+customer-fall-demands-compensation | 손님이 가게에서 넘어져 치료비 요구할 때
+shop-fire-business-interruption | 가게 화재로 영업 못 할 때 휴업손해
+valley-water-play-injury | 계곡 물놀이 하다 다쳤을 때 보험
+jetski-accident-insurance | 제트스키 타다 사고 났을 때 보험
+golf-cart-injury | 골프장 카트 사고로 다쳤을 때 보험
+running-stress-fracture | 러닝하다 피로골절 진단받았을 때
+golf-swing-back-injury | 골프 치다 허리 다쳤을 때 보험
+cancer-followup-scan-claim | 암 추적검사 비용, 실비 청구 확인할 것
+radiation-late-effects-claim | 방사선치료 후유증 치료할 때 보험 확인
+chemo-neuropathy-claim | 항암 후 손발 저림 치료, 보험 확인
+cancer-special-copay-ending | 암 산정특례 5년 끝날 때 보험 확인
+breast-cancer-hormone-therapy | 유방암 호르몬치료 중 보험 확인할 것
+caregiver-fifties-own-coverage | 부모님 모시는 50대, 내 보험은 괜찮을까
+startup-after-retirement-insurance | 퇴직 후 창업하면 보험도 바꿔야 할까
+kids-wedding-fund-policy-cash | 자녀 결혼자금 때문에 보험 깨도 될까
+downsizing-move-insurance-check | 자녀 독립 후 집 줄여 이사, 보험은
+ai-advice-cancel-policy | AI가 보험 해지하라는데 따라도 될까
 partial-payment | 보험금이 일부만 나왔을 때 확인할 것
 medical-advisory | 보험사 의료자문 요청, 알아둘 점
 overseas-claim-docs | 해외 치료 후 보험금 청구 서류 정리
 claim-records-habit | 보험금 청구가 쉬워지는 평소 기록 습관
 claim-delay | 보험금 지급이 늦어질 때 확인할 것
+claim-denial-letter-read | 보험금 거절 안내문, 어디부터 봐야 할까
+denied-claim-resubmit | 거절된 보험금 다시 청구할 수 있나요
+claim-objection-letter | 보험금 이의신청서 어떻게 써야 할까
+dispute-mediation-duration | 보험 분쟁조정 신청하면 얼마나 걸릴까
+claim-dispute-time-limit | 보험금 분쟁 중에도 소멸시효가 흐를까
 review-before-signing | 보험 청약서에 서명하기 전 확인할 것
 electronic-contract | 모바일 전자서명으로 보험 가입할 때 주의할 점
 contract-copy-request | 청약서·약관 사본, 받아두고 보관하는 법
