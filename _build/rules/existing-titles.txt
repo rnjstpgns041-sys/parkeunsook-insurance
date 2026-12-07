@@ -1413,6 +1413,46 @@ denied-claim-resubmit | 거절된 보험금 다시 청구할 수 있나요
 claim-objection-letter | 보험금 이의신청서 어떻게 써야 할까
 dispute-mediation-duration | 보험 분쟁조정 신청하면 얼마나 걸릴까
 claim-dispute-time-limit | 보험금 분쟁 중에도 소멸시효가 흐를까
+ercp-bile-duct-stone-recommended | 담관 결석 ERCP 시술 권유받았을 때 보험
+acute-cholecystitis-emergency-admission | 급성 담낭염 응급 입원했을 때 보험 확인
+liver-transplant-recommended | 간이식 권유받았을 때 보험 확인
+silson-fibroscan | 파이브로스캔 실비 청구, 지방간 추적검사
+hepatitis-b-carrier-checkup-claim | B형간염 보유자 정기검사 실비 청구
+jaywalking-pedestrian-hit | 무단횡단하다 차에 치였을 때 보험
+drunk-driver-passenger-injury | 음주운전 차에 동승했다 다쳤을 때
+driver-wont-file-insurance-pedestrian | 차에 치였는데 운전자가 보험 접수 안 할 때
+elderly-parent-pedestrian-hit | 부모님이 길에서 차에 치이셨을 때
+kickboard-double-riding-injury | 킥보드 둘이 타다 다쳤을 때 보험
+dementia-test-cost-silson | 치매 검사비 실비, 신경인지검사·MRI 받을 때
+alzheimer-new-drug-insurance | 알츠하이머 신약 치료 권유받았을 때 보험
+dementia-parent-caused-damage | 치매 부모님이 남에게 피해를 줬을 때
+ltc-grade-out-result | 장기요양등급 등급외 판정 받았을 때
+dementia-diagnosed-soon-after-joining | 치매보험 가입 직후 진단받았을 때
+colonoscopy-perforation | 대장내시경 중 장 천공됐을 때 보험
+surgery-nerve-damage-after | 수술 후 신경 손상·마비가 남았을 때
+misdiagnosis-cancer-delayed | 오진으로 암 진단이 늦어졌을 때 보험
+hospital-offers-bill-waiver | 병원이 병원비 안 받겠다고 할 때 보험
+ward-resistant-bacteria-isolation | 입원 중 내성균 격리됐을 때 보험
+earthquake-house-cracks | 지진으로 집에 금이 갔을 때 보험 확인
+typhoon-broken-window | 태풍에 유리창 깨졌을 때 보험 처리
+heavy-snow-parked-car-damage | 폭설에 주차된 차가 파손됐을 때
+heavy-rain-flooded-home | 폭우에 집이 침수됐을 때 보험 처리
+lightning-appliance-damage | 낙뢰로 가전제품이 고장났을 때 보험
+sepsis-diagnosed | 패혈증 진단받았을 때 보험 확인
+meningitis-diagnosed | 뇌수막염 진단받았을 때 보험 확인
+osteomyelitis-diagnosed | 골수염 진단받았을 때 보험 확인
+necrotizing-fasciitis-surgery | 괴사성 근막염 수술받았을 때 보험
+flu-complication-admission | 독감 합병증으로 입원했을 때 보험
+moving-out-family-liability-cover | 독립하면 부모님 보험 가족 보장 끝날까
+parents-silson-my-medical-bill | 엄마 실비로 내 병원비 청구될까
+parents-car-twenties-driver | 부모님 차 운전, 20대도 보험 될까
+parents-holder-cancel-my-policy | 부모님이 내 보험 해지할 수 있나요
+first-job-parents-health-insurance | 취업하면 부모님 건강보험에서 빠지나요
+exclusion-surcharge-removal | 부담보·할증 나중에 풀 수 있을까
+simple-issue-to-standard | 간편보험 들었는데 일반보험으로 바꿀 수 있나요
+disclosure-period-start-date | 고지 기간 5년은 언제부터 세나요
+medication-30-days-count | 약 30일 이상 먹은 건 어떻게 세나요
+past-claims-new-application | 보험금 받은 이력 있으면 가입 어렵나요
 review-before-signing | 보험 청약서에 서명하기 전 확인할 것
 electronic-contract | 모바일 전자서명으로 보험 가입할 때 주의할 점
 contract-copy-request | 청약서·약관 사본, 받아두고 보관하는 법
