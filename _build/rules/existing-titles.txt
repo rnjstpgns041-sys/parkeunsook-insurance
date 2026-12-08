@@ -1453,11 +1453,51 @@ simple-issue-to-standard | 간편보험 들었는데 일반보험으로 바꿀 �
 disclosure-period-start-date | 고지 기간 5년은 언제부터 세나요
 medication-30-days-count | 약 30일 이상 먹은 건 어떻게 세나요
 past-claims-new-application | 보험금 받은 이력 있으면 가입 어렵나요
+cataract-multifocal-claim-denied | 백내장 다초점렌즈 실비 거절됐을 때
+presbyopia-lens-surgery-recommended | 노안 렌즈수술 권유받았을 때 실비
+retinal-tear-laser-treatment | 망막열공 레이저 받았을 때 보험 확인
+macular-injection-noncovered-notice | 황반변성 주사 비급여 안내받았을 때
+diabetic-retinopathy-diagnosed | 당뇨망막병증 진단받았을 때 보험 확인
 review-before-signing | 보험 청약서에 서명하기 전 확인할 것
 electronic-contract | 모바일 전자서명으로 보험 가입할 때 주의할 점
 contract-copy-request | 청약서·약관 사본, 받아두고 보관하는 법
 agent-left | 담당 설계사가 그만뒀을 때 내 보험은 어떻게 될까
 address-update | 주소와 연락처 변경, 보험사에 꼭 알려야 하는 이유
+thyroid-rai-therapy-scheduled | 갑상선암 방사성 요오드 치료 앞두고 보험 확인
+pituitary-adenoma-found | 뇌하수체 선종 발견됐을 때 보험 확인
+parathyroid-surgery-recommended | 부갑상선 수술 권유받았을 때 보험 확인
+thyroid-cytology-indeterminate | 갑상선 세포검사 결과 애매할 때 보험 확인
+thyroid-microcancer-surveillance | 갑상선 미세암 수술 없이 관찰할 때 보험
+disc-reherniation-surgery | 허리 디스크 재발해 재수술 권유받았을 때
+spinal-fusion-disability-claim | 척추 고정술 후 후유장해 청구할 때
+spondylolisthesis-diagnosed | 척추전방전위증 진단받았을 때 보험
+cauda-equina-emergency-surgery | 마미증후군 응급 허리 수술 받았을 때
+cervical-myelopathy-diagnosed | 경추 척수증 진단받았을 때 보험 확인
+delivery-crash-not-commercial-use | 배달 중 오토바이 사고, 유상운송 보험 없을 때
+work-finger-amputation-claim | 작업 중 손가락 절단 사고 났을 때 보험
+care-worker-assaulted-by-recipient | 요양보호사 돌봄 중 폭행당했을 때 보험
+sanjae-disability-grade-own-policy | 산재 장해등급 받았을 때 개인보험 확인
+sanjae-history-disclosure-new-policy | 산재 치료 이력, 새 보험 가입 때 고지할까
+reinstatement-denied | 보험 부활 신청이 거절됐을 때
+overdue-premium-accident-claim | 보험료 밀린 상태에서 다쳤을 때
+payout-minus-policy-loan | 보험금에서 약관대출이 빠졌을 때
+restore-after-reduction | 감액한 보험 다시 늘리고 싶을 때
+lapsed-beyond-revival-period | 부활 기간 지난 실효 보험 발견했을 때
+kids-medicine-detergent-ingestion | 아이가 약·세제를 잘못 먹었을 때 보험
+kids-outlet-electric-shock | 아이가 콘센트에 감전됐을 때 보험
+kids-growth-plate-fracture-disability | 아이 골절로 성장판 다쳤을 때 보험
+kids-hospital-guardian-costs | 아이 입원 때 보호자 비용, 보험 될까
+daycare-mutual-aid-claim | 어린이집에서 다쳐 공제회 처리할 때
+silson-5th-gen-changes | 5세대 실손보험, 뭐가 달라졌나요
+silson-5th-switch-withdraw | 5세대 실손 전환 후 되돌릴 수 있나요
+silson-early-gen-selective-discount | 1·2세대 실손 선택형 할인특약이 뭔가요
+silson-5th-dosu-injection | 5세대 실손, 도수치료·주사 보장되나요
+silson-5th-severe-nonpay | 5세대 실손 중증 비급여, 기준이 뭔가요
+short-pay-whole-life-refund-rate | 단기납 종신 환급률 높다는데 저축일까
+proposal-coverage-total-misread | 설계서 보장금액 합계, 다 받는 돈일까
+health-plan-death-base-coverage | 건강보험 설계서에 사망 담보 왜 있을까
+no-proposal-verbal-pitch | 설계서 안 주고 가입하자면 괜찮을까
+er-visit-rider-worth | 응급실 내원비 특약, 넣어둘 만할까
 silson-physical-therapy | 물리치료·체외충격파, 실손 보장 확인법
 silson-eye-disease | 녹내장·망막 질환 치료와 실손보험
 silson-injection | 주사 치료·영양 수액, 실손이 될까
