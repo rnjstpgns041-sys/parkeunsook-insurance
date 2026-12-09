@@ -1498,11 +1498,51 @@ proposal-coverage-total-misread | 설계서 보장금액 합계, 다 받는 돈�
 health-plan-death-base-coverage | 건강보험 설계서에 사망 담보 왜 있을까
 no-proposal-verbal-pitch | 설계서 안 주고 가입하자면 괜찮을까
 er-visit-rider-worth | 응급실 내원비 특약, 넣어둘 만할까
+ovarian-torsion-emergency-surgery | 난소 꼬임 응급수술 받았을 때 보험 확인
+uterine-artery-embolization | 자궁근종 색전술 권유받았을 때 보험 확인
+borderline-ovarian-tumor-diagnosed | 난소 경계성종양 진단받았을 때 보험 확인
+intraductal-papilloma-found | 유관내 유두종 소견 나왔을 때 보험 확인
+endometriosis-recurrence | 자궁내막증 수술 후 재발했을 때 보험 확인
+gi-bleeding-admission | 혈변·흑변으로 입원했을 때 보험 확인
+ibd-biologic-injection-silson | 크론병·궤양성 대장염 주사 치료 실비 청구
+kids-inguinal-hernia-surgery | 아이 서혜부 탈장 수술 앞두고 보험 확인
+hemorrhoid-banding-claim | 치핵 고무밴드 결찰술 받았을 때 보험
+multiple-polyps-surgery-once | 용종 여러 개 뗐는데 수술비 1회만 나왔을 때
+car-accident-victim-rental-car | 교통사고 피해 차량 수리 중 렌트카 대차
+car-accident-pain-after-settlement | 교통사고 합의 후에도 통증이 계속될 때
+car-accident-victim-lost-wages | 교통사고로 출근 못 할 때 휴업손해
+at-fault-driver-wants-cash-deal | 상대가 보험 말고 현금 합의하자고 할 때
+car-accident-change-hospital | 교통사고 치료 중 병원 옮기고 싶을 때
 silson-physical-therapy | 물리치료·체외충격파, 실손 보장 확인법
 silson-eye-disease | 녹내장·망막 질환 치료와 실손보험
 silson-injection | 주사 치료·영양 수액, 실손이 될까
 silson-child | 어린이 실손보험, 꼭 확인할 포인트
 silson-cancer-patient | 암 치료 중 실손보험 활용법
+postherpetic-neuralgia-long-treatment | 대상포진 후 신경통, 치료 길어질 때 보험
+atopic-biologic-injection-recommended | 아토피 주사 치료 권유받았을 때 보험 확인
+injury-scar-laser-claim-denied | 사고 흉터 레이저 실비 거절됐을 때
+dog-bite-while-delivering | 배달 중 개에 물렸을 때 산재와 보험
+glass-cut-tendon-injury | 유리에 베여 힘줄 다쳤을 때 보험
+parents-hip-fracture-no-surgery | 부모님 고관절 골절, 수술 못 한다고 할 때
+parents-sudden-decline-admission | 부모님 갑자기 기력 떨어져 입원했을 때
+parents-fracture-found-days-later | 넘어진 부모님, 며칠 뒤 골절 발견됐을 때
+parents-second-hip-fracture | 고관절 수술 후 반대쪽도 골절됐을 때
+parents-multiple-fractures-one-fall | 부모님 낙상으로 여러 곳 골절됐을 때
+copd-flare-admission | COPD 급성 악화로 입원했을 때 보험 확인
+severe-asthma-biologic | 중증 천식 주사치료 권유받았을 때
+sleep-apnea-oral-appliance | 수면무호흡 구강장치 권유받았을 때
+hemoptysis-er-visit | 기침에 피 섞여 응급실 갔을 때 보험
+pulmonary-rehab-recommended | 호흡재활 치료 권유받았을 때 보험
+single-parent-claim-proxy | 한부모인데 내가 아프면 보험금 청구는 누가 하나
+child-savings-policy-owner | 아이 이름으로 든 저축보험, 아이 돈일까
+separated-parents-child-policy | 별거 중인데 아이 보험, 한쪽 부모만 들어도 될까
+parents-both-die-child-money | 부부 모두 사망하면 아이 보험금은 누가 관리할까
+co-owned-home-fire-insurance | 부부 공동명의 집, 화재보험은 누구 이름으로
+card-slip-silson-claim | 카드 영수증으로 실비 청구 될까
+claim-form-how-to-fill | 보험금 청구서 어떻게 작성하나요
+st-code-injury-or-disease | 진단서 S코드 T코드면 상해인가요
+claim-after-policy-cancel | 보험 해지 후 예전 병원비 청구 되나요
+silson-missed-receipt-add-claim | 실비 청구 때 빠뜨린 영수증 추가로 되나요
 thyroid-cancer | 갑상선암 진단비, 일반암과 다르게 보는 이유
 lung-disease | 만성 폐질환(COPD 등) 보장 확인
 uterine-fibroid | 자궁근종·난소 질환 수술과 보험
