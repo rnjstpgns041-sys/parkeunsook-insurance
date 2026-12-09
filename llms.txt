@@ -1,6 +1,6 @@
 # 박은숙 보험상담
 
-> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 1895가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
+> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 1935가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
 
 - 운영자: 박은숙 (보험설계사)
 - 상담: 무료 전화 상담, 가입 권유 없음, 전화 010-6378-6964
@@ -249,6 +249,11 @@
 - [1·2세대 실손 선택형 할인특약이 뭔가요](https://parkeunsook-insurance.netlify.app/guide/silson-early-gen-selective-discount.html): 1·2세대 초기 실손 가입자를 위한 선택형 할인특약이 무엇인지, 계약전환 할인과의 차이, 대상 계약과 유지·할인·전환 중 고르는 기준을 정리했습니다.
 - [5세대 실손, 도수치료·주사 보장되나요](https://parkeunsook-insurance.netlify.app/guide/silson-5th-dosu-injection.html): 5세대 실손에서 도수치료, 체외충격파, 비급여 주사가 보장되는지, 중증 질환일 때와 급여 치료일 때의 차이, 비급여 MRI 처리 방식까지 정리했습니다.
 - [5세대 실손 중증 비급여, 기준이 뭔가요](https://parkeunsook-insurance.netlify.app/guide/silson-5th-severe-nonpay.html): 5세대 실손에서 중증 비급여로 인정되는 기준이 무엇인지, 산정특례 대상 질환과 합병증의 범위, 자기부담 상한과 할인·할증 적용 여부를 정리했습니다.
+- [정신과 입원 권유받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/psychiatric-admission-recommended.html): 우울증이나 공황, 불면이 심해져 정신과 입원을 권유받았을 때 실손 입원 보장과 입원일당 특약, 병실료 차액, 휴직 전 챙길 서류를 차분히 정리했습니다.
+- [종합심리검사 권유받았을 때 실비 확인](https://parkeunsook-insurance.netlify.app/guide/psych-assessment-test-silson.html): 번아웃이나 우울, 성인 ADHD 의심으로 정신과에서 종합심리검사를 권유받았을 때 실비 청구 가능성과 급여·비급여 구분, 검사 전 확인할 점을 정리했습니다.
+- [우울증 TMS 치료 권유받았을 때 실비](https://parkeunsook-insurance.netlify.app/guide/tms-depression-treatment-silson.html): 약물치료로 잘 낫지 않는 우울증에 TMS 자기장 치료를 권유받았을 때 실비 청구 가능성, 급여 여부와 회차별 영수증, 시작 전 확인할 점을 정리했습니다.
+- [알코올 의존 치료받을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/alcohol-use-disorder-treatment-insurance.html): 업무 스트레스로 늘어난 음주 때문에 알코올 의존 치료를 시작할 때 실손 보장 여부, 동반 질환 청구, 고지 문제와 치료 전 확인할 점을 정리했습니다.
+- [회사 단체보험으로 정신과 진료비 청구할 때](https://parkeunsook-insurance.netlify.app/guide/group-insurance-psychiatric-claim.html): 번아웃이나 우울로 정신과에 다니며 회사 단체보험에 진료비를 청구하려 할 때 보장 범위, 회사에 알려질지에 대한 걱정, 개인실손과의 관계를 정리했습니다.
 
 ## 진단비 · 특약
 
@@ -638,6 +643,21 @@
 - [수면무호흡 구강장치 권유받았을 때](https://parkeunsook-insurance.netlify.app/guide/sleep-apnea-oral-appliance.html): 수면무호흡으로 구강내장치를 권유받았을 때 치과 제작 비용의 급여·비급여 구분, 실손에서 치과 항목으로 볼 때 생기는 문제, 맞추기 전 확인할 점을 정리했습니다.
 - [기침에 피 섞여 응급실 갔을 때 보험](https://parkeunsook-insurance.netlify.app/guide/hemoptysis-er-visit.html): 기침에 피가 섞여 나와 응급실에 갔을 때 실손 응급실 비용 청구와 응급 여부에 따른 차이, CT·기관지내시경 검사, 원인 질환별로 확인할 보험을 정리했습니다.
 - [호흡재활 치료 권유받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/pulmonary-rehab-recommended.html): COPD나 폐 수술 뒤 호흡재활 치료를 권유받았을 때 급여·비급여 구분과 실손 통원 청구, 반복 치료 시 한도와 횟수 제한까지 시작 전에 확인할 점을 정리했습니다.
+- [신경치료한 이 재치료 권유받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/root-canal-retreatment.html): 예전에 신경치료한 이를 다시 치료하자는 말을 들었을 때, 실손과 치아보험에서 확인할 부분, 크라운 재제작과 자주 하는 실수, 상담이 필요한 경우를 정리했습니다.
+- [임플란트 뼈이식 권유받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/implant-bone-graft-recommended.html): 임플란트 전에 뼈이식이나 상악동 거상술을 권유받았을 때, 치아보험과 실손에서 확인할 담보, 수술비 특약 해당 여부, 흔한 실수와 상담 시점을 정리했습니다.
+- [임플란트 주위염 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/peri-implantitis-diagnosed.html): 심은 임플란트 주변 잇몸에 염증이 생겨 주위염 진단을 받았을 때, 실손과 치아보험에서 확인할 부분, 재식립 시 주의할 점과 상담이 필요한 경우를 정리했습니다.
+- [사랑니 전신마취 입원 발치 앞두고 보험](https://parkeunsook-insurance.netlify.app/guide/wisdom-tooth-surgery-admission.html): 매복 사랑니를 대학병원에서 전신마취로 입원해 뽑게 되었을 때, 입원 실손과 입원일당, 수술비 담보에서 확인할 부분과 흔한 실수, 상담 시점을 정리했습니다.
+- [교통사고로 이가 부러졌을 때 보험 처리](https://parkeunsook-insurance.netlify.app/guide/car-accident-broken-tooth.html): 교통사고로 이가 부러지거나 흔들릴 때 자동차보험 처리와 향후 치료비, 내 실손과 치아보험 확인할 부분, 합의 전 흔한 실수와 상담이 필요한 경우를 정리했습니다.
+- [오십견 수압팽창술 권유받았을 때](https://parkeunsook-insurance.netlify.app/guide/frozen-shoulder-hydrodilatation-recommended.html): 오십견 수압팽창술을 권유받았을 때 실손에서 급여·비급여가 어떻게 나뉘는지, 수술비 담보 해당 여부, 반복 시술 때 확인할 점과 상담 전 준비할 서류를 정리했습니다.
+- [회전근개 수술 후 재파열 진단받았을 때](https://parkeunsook-insurance.netlify.app/guide/rotator-cuff-retear-diagnosed.html): 회전근개 봉합 수술 후 재파열 진단을 받았을 때 재수술 보험 청구가 어떻게 되는지, 첫 수술과 달라지는 점, 고지와 서류에서 흔히 하는 실수를 정리했습니다.
+- [무릎 연골판 수술 후 후유장해 청구할 때](https://parkeunsook-insurance.netlify.app/guide/meniscectomy-disability-claim.html): 반월상연골판 절제·봉합 수술 후 무릎이 예전 같지 않을 때 후유장해 청구가 가능한지, 장해 평가 시기와 서류, 자주 하는 실수와 도움받을 때를 정리했습니다.
+- [발목 접질렸는데 견열골절 진단받았을 때](https://parkeunsook-insurance.netlify.app/guide/ankle-avulsion-fracture-diagnosed.html): 발목을 접질렸는데 인대가 붙은 뼈 조각이 떨어지는 견열골절 진단을 받았을 때 골절 진단비·실손 청구에서 확인할 점과 염좌와의 차이, 준비 서류를 정리했습니다.
+- [테니스엘보 치료 후 부담보 제안받았을 때](https://parkeunsook-insurance.netlify.app/guide/tennis-elbow-exclusion-offered.html): 테니스엘보로 주사나 체외충격파 치료를 받은 뒤 보험 가입 심사에서 팔꿈치 부담보를 제안받았을 때 그 의미와 확인할 점, 흔한 실수와 상담 전 준비를 정리했습니다.
+- [신장암 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/kidney-cancer-diagnosed.html): 신장암 진단을 받았을 때 진단비 분류, 부분절제와 근치적 절제의 수술비, 신우암과의 구분, 청구 전에 챙길 조직검사 결과와 서류를 차례대로 정리했습니다.
+- [췌장암 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/pancreatic-cancer-diagnosed.html): 췌장암 진단을 받았을 때 고액암 분류 여부, 진단비와 항암 치료비 담보, 가족이 대신 청구하는 방법, 서두르다 생기는 실수까지 차분하게 정리했습니다.
+- [구강암 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/oral-cancer-diagnosed.html): 혀나 잇몸, 볼 안쪽에 생긴 구강암 진단을 받았을 때 진단비 분류, 재건 수술비, 방사선 치료 후 치과 치료와 실손 청구까지 확인할 순서를 정리했습니다.
+- [육종 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/sarcoma-diagnosed.html): 뼈나 근육, 지방 조직에 생기는 육종 진단을 받았을 때 양성 종양과의 구분, 진단비 분류, 수술과 재활 치료비, 확인할 서류를 순서대로 정리했습니다.
+- [담도암 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/bile-duct-cancer-diagnosed.html): 담도암이나 담낭암 진단을 받았을 때 간암과 헷갈리는 분류 문제, 고액암 포함 여부, 스텐트 시술과 황달 입원비 청구, 미리 챙길 서류를 정리했습니다.
 
 ## 보험 구조 이해
 
@@ -759,6 +779,11 @@
 - [갱신형 비갱신형 섞인 보험, 괜찮을까](https://parkeunsook-insurance.netlify.app/guide/mixed-renewal-policy.html): 한 계약 안에 갱신형 담보와 비갱신형 담보가 섞여 있을 때 보험료가 어떻게 바뀌는지, 증권에서 구분하는 법, 혼합 구성의 장단점과 미리 점검할 점을 정리했습니다.
 - [보험 담보와 특약, 같은 말인가요](https://parkeunsook-insurance.netlify.app/guide/coverage-vs-rider-terms.html): 보험 설계서에 나오는 담보와 특약이 같은 뜻인지, 기본계약·주계약과의 관계, 업권과 상품마다 표현이 다른 이유, 증권을 읽을 때 확인할 점을 보험설계사가 정리했습니다.
 - [실손보험은 왜 따로 가입해야 하나요](https://parkeunsook-insurance.netlify.app/guide/silson-standalone-why.html): 실손보험을 다른 보험의 특약으로 넣지 않고 단독 상품으로 가입하는 이유, 예전 계약 속 실손 특약과의 차이, 단독형의 장단점과 정리 전 확인할 점을 정리했습니다.
+- [면역항암 특약, 표적항암 있으면 필요 없을까](https://parkeunsook-insurance.netlify.app/guide/immuno-oncology-rider-need.html): 면역항암 특약이 표적항암 특약과 어떻게 다른지, 이미 표적항암 특약이 있을 때 따로 필요한지, 약관에서 보장 대상 약제와 지급 조건을 확인하는 법을 정리했습니다.
+- [소액암과 유사암, 같은 말일까](https://parkeunsook-insurance.netlify.app/guide/small-cancer-vs-similar-cancer.html): 소액암과 유사암이 같은 뜻인지, 약관에서 각각 어떤 암을 묶는지, 상품마다 분류가 달라지는 이유와 내 보험에서 확인하는 순서를 보험설계사가 정리했습니다.
+- [유사암 진단비만 따로 늘릴 수 있을까](https://parkeunsook-insurance.netlify.app/guide/similar-cancer-amount-top-up.html): 유사암 진단비만 따로 늘리고 싶을 때 가능한 방법, 일반암 대비 가입 한도가 정해지는 구조, 추가 가입 전 기존 계약과 보험료를 비교하는 기준을 정리했습니다.
+- [재진단암 특약에 유사암도 포함될까](https://parkeunsook-insurance.netlify.app/guide/recurrence-rider-similar-cancer.html): 재진단암 특약이 유사암까지 보장하는지, 일반암과 유사암을 나누어 정의하는 경우, 첫 진단 종류에 따라 달라지는 점과 약관 확인 순서를 정리했습니다.
+- [카티 치료, 암보험 특약으로 보장될까](https://parkeunsook-insurance.netlify.app/guide/car-t-therapy-rider.html): 카티(CAR-T) 세포치료가 기존 암 진단비나 표적·면역항암 특약으로 보장되는지, 별도 특약이 필요한 경우와 약관에서 확인할 정의를 보험설계사가 정리했습니다.
 
 ## 리모델링 · 보장 분석
 
@@ -1343,6 +1368,11 @@
 - [폭설에 주차된 차가 파손됐을 때](https://parkeunsook-insurance.netlify.app/guide/heavy-snow-parked-car-damage.html): 폭설로 쌓인 눈이나 건물에서 떨어진 눈덩이, 쓰러진 나무에 주차된 차가 파손됐을 때 자기차량손해 담보와 상대 책임, 할증까지 확인할 점을 정리했습니다.
 - [폭우에 집이 침수됐을 때 보험 처리](https://parkeunsook-insurance.netlify.app/guide/heavy-rain-flooded-home.html): 집중호우로 반지하나 1층 집이 침수됐을 때 화재보험 수재 담보, 풍수해보험, 지자체 피해 신고와 세입자·집주인 구분까지 처리 순서를 정리했습니다.
 - [낙뢰로 가전제품이 고장났을 때 보험](https://parkeunsook-insurance.netlify.app/guide/lightning-appliance-damage.html): 천둥번개 뒤 TV나 냉장고, 보일러 같은 가전이 고장났을 때 화재보험 벼락 담보와 전기적 사고 조항, 수리 소견서와 서류까지 확인할 점을 정리했습니다.
+- [자동차보험 대물 한도 얼마로 해야 하나요](https://parkeunsook-insurance.netlify.app/guide/car-property-liability-limit.html): 자동차보험 대물배상 한도가 무엇인지, 의무 가입 부분과 추가 한도의 차이, 한도를 넘는 사고가 나면 어떻게 되는지, 한도를 고를 때 따져볼 점을 정리했습니다.
+- [자차 자기부담금은 어떻게 정해지나요](https://parkeunsook-insurance.netlify.app/guide/car-own-damage-deductible.html): 자동차보험 자차 처리 시 내는 자기부담금이 어떻게 정해지는지, 비율과 최소·최대 금액 구조, 과실비율에 따라 달라지는 점, 가입 전 확인할 사항을 정리했습니다.
+- [자동차보험 마일리지 특약 어떻게 받나요](https://parkeunsook-insurance.netlify.app/guide/car-mileage-rider-refund.html): 자동차보험 마일리지 특약으로 보험료를 돌려받는 방법, 주행거리 사진 등록 시점과 후할인·선할인 방식 차이, 놓치기 쉬운 점과 확인할 사항을 정리했습니다.
+- [블랙박스 할인 특약 받으려면 뭐가 필요해요](https://parkeunsook-insurance.netlify.app/guide/car-dashcam-discount-rider.html): 자동차보험 블랙박스 할인 특약을 받으려면 무엇이 필요한지, 장착 확인 서류와 사진, 중간 가입 가능 여부, 할인이 빠지는 경우와 확인할 점을 정리했습니다.
+- [물적사고 할증기준금액이 뭔가요](https://parkeunsook-insurance.netlify.app/guide/property-damage-surcharge-threshold.html): 자동차보험 물적사고 할증기준금액이 무엇인지, 기준을 넘을 때와 넘지 않을 때 보험료 반영 차이, 기준금액을 고를 때 생각할 점과 확인 방법을 정리했습니다.
 
 ## 보험금 청구
 
@@ -1694,6 +1724,16 @@
 - [진단서 S코드 T코드면 상해인가요](https://parkeunsook-insurance.netlify.app/guide/st-code-injury-or-disease.html): 진단서 질병분류코드가 S나 T로 시작하면 상해로 인정되는지, M코드와의 차이, 코드보다 사고 경위가 중요한 이유와 청구 전 확인할 점을 보험설계사가 정리했습니다.
 - [보험 해지 후 예전 병원비 청구 되나요](https://parkeunsook-insurance.netlify.app/guide/claim-after-policy-cancel.html): 보험을 해지한 뒤에도 해지 전에 받은 진료나 사고의 보험금을 청구할 수 있는지, 청구 기한과 필요한 서류, 해지 전 미리 확인할 점을 보험설계사가 정리했습니다.
 - [실비 청구 때 빠뜨린 영수증 추가로 되나요](https://parkeunsook-insurance.netlify.app/guide/silson-missed-receipt-add-claim.html): 실비를 청구한 뒤 약국 영수증이나 다른 날 진료 영수증을 빠뜨린 것을 알았을 때 추가 청구가 되는지, 자기부담금 계산과 기한, 제출 방법을 보험설계사가 정리했습니다.
+- [월세집 하자로 다쳤을 때 집주인 책임](https://parkeunsook-insurance.netlify.app/guide/rental-defect-tenant-injury.html): 월세집 난간이나 천장, 계단 같은 시설 하자로 다쳤을 때 집주인 책임과 내 보험을 나누어 보는 법, 남겨야 할 기록, 서두르면 안 되는 합의까지 정리했습니다.
+- [아파트 계단·복도에서 넘어져 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/apartment-stairway-fall-injury.html): 아파트 공용 계단이나 복도에서 넘어져 다쳤을 때 관리주체 배상과 내 보험을 확인하는 순서, 사고 기록 남기는 법, 흔한 실수와 도움이 필요한 경우를 정리했습니다.
+- [우리 집 가스 사고로 이웃 피해 줬을 때](https://parkeunsook-insurance.netlify.app/guide/home-gas-accident-neighbor-damage.html): 우리 집 가스 누출이나 폭발로 이웃집과 공용 시설에 피해가 생겼을 때 확인할 배상 담보, 가스사고 관련 보험, 서두르면 안 되는 합의와 도움이 필요한 때를 정리했습니다.
+- [아파트 화재로 대피하다 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/apartment-fire-evacuation-injury.html): 아파트 다른 세대 화재로 대피하다 다치거나 연기를 마셨을 때 내 보험과 화재 세대 쪽 배상을 나누어 보는 법, 남길 기록, 흔한 실수와 도움이 필요한 때를 정리했습니다.
+- [세입자 보일러 동파, 수리비 누가 내나요](https://parkeunsook-insurance.netlify.app/guide/rental-boiler-freeze-dispute.html): 월세나 전셋집 보일러가 겨울에 동파됐을 때 세입자와 집주인 중 누가 수리비를 내는지 판단하는 기준, 확인할 보험 담보, 흔한 실수와 도움이 필요한 때를 정리했습니다.
+- [한파·눈길에 차가 멈췄을 때 긴급출동](https://parkeunsook-insurance.netlify.app/guide/winter-car-breakdown-roadside.html): 한파에 배터리가 방전되거나 눈길에 차가 빠져 멈췄을 때 긴급출동 특약으로 할 수 있는 것, 사설 견인 주의점, 남은 이용 횟수와 서류까지 정리했습니다.
+- [얼음낚시 중 얼음 깨져 빠졌을 때 보험](https://parkeunsook-insurance.netlify.app/guide/ice-fishing-fell-through-ice.html): 얼음낚시나 빙어축제 중 얼음이 깨져 물에 빠졌을 때 치료와 저체온증 처리, 상해·실손에서 볼 것, 주최 측 배상 확인과 자주 하는 실수를 정리했습니다.
+- [해외 스키여행 중 다쳤을 때 여행자보험](https://parkeunsook-insurance.netlify.app/guide/overseas-ski-trip-injury.html): 일본 등 해외 스키장에서 다쳤을 때 여행자보험 긴급지원 연락 순서, 레저 활동 제외 여부, 구조·이송비와 현지 서류, 귀국 후 치료까지 정리했습니다.
+- [스키 렌탈 장비 부러뜨렸을 때 배상](https://parkeunsook-insurance.netlify.app/guide/ski-rental-gear-damage.html): 스키장 렌탈 장비를 부러뜨리거나 잃어버렸을 때 변상 전에 볼 대여 약정과 파손 면책 옵션, 일상배상책임이 빌린 물건에 어떻게 적용되는지 정리했습니다.
+- [스키장 리프트 사고로 다쳤을 때 보험](https://parkeunsook-insurance.netlify.app/guide/ski-lift-accident-injury.html): 스키장 리프트 탑승이나 하차 중 넘어지거나 멈춤 사고로 다쳤을 때 현장에서 남길 기록, 실손·상해 청구, 스키장 측 배상 확인과 합의 전 주의점을 정리했습니다.
 
 ## 가입 · 계약 제도
 
