@@ -1543,11 +1543,51 @@ claim-form-how-to-fill | 보험금 청구서 어떻게 작성하나요
 st-code-injury-or-disease | 진단서 S코드 T코드면 상해인가요
 claim-after-policy-cancel | 보험 해지 후 예전 병원비 청구 되나요
 silson-missed-receipt-add-claim | 실비 청구 때 빠뜨린 영수증 추가로 되나요
+root-canal-retreatment | 신경치료한 이 재치료 권유받았을 때 보험
+implant-bone-graft-recommended | 임플란트 뼈이식 권유받았을 때 보험 확인
+peri-implantitis-diagnosed | 임플란트 주위염 진단받았을 때 보험 확인
+wisdom-tooth-surgery-admission | 사랑니 전신마취 입원 발치 앞두고 보험
+car-accident-broken-tooth | 교통사고로 이가 부러졌을 때 보험 처리
+frozen-shoulder-hydrodilatation-recommended | 오십견 수압팽창술 권유받았을 때
+rotator-cuff-retear-diagnosed | 회전근개 수술 후 재파열 진단받았을 때
+meniscectomy-disability-claim | 무릎 연골판 수술 후 후유장해 청구할 때
+ankle-avulsion-fracture-diagnosed | 발목 접질렸는데 견열골절 진단받았을 때
+tennis-elbow-exclusion-offered | 테니스엘보 치료 후 부담보 제안받았을 때
+kidney-cancer-diagnosed | 신장암 진단받았을 때 보험 확인
+pancreatic-cancer-diagnosed | 췌장암 진단받았을 때 보험 확인
+oral-cancer-diagnosed | 구강암 진단받았을 때 보험 확인
+sarcoma-diagnosed | 육종 진단받았을 때 보험 확인
+bile-duct-cancer-diagnosed | 담도암 진단받았을 때 보험 확인
+rental-defect-tenant-injury | 월세집 하자로 다쳤을 때 집주인 책임
+apartment-stairway-fall-injury | 아파트 계단·복도에서 넘어져 다쳤을 때
+home-gas-accident-neighbor-damage | 우리 집 가스 사고로 이웃 피해 줬을 때
+apartment-fire-evacuation-injury | 아파트 화재로 대피하다 다쳤을 때
+rental-boiler-freeze-dispute | 세입자 보일러 동파, 수리비 누가 내나요
+psychiatric-admission-recommended | 정신과 입원 권유받았을 때 보험 확인
+psych-assessment-test-silson | 종합심리검사 권유받았을 때 실비 확인
+tms-depression-treatment-silson | 우울증 TMS 치료 권유받았을 때 실비
+alcohol-use-disorder-treatment-insurance | 알코올 의존 치료받을 때 보험 확인
+group-insurance-psychiatric-claim | 회사 단체보험으로 정신과 진료비 청구할 때
 thyroid-cancer | 갑상선암 진단비, 일반암과 다르게 보는 이유
 lung-disease | 만성 폐질환(COPD 등) 보장 확인
 uterine-fibroid | 자궁근종·난소 질환 수술과 보험
 cerebral-aneurysm | 뇌동맥류, 뇌혈관 진단비로 보장될까
 heart-failure | 심부전 진단과 심장 보장 범위
+winter-car-breakdown-roadside | 한파·눈길에 차가 멈췄을 때 긴급출동
+ice-fishing-fell-through-ice | 얼음낚시 중 얼음 깨져 빠졌을 때 보험
+overseas-ski-trip-injury | 해외 스키여행 중 다쳤을 때 여행자보험
+ski-rental-gear-damage | 스키 렌탈 장비 부러뜨렸을 때 배상
+ski-lift-accident-injury | 스키장 리프트 사고로 다쳤을 때 보험
+immuno-oncology-rider-need | 면역항암 특약, 표적항암 있으면 필요 없을까
+small-cancer-vs-similar-cancer | 소액암과 유사암, 같은 말일까
+similar-cancer-amount-top-up | 유사암 진단비만 따로 늘릴 수 있을까
+recurrence-rider-similar-cancer | 재진단암 특약에 유사암도 포함될까
+car-t-therapy-rider | 카티 치료, 암보험 특약으로 보장될까
+car-property-liability-limit | 자동차보험 대물 한도 얼마로 해야 하나요
+car-own-damage-deductible | 자차 자기부담금은 어떻게 정해지나요
+car-mileage-rider-refund | 자동차보험 마일리지 특약 어떻게 받나요
+car-dashcam-discount-rider | 블랙박스 할인 특약 받으려면 뭐가 필요해요
+property-damage-surcharge-threshold | 물적사고 할증기준금액이 뭔가요
 parkinson-disease | 파킨슨병 진단과 보험 보장 정리
 hearing-loss | 난청·청력 손실과 보험 보장
 icu-rider | 중환자실 입원 특약 확인 포인트
