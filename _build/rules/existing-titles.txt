@@ -1588,11 +1588,51 @@ car-own-damage-deductible | 자차 자기부담금은 어떻게 정해지나요
 car-mileage-rider-refund | 자동차보험 마일리지 특약 어떻게 받나요
 car-dashcam-discount-rider | 블랙박스 할인 특약 받으려면 뭐가 필요해요
 property-damage-surcharge-threshold | 물적사고 할증기준금액이 뭔가요
+teen-impacted-canine-surgery | 매복 송곳니 수술 권유받았을 때 보험
+teen-acne-pill-disclosure | 여드름약 먹는 자녀, 보험 가입 때 고지할까
+teen-gynecomastia-surgery | 사춘기 여유증 수술 권유받았을 때 실비
+teen-spondylolysis-diagnosed | 운동하는 자녀 척추분리증 진단받았을 때
+teen-sports-heatstroke-er | 운동하다 열사병 온 자녀, 응급실 다녀왔을 때
+insulin-started | 인슐린 치료 시작했을 때 보험 확인
+hypoglycemia-er-visit | 저혈당으로 응급실 갔을 때 보험
+diabetic-neuropathy-diagnosed | 당뇨 신경병증 진단받았을 때 보험 확인
+left-ventricular-hypertrophy-found | 좌심실비대 소견 나왔을 때 보험 확인
+bp-medication-stopped-disclosure | 혈압약 끊었을 때 보험 고지 확인
+platform-work-injury-not-liable | 플랫폼 일하다 다쳤는데 책임 없다고 할 때
+freelancer-surgery-months-off | 프리랜서 수술로 몇 달 쉬어야 할 때
+shop-owner-hospitalized-closed | 자영업자 입원으로 가게 문 닫았을 때
+side-gig-injury-group-insurance | 부업 중 다쳤을 때 회사 단체보험 청구
+freelancer-injury-missed-deadline | 다쳐서 납품 못 하는 프리랜서, 보험 확인
+er-transfer-another-hospital | 응급실에서 다른 병원으로 전원될 때 보험
+er-admitted-same-day-silson | 응급실 거쳐 바로 입원했을 때 실비 청구
+er-bill-check-overcharge | 응급실 진료비가 과하게 나온 것 같을 때
+er-bill-cant-pay-now | 응급실 진료비를 당장 낼 수 없을 때
+kids-er-visit-rider-claim | 아이 응급실 내원비 특약 청구할 때
+postpartum-depression-psychiatry | 산후우울증 정신과 진료, 보험 확인할 것
+preeclampsia-postpartum-hypertension | 임신중독증 후 산후 고혈압, 보험 확인
+newborn-congenital-heart-defect | 신생아 선천성 심장질환 진단, 보험 확인
+newborn-hearing-screening-refer | 신생아 청력 선별검사 재검, 보험 확인
+preemie-discharge-development-followup | 이른둥이 퇴원 후 발달검사·재활치료 보험
+defective-product-injury | 제품 결함으로 다쳤을 때 보험 처리
+home-treadmill-injury | 집 러닝머신에서 다쳤을 때 보험
+cosmetics-skin-reaction | 화장품 쓰고 피부 부작용 생겼을 때
+eyelash-extension-eye-injury | 속눈썹 연장 후 눈 염증 생겼을 때
+semi-permanent-makeup-inflammation | 반영구 화장 후 염증 생겼을 때 보험
+ltc-cognitive-support-grade | 인지지원등급 받으면 치매 보험금 나오나
+parents-premium-exceeds-benefit | 부모님 보험, 낼 보험료가 보험금보다 많으면
+parents-cancel-beneficiary-consent | 부모님 보험 해지, 수익자 자녀 동의 필요할까
+ltc-home-vs-facility-rider | 재가급여·시설급여 특약, 부모님께 뭐가 맞을까
+parents-dementia-or-care-insurance | 부모님 치매보험과 간병보험, 하나만 고른다면
 parkinson-disease | 파킨슨병 진단과 보험 보장 정리
 hearing-loss | 난청·청력 손실과 보험 보장
 icu-rider | 중환자실 입원 특약 확인 포인트
 spinal-stenosis | 척추관협착증 시술·수술과 보험
 shoulder-surgery | 회전근개 파열 등 어깨 수술과 보험
+fetal-insurance-premium-tax-credit | 태아보험료도 연말정산 공제 될까
+quit-year-premium-tax-credit | 퇴사한 해 보험료 연말정산 공제 될까
+company-paid-group-premium-tax | 회사가 내준 단체보험료도 내 소득일까
+adult-child-premium-tax-credit | 성인 자녀 보험료, 부모가 공제받을 수 있을까
+cancelled-policy-premium-tax-credit | 해지한 보험료도 연말정산 공제 될까
 self-employed | 자영업자가 챙겨야 할 보험, 우선순위 정리
 driver-insurance | 운전자보험과 자동차보험, 무엇이 다를까
 driver-legal-cost | 운전자보험 변호사선임비·형사합의금 확인법
