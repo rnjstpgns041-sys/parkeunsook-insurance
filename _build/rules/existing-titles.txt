@@ -1633,6 +1633,46 @@ quit-year-premium-tax-credit | 퇴사한 해 보험료 연말정산 공제 될�
 company-paid-group-premium-tax | 회사가 내준 단체보험료도 내 소득일까
 adult-child-premium-tax-credit | 성인 자녀 보험료, 부모가 공제받을 수 있을까
 cancelled-policy-premium-tax-credit | 해지한 보험료도 연말정산 공제 될까
+tonsillectomy-bleeding-er-visit | 편도 수술 후 출혈로 응급실 갔을 때
+sinus-surgery-recurrence-revision | 축농증 수술 후 재발해 재수술 권유받았을 때
+septoplasty-claim-denied | 비중격 수술 실비 거절됐을 때
+sudden-hearing-loss-recurrence | 돌발성 난청 재발했을 때 보험 확인
+laryngeal-leukoplakia-diagnosed | 후두 백반증 진단받았을 때 보험 확인
+plantar-fasciitis-surgery-recommended | 족저근막염 수술 권유받았을 때 보험 확인
+bunion-surgery-recommended | 무지외반증 수술 권유받았을 때 보험 확인
+carpal-tunnel-diagnosed-new-insurance | 손목터널증후군 진단 후 보험 가입할 때
+child-ingrown-toenail-surgery | 아이 내성발톱 수술, 어린이보험 청구
+trigger-finger-recurrence | 방아쇠수지 재발해서 다시 수술할 때 보험
+exclusion-period-ended-claim | 부담보 기간 끝난 뒤 같은 부위 치료받을 때
+underwriting-records-request | 보험 심사 중 진료기록 제출 요청받았을 때
+underwriting-postponed | 보험 가입 심사 연기 판정 받았을 때
+simple-issue-early-diagnosis | 간편보험 가입 초기에 진단받았을 때
+organ-transplant-recipient-join | 장기이식 받은 뒤 보험 가입, 확인 순서
+pothole-bike-scooter-fall | 포트홀에 자전거·킥보드 넘어졌을 때
+parent-mobility-scooter-accident | 부모님 전동스쿠터 사고 났을 때 보험
+teen-kickboard-hit-pedestrian | 자녀가 킥보드로 보행자 다치게 했을 때
+shared-kickboard-solo-fall | 공유 킥보드 타다 혼자 넘어졌을 때
+train-overhead-luggage-injury | 기차·지하철 선반 짐에 다쳤을 때 보험
+pet-insurance-claim-denied | 펫보험 청구 거절 통보 받았을 때
+dog-caused-passerby-fall | 반려견 때문에 행인이 넘어졌을 때
+pet-dog-hit-by-car | 반려견이 차에 치였을 때 보험
+pet-dog-cruciate-ligament-surgery | 반려견 십자인대 파열 수술 펫보험
+wild-animal-car-collision | 고라니와 부딪혔을 때 자동차보험
+norovirus-family-claims | 가족이 줄줄이 노로바이러스 걸렸을 때 보험
+adult-rsv-admission | 어른 RSV 감염으로 입원했을 때 보험
+parents-pneumonia-readmission | 부모님 폐렴 재입원, 보험 다시 될까
+flu-shot-shoulder-pain | 독감 주사 맞은 어깨 통증 오래갈 때
+lodging-heated-floor-burn | 숙소 온돌·전기장판에 화상 입었을 때
+withdrawal-after-hospital-visit | 청약철회 기간에 병원 갔다면 철회될까
+first-premium-not-paid | 첫 보험료 출금 안 되면 보장도 안 될까
+family-answered-disclosure | 가족이 대신 고지 답변해도 될까
+first-90-days-checklist | 보험 가입 후 3개월 안에 확인할 것
+happy-call-yes-quality-cancel | 해피콜에 네라고 했으면 품질보증해지 안 될까
+death-benefit-multiple-beneficiaries | 사망보험금 수익자 여러 명 지정할 수 있나
+change-beneficiary-by-will | 유언으로 보험 수익자 바꿀 수 있을까
+childless-spouse-death-benefit-heirs | 자녀 없이 배우자 사망, 보험금 누가 받나
+family-death-abroad-claim | 해외에서 가족이 사망하면 보험금 청구는
+child-under-15-death-coverage | 어린이보험에 사망보장 넣을 수 있나요
 self-employed | 자영업자가 챙겨야 할 보험, 우선순위 정리
 driver-insurance | 운전자보험과 자동차보험, 무엇이 다를까
 driver-legal-cost | 운전자보험 변호사선임비·형사합의금 확인법
