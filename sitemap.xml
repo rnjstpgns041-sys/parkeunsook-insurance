@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://parkeunsook-insurance.netlify.app/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
-  <url><loc>https://parkeunsook-insurance.netlify.app/guide/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/silson-generations.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/silson-4th-switch.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/silson-claim-docs.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
@@ -256,6 +256,16 @@
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/rehab-hospital-waiting-at-home.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/post-surgery-wound-dressing-silson.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/home-suction-device-rental.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/breast-reduction-surgery-recommended.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/orthognathic-surgery-recommended.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/scar-contracture-release-surgery.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/ptosis-claim-denied.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/varicose-vein-claim-denied.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/drug-induced-liver-injury-admission.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/antibiotic-colitis-admission.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/steroid-hyperglycemia-admission.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/anticoagulant-bleeding-admission.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/sleeping-pill-fall-admission.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/brain-coverage-range.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/heart-coverage-range.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/cancer-amount.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
@@ -677,6 +687,11 @@
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/lupus-nephritis-biopsy-recommended.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/sjogren-followup-test-claim.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/hcq-eye-screening-silson.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/bone-marrow-biopsy-recommended.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/kidney-transplant-waitlist.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/av-fistula-surgery-recommended.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/hemolytic-anemia-diagnosed.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/anemia-transfusion-recommended.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/renewal-vs-nonrenewal.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/payment-period-maturity.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/no-surrender-value.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
@@ -810,6 +825,11 @@
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/fracture-diagnosis-vs-surgery-rider.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/injury-daily-rider-limit.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/surgery-class-lower-than-expected.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/three-major-diagnosis-budget.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/budget-renewal-increase.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/disease-or-injury-first.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/premium-waiver-worth-cost.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/irregular-income-premium.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/when-remodeling.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/before-cancel.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/replacement-contract.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
@@ -1279,6 +1299,16 @@
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/spouse-care-leave-insurance.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/private-caregiver-claim-docs.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/spouse-bills-my-group-insurance.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/brush-cutter-injury.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/brush-cutter-debris-liability.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/snake-bite-claim.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/garden-plot-injury.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/sickle-pruning-shear-cut.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/social-service-agent-injured.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/reserve-forces-training-injury.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/new-hire-injured-before-group-cover.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/studio-apartment-burglary.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/college-dorm-leak-liability.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/self-employed.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/driver-insurance.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/driver-legal-cost.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
@@ -2057,4 +2087,14 @@
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/direct-insurance-disclosure.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/agent-asks-keep-one-year.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://parkeunsook-insurance.netlify.app/guide/new-agent-old-explanation.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/overdue-premium-accident.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/expiry-test-result-pending.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/driver-insurance-expiry-notice.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/partial-arrears-payment.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/year-end-pension-savings-topup.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/waived-policy-cancel.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/no-surrender-after-payment.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/reduced-paid-up-riders.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/cancel-with-policy-loan.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://parkeunsook-insurance.netlify.app/guide/auto-debit-stop-lapse.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
 </urlset>
