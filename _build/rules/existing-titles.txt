@@ -1673,6 +1673,11 @@ change-beneficiary-by-will | 유언으로 보험 수익자 바꿀 수 있을까
 childless-spouse-death-benefit-heirs | 자녀 없이 배우자 사망, 보험금 누가 받나
 family-death-abroad-claim | 해외에서 가족이 사망하면 보험금 청구는
 child-under-15-death-coverage | 어린이보험에 사망보장 넣을 수 있나요
+lupus-flare-admission | 루푸스 악화로 입원했을 때 보험 확인
+as-biologic-injection-silson | 강직성척추염 주사 치료 시작할 때 실비
+lupus-nephritis-biopsy-recommended | 루푸스 신염 조직검사 권유받았을 때 보험
+sjogren-followup-test-claim | 쇼그렌증후군 정기검사 실비 청구
+hcq-eye-screening-silson | 하이드록시클로로퀸 복용 중 안과검사 실비
 self-employed | 자영업자가 챙겨야 할 보험, 우선순위 정리
 driver-insurance | 운전자보험과 자동차보험, 무엇이 다를까
 driver-legal-cost | 운전자보험 변호사선임비·형사합의금 확인법
@@ -1688,6 +1693,41 @@ dividend-policy | 유배당·무배당 보험의 차이
 premium-discount | 보험료 할인 제도 알아보기
 maturity-payout | 만기환급금, 받을 때 확인할 것
 coverage-period-choice | 보장기간 80세와 100세, 어떻게 정할까
+robotic-surgery-recommended-cost | 로봇수술 권유받았을 때 실비 확인할 점
+surgery-postponed-after-admission | 입원했는데 수술이 연기됐을 때 보험
+anesthesia-intubation-tooth-damage | 전신마취 중 치아가 깨졌을 때 보험
+spinal-anesthesia-headache-longer-stay | 척추마취 후 두통으로 입원이 길어졌을 때
+silson-spine-surgery-rehab | 허리 수술 후 재활치료 실비 청구 정리
+coworker-assault-at-work | 회사 동료에게 폭행당했을 때 산재와 보험
+injured-coworker-at-work-liability | 업무 중 동료를 다치게 했을 때 보험
+company-laptop-damage-demand | 회사 노트북 망가뜨려 변상 요구받았을 때
+office-falling-object-injury | 사무실에서 떨어진 물건에 맞아 다쳤을 때
+checkup-metabolic-syndrome-verdict | 회사 검진에서 대사증후군 판정 받았을 때
+spouse-caregiving-back-injury | 배우자 간병하다 허리 다쳤을 때 보험
+caregiver-burnout-psychiatry | 간병 스트레스로 정신과 진료받을 때
+spouse-care-leave-insurance | 배우자 간병으로 휴직할 때 보험 확인
+private-caregiver-claim-docs | 개인 간병인 쓸 때 간병비 청구 서류
+spouse-bills-my-group-insurance | 내 회사 단체보험으로 배우자 병원비 청구
+cardiac-arrest-survivor-insurance | 심정지에서 깨어난 뒤 보험 확인
+near-drowning-hospitalized | 물에 빠졌다 구조돼 입원했을 때
+co-poisoning-delayed-symptoms | 일산화탄소 중독 뒤 기억력 떨어졌을 때
+workplace-electrocution-accident | 작업 중 감전 사고 당했을 때 보험
+severe-burn-skin-graft | 중증 화상으로 피부이식 앞뒀을 때
+home-oxygen-therapy-start | 가정 산소치료 시작할 때 보험 확인
+hospital-home-nursing-silson | 퇴원 후 가정간호 받을 때 실비 확인
+rehab-hospital-waiting-at-home | 재활병원 입원 대기 중일 때 보험
+post-surgery-wound-dressing-silson | 퇴원 후 수술 상처 소독 다닐 때 실비
+home-suction-device-rental | 퇴원 후 석션기 대여할 때 보험 확인
+stroke-paralysis-disease-disability | 뇌졸중 후 마비 남으면 질병후유장해 받을까
+cast-rider-recast-same-injury | 깁스 다시 하면 깁스치료비 또 나올까
+fracture-diagnosis-vs-surgery-rider | 골절진단비 있으면 골절수술비도 필요할까
+injury-daily-rider-limit | 상해입원일당 더 넣고 싶은데 한도가 있을까
+surgery-class-lower-than-expected | 수술 종수 낮게 나왔는데 다시 따져볼 수 있을까
+ga-agency-closed | 보험대리점이 문 닫으면 내 보험은 어떻게 되나
+insurance-broker-vs-agency | 보험중개사와 보험대리점은 뭐가 다를까
+direct-insurance-disclosure | 다이렉트 보험 고지, 혼자 체크해도 될까
+agent-asks-keep-one-year | 설계사가 1년만 유지해 달라고 할 때
+new-agent-old-explanation | 설계사 바뀌면 전에 들은 설명은 어떻게 되나
 renewal-premium-shock | 갱신 보험료가 크게 올랐을 때 대처 순서
 ci-policy-review | 예전에 가입한 CI보험, 유지할지 점검하기
 savings-policy-review | 저축성 보험, 계속 둘지 정리할지 판단법
