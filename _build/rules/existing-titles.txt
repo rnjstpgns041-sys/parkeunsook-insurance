@@ -1728,11 +1728,51 @@ insurance-broker-vs-agency | 보험중개사와 보험대리점은 뭐가 다를
 direct-insurance-disclosure | 다이렉트 보험 고지, 혼자 체크해도 될까
 agent-asks-keep-one-year | 설계사가 1년만 유지해 달라고 할 때
 new-agent-old-explanation | 설계사 바뀌면 전에 들은 설명은 어떻게 되나
+bone-marrow-biopsy-recommended | 골수검사 권유받았을 때 보험 확인
+kidney-transplant-waitlist | 신장이식 대기 등록했을 때 보험 확인
+av-fistula-surgery-recommended | 동정맥루 수술 권유받았을 때 보험 확인
+hemolytic-anemia-diagnosed | 용혈성빈혈 진단받았을 때 보험 확인
+anemia-transfusion-recommended | 빈혈로 수혈 권유받았을 때 보험 확인
+brush-cutter-injury | 예초기 작업 중 다쳤을 때 보험
+brush-cutter-debris-liability | 예초기 돌 튀어 남이 다쳤을 때 보험
+snake-bite-claim | 뱀에 물렸을 때 보험, 응급실과 청구
+garden-plot-injury | 텃밭 가꾸다 다쳤을 때 보험 청구
+sickle-pruning-shear-cut | 낫·전정가위에 베였을 때 보험
+social-service-agent-injured | 사회복무요원 근무 중 다쳤을 때 보험
+reserve-forces-training-injury | 예비군 훈련 중 다쳤을 때 보험
+new-hire-injured-before-group-cover | 입사 직후 다쳤는데 단체보험 될까
+studio-apartment-burglary | 자취방에 도둑 들었을 때 보험
+college-dorm-leak-liability | 대학 기숙사에서 누수 피해 냈을 때
 renewal-premium-shock | 갱신 보험료가 크게 올랐을 때 대처 순서
 ci-policy-review | 예전에 가입한 CI보험, 유지할지 점검하기
 savings-policy-review | 저축성 보험, 계속 둘지 정리할지 판단법
 job-change-gap | 이직·퇴사 후 단체보험 끊길 때 공백 점검
 after-birth-review | 아이가 태어난 뒤 부모 보험 점검하기
+overdue-premium-accident | 보험료 밀렸는데 사고 났을 때 보장될까
+expiry-test-result-pending | 보험 만기 직전 검사 결과 기다릴 때
+driver-insurance-expiry-notice | 운전자보험 만기 안내 받았을 때
+partial-arrears-payment | 밀린 보험료 일부만 낼 수 있을 때
+year-end-pension-savings-topup | 연말 연금저축보험 추가 납입 전 확인
+breast-reduction-surgery-recommended | 유방축소술 권유받았을 때 실비 확인
+orthognathic-surgery-recommended | 양악수술 권유받았을 때 실비 확인
+scar-contracture-release-surgery | 흉터가 당겨 관절이 안 펴질 때 실비
+ptosis-claim-denied | 안검하수 수술 실비 거절됐을 때
+varicose-vein-claim-denied | 하지정맥류 수술 실비 거절됐을 때
+drug-induced-liver-injury-admission | 약 먹고 간수치 올라 입원했을 때
+antibiotic-colitis-admission | 항생제 먹고 설사 심해져 입원했을 때
+steroid-hyperglycemia-admission | 스테로이드 치료 후 혈당 올라 입원했을 때
+anticoagulant-bleeding-admission | 항응고제 먹다 출혈로 입원했을 때
+sleeping-pill-fall-admission | 수면제 복용 후 넘어져 입원했을 때
+waived-policy-cancel | 납입면제된 보험 해지해도 될까
+no-surrender-after-payment | 무해지보험 납입 끝나면 환급금 생기나요
+reduced-paid-up-riders | 감액완납하면 특약은 어떻게 되나요
+cancel-with-policy-loan | 약관대출 있는 보험 해지하면 어떻게 되나요
+auto-debit-stop-lapse | 보험료 자동이체 끊으면 해지되나요
+three-major-diagnosis-budget | 3대 진단비, 예산 적으면 셋 다 넣어야 할까
+budget-renewal-increase | 보험 예산 짤 때 갱신 인상분도 봐야 할까
+disease-or-injury-first | 예산 적으면 질병 보장과 상해 보장 중 뭐부터
+premium-waiver-worth-cost | 납입면제 특약, 보험료 더 내도 넣을까
+irregular-income-premium | 소득이 들쭉날쭉하면 보험료 얼마로 정할까
 child-school-accident | 아이가 학교·학원에서 다쳤을 때 보험 확인
 seventies-insurance | 70대 부모님 보험, 지금 확인할 것
 retiree-couple | 은퇴한 부부의 보험 정리
