@@ -1,6 +1,6 @@
 # 박은숙 보험상담
 
-> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 2095가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
+> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 2135가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
 
 - 운영자: 박은숙 (보험설계사)
 - 상담: 무료 전화 상담, 가입 권유 없음, 전화 010-6378-6964
@@ -274,6 +274,11 @@
 - [스테로이드 치료 후 혈당 올라 입원했을 때](https://parkeunsook-insurance.netlify.app/guide/steroid-hyperglycemia-admission.html): 스테로이드 치료 뒤 혈당이 올라 입원했을 때 당뇨 진단으로 보는지, 진단비와 입원 담보 확인법, 이후 보험 가입 때 고지할 점까지 차분히 정리했습니다.
 - [항응고제 먹다 출혈로 입원했을 때](https://parkeunsook-insurance.netlify.app/guide/anticoagulant-bleeding-admission.html): 항응고제를 먹던 중 코피, 잇몸, 위장, 뇌 출혈로 입원했을 때 질병·상해 구분과 진단비 확인법, 흔한 실수, 청구 전 챙길 서류를 정리했습니다.
 - [수면제 복용 후 넘어져 입원했을 때](https://parkeunsook-insurance.netlify.app/guide/sleeping-pill-fall-admission.html): 수면제나 신경안정제를 먹은 뒤 밤에 넘어져 골절 등으로 입원했을 때 상해 담보와 실손 확인법, 약 복용 고지 문제, 흔한 실수까지 정리했습니다.
+- [수면다원검사 권유받고 보험 가입 앞둘 때](https://parkeunsook-insurance.netlify.app/guide/sleep-test-advised-before-join.html): 수면다원검사를 권유받은 상태에서 새 보험 가입을 앞두고 계실 때 고지 질문에서 볼 점, 검사와 가입 순서, 기존 실손으로 검사비 청구할 때 확인할 것까지 정리했습니다.
+- [양압기 사용 중 가입 심사 서류 요청받을 때](https://parkeunsook-insurance.netlify.app/guide/cpap-user-underwriting-request.html): 양압기를 쓰는 중에 보험 가입 심사에서 소견서나 진료 기록 제출을 요청받았을 때 준비할 서류, 사용 상태를 설명하는 방법, 흔한 실수와 상담이 필요한 경우를 정리했습니다.
+- [졸음운전 사고 후 기면증 진단받았을 때](https://parkeunsook-insurance.netlify.app/guide/drowsy-crash-narcolepsy-diagnosis.html): 졸음운전 사고를 낸 뒤 기면증 진단까지 받았을 때 자동차보험과 운전자보험, 내 상해·질병 담보에서 확인할 점, 합의 전 주의할 일과 전문가 도움이 필요한 경우를 정리했습니다.
+- [아이 몽유병·야경증 진료받을 때 보험](https://parkeunsook-insurance.netlify.app/guide/child-sleepwalking-night-terror.html): 아이가 자다가 걸어 다니거나 소리 지르며 깨서 몽유병·야경증 진료를 받을 때 어린이보험과 실손에서 볼 점, 자다 다친 경우 청구, 나중 가입 때 고지할 것을 정리했습니다.
+- [수면제 끊은 뒤 보험 가입할 때 고지](https://parkeunsook-insurance.netlify.app/guide/sleeping-pill-stopped-join.html): 수면제를 먹다가 끊은 뒤 보험 가입을 앞두고 계실 때 질문서의 투약 기간 문항을 읽는 법, 처방 기록 확인하는 방법, 흔한 실수와 상담이 필요한 경우를 정리했습니다.
 
 ## 진단비 · 특약
 
@@ -703,6 +708,11 @@
 - [동정맥루 수술 권유받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/av-fistula-surgery-recommended.html): 혈액투석을 앞두고 팔에 동정맥루 수술을 권유받았을 때, 수술비 담보와 실비 청구, 투석 시작 전에 해지나 변경을 서두르면 안 되는 이유와 준비할 서류를 정리했습니다.
 - [용혈성빈혈 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/hemolytic-anemia-diagnosed.html): 정밀검사 끝에 용혈성빈혈 진단을 받았을 때, 진단비와 실비 청구에서 확인할 점, 산정특례 여부, 진단 직후 해지나 신규 가입을 서두르면 안 되는 이유를 정리했습니다.
 - [빈혈로 수혈 권유받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/anemia-transfusion-recommended.html): 심한 빈혈로 수혈을 권유받았을 때, 수혈 비용의 실비 청구와 입원 담보 확인법, 원인 검사와 함께 챙길 서류, 수혈 이력 때문에 생기는 가입 고지 문제까지 정리했습니다.
+- [통풍 발작으로 응급실 갔을 때 보험](https://parkeunsook-insurance.netlify.app/guide/gout-attack-er-visit.html): 밤중에 통풍 발작으로 응급실에 다녀왔다면 실손 통원·입원 구분, 응급실 비용 중 본인 부담 항목, 관절 검사비 청구, 이후 가입 고지까지 순서대로 정리했습니다.
+- [지방간 섬유화 진행 판정 받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/fatty-liver-fibrosis-progressed.html): 추적검사에서 지방간이 섬유화로 진행됐다는 판정을 받았다면 간 관련 진단비 지급 조건, 실손 검사비 청구, 새 가입 때 고지할 내용까지 순서대로 확인할 점을 정리했습니다.
+- [고지혈증약 먹고 근육통 생겼을 때 보험](https://parkeunsook-insurance.netlify.app/guide/statin-muscle-pain-side-effect.html): 고지혈증약 복용 중 근육통이 생겨 검사를 받거나 약을 바꿨다면 실손 검사비 청구, 입원했을 때 확인할 담보, 약 변경 이력의 가입 고지까지 차례로 정리했습니다.
+- [이유 없이 체중 줄어 검사받을 때 보험](https://parkeunsook-insurance.netlify.app/guide/unexplained-weight-loss-workup.html): 특별한 이유 없이 체중이 줄어 내시경이나 CT 같은 검사를 권유받았다면 실손 검사비 청구, 결과 전 가입과 해지를 미뤄야 하는 이유, 준비할 서류를 정리했습니다.
+- [비만대사수술 후 합병증으로 재입원했을 때](https://parkeunsook-insurance.netlify.app/guide/bariatric-complication-readmission.html): 비만대사수술 뒤 누출이나 협착, 영양 문제로 다시 입원했다면 합병증 치료비 실손 청구, 수술비 담보 확인, 재입원 기간 계산과 준비할 서류를 정리했습니다.
 
 ## 보험 구조 이해
 
@@ -970,6 +980,11 @@
 - [부모님 보험 해지, 수익자 자녀 동의 필요할까](https://parkeunsook-insurance.netlify.app/guide/parents-cancel-beneficiary-consent.html): 부모님 보험을 해지할 때 수익자인 자녀의 동의가 필요한지, 해지 권한은 누구에게 있는지, 해지환급금은 누가 받는지, 해지 전 가족이 함께 확인할 점을 정리했습니다.
 - [재가급여·시설급여 특약, 부모님께 뭐가 맞을까](https://parkeunsook-insurance.netlify.app/guide/ltc-home-vs-facility-rider.html): 장기요양 재가급여 특약과 시설급여 특약의 차이, 부모님 돌봄 계획에 따라 어느 쪽이 맞는지, 지급 등급과 지급 방식처럼 가입 전 약관에서 확인할 조건을 정리했습니다.
 - [부모님 치매보험과 간병보험, 하나만 고른다면](https://parkeunsook-insurance.netlify.app/guide/parents-dementia-or-care-insurance.html): 부모님 보험료 여유가 하나뿐일 때 치매보험과 간병보험 중 무엇을 먼저 볼지, 보장 범위의 차이와 가족 상황에 따른 선택 기준, 기존 보험에서 확인할 특약을 정리했습니다.
+- [보장 분석 결과표, 어떻게 읽어야 할까](https://parkeunsook-insurance.netlify.app/guide/coverage-report-read.html): 보장 분석 결과표를 받았는데 무엇부터 봐야 할지 막막할 때, 담보 구분과 가입금액, 만기와 갱신 여부, 부족·과다 표시를 읽는 순서를 차분히 정리했습니다.
+- [내 보험 조회에 안 나오는 보험도 있을까](https://parkeunsook-insurance.netlify.app/guide/policy-lookup-missing.html): 통합 보험 조회를 했는데 가입한 보험이 안 보일 때, 조회에서 빠질 수 있는 계약 유형과 반영 시점, 따로 확인하는 방법을 보험설계사가 차분히 정리했습니다.
+- [보장 분석 결과가 내가 알던 것과 다를 때](https://parkeunsook-insurance.netlify.app/guide/analysis-result-mismatch.html): 있는 줄 알았던 보장이 보장 분석 결과에 없거나 금액이 다르게 나올 때, 담보 분류와 만기·갱신 종료, 자료 시점 차이 등 흔한 원인과 확인 순서를 정리했습니다.
+- [보장 분석 결과지, 받아서 보관해도 될까](https://parkeunsook-insurance.netlify.app/guide/analysis-report-keep.html): 보장 분석을 받은 뒤 결과지를 달라고 해도 되는지, 받으면 무엇을 확인하고 어떻게 보관하면 좋은지, 나중에 비교할 때 쓰는 방법까지 차분히 정리했습니다.
+- [보장 분석 받으면 기록이 남아 불리할까](https://parkeunsook-insurance.netlify.app/guide/analysis-record-disadvantage.html): 보장 분석을 받거나 내 보험을 조회하면 신용점수나 나중의 보험 가입 심사에 불리한 기록이 남는지 궁금할 때, 상담과 가입 신청의 차이를 중심으로 정리했습니다.
 
 ## 가족 · 연령별 보험
 
@@ -1329,6 +1344,16 @@
 - [입사 직후 다쳤는데 단체보험 될까](https://parkeunsook-insurance.netlify.app/guide/new-hire-injured-before-group-cover.html): 입사 직후 단체보험 가입 처리 전에 다쳤을 때 보장 개시 시점 확인법, 개인 실손과 산재의 관계, 신입사원이 흔히 하는 실수와 준비할 서류를 정리했습니다.
 - [자취방에 도둑 들었을 때 보험](https://parkeunsook-insurance.netlify.app/guide/studio-apartment-burglary.html): 자취방에 도둑이 들었을 때 먼저 할 신고와 현장 보존, 가재도구 도난 담보가 있는지 확인하는 법, 세입자가 흔히 하는 실수와 준비할 서류를 정리했습니다.
 - [대학 기숙사에서 누수 피해 냈을 때](https://parkeunsook-insurance.netlify.app/guide/college-dorm-leak-liability.html): 대학 기숙사에서 내 실수로 물이 새 아래층이나 룸메이트 물건에 피해를 냈을 때 먼저 할 일, 일상배상책임 특약 확인법, 흔한 실수와 준비할 서류를 정리했습니다.
+- [고속도로 연쇄추돌 사고 났을 때 보험 처리](https://parkeunsook-insurance.netlify.app/guide/highway-pileup-accident.html): 명절 귀성길 고속도로 연쇄추돌 사고가 났을 때 먼저 할 일과 미뤄야 할 일, 과실 판단이 복잡한 이유, 내 자동차보험과 상해보험에서 확인할 점을 정리했습니다.
+- [명절 음식 하다 기름에 화상 입었을 때](https://parkeunsook-insurance.netlify.app/guide/holiday-cooking-oil-burn.html): 명절에 전이나 튀김을 하다 뜨거운 기름에 화상을 입었을 때 응급 진료 후 챙길 서류, 실손과 화상 특약에서 확인할 점, 친척이 다친 경우의 배상책임을 정리했습니다.
+- [떡이 목에 걸려 응급실 갔을 때 보험](https://parkeunsook-insurance.netlify.app/guide/rice-cake-choking-er.html): 명절에 떡을 드시다 목에 걸려 응급실에 다녀온 경우, 상해와 질병 구분이 갈리는 이유와 실손·상해 담보 청구 때 확인할 서류, 흔히 놓치는 점을 정리했습니다.
+- [송년회 술자리에서 일행을 다치게 했을 때](https://parkeunsook-insurance.netlify.app/guide/year-end-party-companion-fall.html): 송년회 술자리에서 부딪히거나 붙잡다 일행이 넘어져 다쳤을 때, 일상생활배상책임 특약으로 처리될 수 있는지와 고의·다툼으로 보일 때의 차이, 합의 전 확인할 점을 정리했습니다.
+- [아파트 단지에서 택배 차량에 치였을 때](https://parkeunsook-insurance.netlify.app/guide/apartment-delivery-truck-hit.html): 연말 선물 배송이 몰리는 시기에 아파트 단지나 주차장에서 택배 차량에 치여 다쳤을 때, 먼저 할 일과 차량 보험·공제 확인, 내 보험 청구와 합의 전 주의할 점을 정리했습니다.
+- [영유아검진 발달 심화평가 권유받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/dev-checkup-recheck-join.html): 영유아검진에서 발달 심화평가를 권유받았을 때 어린이보험 가입과 고지를 어떻게 봐야 하는지, 기존 계약에서 확인할 것과 흔한 실수를 보험설계사가 정리했습니다.
+- [장애 자녀가 남에게 피해 줬을 때 배상](https://parkeunsook-insurance.netlify.app/guide/disabled-child-damage-liability.html): 발달장애 등 장애가 있는 자녀가 남의 물건을 파손하거나 다치게 했을 때 일상생활배상책임으로 볼 수 있는지, 먼저 할 일과 피해야 할 실수를 정리했습니다.
+- [아이 장애 판정 후 어린이보험 장해 청구](https://parkeunsook-insurance.netlify.app/guide/child-disability-claim-kids-policy.html): 아이가 장애 정도 판정을 받은 뒤 어린이보험 후유장해를 청구할 수 있는지, 장애 판정과 보험 장해의 차이, 판정 시기와 서류, 흔한 실수를 정리했습니다.
+- [장애 아이 보조기기 교체할 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/disabled-child-aid-replacement.html): 아이가 자라 맞춤 휠체어나 자세보조용구, 하지 보조기를 바꿔야 할 때 건강보험 보장구 지원과 실손 청구를 어떻게 나눠 볼지, 먼저 확인할 것을 정리했습니다.
+- [활동지원 중 장애 자녀 다쳤을 때 보험](https://parkeunsook-insurance.netlify.app/guide/disabled-child-hurt-activity-support.html): 활동지원사와 외출하거나 돌봄을 받는 중에 장애 자녀가 다쳤을 때 자녀 본인 보험과 기관 배상보험을 어떻게 나눠 볼지, 먼저 할 일과 흔한 실수를 정리했습니다.
 
 ## 상품별 가이드
 
@@ -1864,6 +1889,16 @@
 - [일산화탄소 중독 뒤 기억력 떨어졌을 때](https://parkeunsook-insurance.netlify.app/guide/co-poisoning-delayed-symptoms.html): 일산화탄소 중독 치료 뒤 몇 주 지나 기억력 저하나 무기력이 나타났을 때 보험 확인 순서입니다. 지연성 후유증 진료 기록, 후유장해 평가 시기, 놓치기 쉬운 점을 정리했습니다.
 - [작업 중 감전 사고 당했을 때 보험](https://parkeunsook-insurance.netlify.app/guide/workplace-electrocution-accident.html): 일하다 감전 사고를 당했을 때 산재와 개인보험을 함께 확인하는 순서입니다. 늦게 나타나는 심장·신경 증상, 직업 고지 문제, 회사와의 합의 전 주의할 점을 정리했습니다.
 - [중증 화상으로 피부이식 앞뒀을 때](https://parkeunsook-insurance.netlify.app/guide/severe-burn-skin-graft.html): 중증 화상으로 피부이식 수술을 앞두고 있을 때 보험 확인 순서입니다. 화상 담보와 수술비, 화상전문병원 장기 입원, 구축 재건과 후유장해, 서두르면 안 되는 일을 정리했습니다.
+- [문신 제거 후 흉터 남았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/tattoo-removal-scar.html): 문신 제거 레이저 후 흉터나 색소 변화가 남았을 때 실손과 상해 담보에서 볼 점, 병원 책임 확인 방법, 흔한 실수와 상담 전 준비할 서류까지 정리했습니다.
+- [왁싱숍에서 화상 입었을 때 보험](https://parkeunsook-insurance.netlify.app/guide/waxing-shop-burn.html): 왁싱숍에서 뜨거운 왁스에 화상을 입거나 피부가 벗겨졌을 때 업체 배상책임과 내 실손·상해 담보를 나눠 보는 법, 남길 기록과 흔한 실수를 정리했습니다.
+- [홈케어 미용기기 쓰다 화상 입었을 때](https://parkeunsook-insurance.netlify.app/guide/home-beauty-device-burn.html): 집에서 고주파·LED·제모 등 홈케어 미용기기를 쓰다 화상이나 피부 손상을 입었을 때 제조사 책임과 내 실손·상해 담보, 남길 증거와 흔한 실수를 정리했습니다.
+- [해외에서 미용 시술 후 부작용 생겼을 때](https://parkeunsook-insurance.netlify.app/guide/overseas-cosmetic-procedure-complication.html): 해외에서 미용 시술이나 성형을 받고 귀국 후 부작용이 생겼을 때 국내 실손과 여행자보험에서 볼 점, 현지 병원 기록 챙기는 법과 흔한 실수를 정리했습니다.
+- [치아미백 후 잇몸 화상·시림 생겼을 때](https://parkeunsook-insurance.netlify.app/guide/teeth-whitening-gum-burn.html): 치아미백 뒤 잇몸이 하얗게 벗겨지거나 시림이 오래갈 때 시술한 곳의 책임과 실손·치아보험에서 볼 점, 남길 기록과 흔한 실수를 보험설계사가 정리했습니다.
+- [보험금 받으면 신용점수 떨어질까](https://parkeunsook-insurance.netlify.app/guide/payout-credit-score.html): 보험금을 받으면 신용점수가 떨어지는지, 신용평가에 반영되는 정보와 아닌 정보, 보험계약대출과 연체가 있을 때 달라지는 점, 확인 순서까지 보험설계사가 정리했습니다.
+- [보험금 받으면 실업급여 깎이나요](https://parkeunsook-insurance.netlify.app/guide/payout-unemployment-benefit.html): 실업급여를 받는 중에 보험금을 받으면 감액되는지, 근로소득과 보험금의 차이, 아파서 구직활동을 못 할 때 확인할 제도와 고용센터 문의 요령까지 보험설계사가 정리했습니다.
+- [보험금 받으면 국가장학금 구간 오를까](https://parkeunsook-insurance.netlify.app/guide/payout-national-scholarship.html): 가족이 보험금을 받으면 국가장학금 학자금 지원구간이 오르는지, 소득과 금융재산의 차이, 조사 기준 시점과 보험금 사용처에 따라 달라지는 점까지 보험설계사가 정리했습니다.
+- [보험금 받으면 근로장려금 못 받나요](https://parkeunsook-insurance.netlify.app/guide/payout-earned-income-tax-credit.html): 보험금을 받으면 근로장려금을 못 받는지, 총소득 기준과 재산 기준의 차이, 재산 판정 기준일과 저축성 보험의 이자처럼 따로 볼 부분까지 보험설계사가 정리했습니다.
+- [보험금 받으면 국민연금 보험료 오를까](https://parkeunsook-insurance.netlify.app/guide/payout-national-pension-premium.html): 보험금을 받으면 국민연금 보험료가 오르는지, 기준소득월액에 들어가는 소득과 보험금의 차이, 아파서 소득이 끊겼을 때 확인할 납부예외까지 보험설계사가 정리했습니다.
 
 ## 가입 · 계약 제도
 
@@ -2126,3 +2161,8 @@
 - [감액완납하면 특약은 어떻게 되나요](https://parkeunsook-insurance.netlify.app/guide/reduced-paid-up-riders.html): 감액완납을 하면 특약이 유지되는지 사라지는지, 갱신형 특약과 실손 특약은 어떻게 되는지, 신청 전에 꼭 확인할 보장 변화와 되돌리기 어려운 점을 보험설계사가 정리했습니다.
 - [약관대출 있는 보험 해지하면 어떻게 되나요](https://parkeunsook-insurance.netlify.app/guide/cancel-with-policy-loan.html): 보험계약대출이 남은 보험을 해지하면 대출금과 이자가 어떻게 정리되는지, 환급금이 줄어드는 이유와 해지 전에 상환과 유지를 비교하는 방법을 보험설계사가 정리했습니다.
 - [보험료 자동이체 끊으면 해지되나요](https://parkeunsook-insurance.netlify.app/guide/auto-debit-stop-lapse.html): 보험료 자동이체를 끊으면 보험이 바로 해지되는지, 미납 후 실효까지의 과정과 해지환급금, 부활 가능 여부, 정말 해지하려면 해야 할 일을 보험설계사가 정리했습니다.
+- [귀국 후 실손 보험료 환급 신청할 때](https://parkeunsook-insurance.netlify.app/guide/silson-refund-after-return-abroad.html): 해외에 오래 머물다 귀국한 뒤 실손 보험료 환급을 신청하려 할 때, 대상인지 확인하는 방법과 출입국 서류, 흔한 실수, 상담이 필요한 경우를 정리했습니다.
+- [외국인 근로자 실손 가입 거절됐을 때](https://parkeunsook-insurance.netlify.app/guide/foreign-worker-silson-declined.html): 외국인 근로자의 실손 가입이 거절됐을 때 체류 자격과 남은 기간, 서류, 병력 중 무엇이 문제인지 확인하는 방법과 다시 청약하기 전 주의할 점을 정리했습니다.
+- [귀화 후 주민등록번호 생겼을 때 보험](https://parkeunsook-insurance.netlify.app/guide/naturalized-resident-number-insurance.html): 결혼이민자 등이 귀화해 주민등록번호와 이름이 바뀌었을 때, 외국인등록번호로 가입한 보험 정보를 바꾸는 순서와 필요한 서류, 흔한 실수를 정리했습니다.
+- [재외국민 한국 와서 치료받을 때 실손](https://parkeunsook-insurance.netlify.app/guide/overseas-korean-home-treatment-silson.html): 해외에 살면서 한국에 들어와 치료받을 때 실손이 되는지, 납입중지 여부와 건강보험 자격에 따라 달라지는 점, 진료 전에 확인할 서류를 정리했습니다.
+- [외국인 근로자 출국 전 보험 정리할 때](https://parkeunsook-insurance.netlify.app/guide/foreign-worker-leaving-korea-insurance.html): 체류 기간이 끝나 출국을 앞둔 외국인 근로자가 미청구 병원비, 실손 유지와 해지, 국내 계좌 정리 순서를 어떻게 챙기면 좋은지 확인할 점을 정리했습니다.
