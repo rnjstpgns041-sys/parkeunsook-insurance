@@ -1818,11 +1818,51 @@ payout-unemployment-benefit | 보험금 받으면 실업급여 깎이나요
 payout-national-scholarship | 보험금 받으면 국가장학금 구간 오를까
 payout-earned-income-tax-credit | 보험금 받으면 근로장려금 못 받나요
 payout-national-pension-premium | 보험금 받으면 국민연금 보험료 오를까
+nhis-assault-injury-inquiry | 건강보험공단 폭행 상해 조사 안내 받았을 때
+crime-victim-relief-fund-insurance | 범죄피해자 구조금 신청할 때 보험 확인
+stalking-dating-violence-treatment | 스토킹·교제폭력 피해 진료, 보험 청구 전 확인
+random-assault-unknown-attacker | 묻지마 폭행 당했는데 가해자를 모를 때
+home-robbery-injury-theft | 집에 강도 들어 다쳤을 때 상해·도난 보상
+seoul-hospital-commute-costs | 지방에서 서울 큰 병원 다닐 때 보험 확인
+transfer-repeat-imaging-silson | 병원 옮겨 MRI·CT 다시 찍을 때 실비
+inpatient-transfer-university-hospital | 입원 중 대학병원으로 옮길 때 보험
+referral-back-local-clinic | 대학병원에서 동네 병원으로 회송될 때 보험
+diagnosis-surgery-different-hospitals | 진단 병원과 수술 병원이 다를 때 청구
+stage-crew-insurance | 무대·공연 스태프 보험, 설치·철거 중 추락
+pet-groomer-insurance | 반려동물 미용사 보험, 물림 부상과 고객견 배상
+wedding-photo-loss-claim | 웨딩 촬영본 날려 배상 요구받았을 때
+guest-instructor-student-injury | 출강 강사 수업 중 수강생이 다쳤을 때
+youtube-filming-property-damage | 유튜브 촬영하다 남의 물건 망가뜨렸을 때
+colon-adenoma-pathology-result | 대장 용종 결과 선종이라고 들었을 때
+breast-biopsy-recommended | 유방 조직검사 권유받았을 때 보험 확인
+cervical-dysplasia-followup-join | 자궁경부 이형성증 추적 중 보험 가입할 때
+lung-nodule-followup-ct-silson | 폐결절 추적 CT 실비 청구, 검진과 구분
+gastric-adenoma-turned-cancer | 위 선종 떼고 조기위암으로 나왔을 때
+roof-snow-removal-fall | 지붕 눈 치우다 떨어져 다쳤을 때
+building-icicle-owner-liability | 내 건물 고드름에 행인이 다쳤을 때
+frostbite-amputation-disability | 동상으로 손가락·발가락 절단했을 때
+black-ice-family-passenger-injury | 블랙아이스 사고로 가족 동승자 다쳤을 때
+icy-slip-knocked-down-other | 빙판길에 미끄러지며 남을 넘어뜨렸을 때
+testosterone-injection-disclosure | 남성호르몬 주사 맞는 중, 보험 가입 고지
+ed-medication-disclosure | 발기부전약 처방받았을 때 보험 가입 고지
+hemorrhoid-postop-bleeding | 치질 수술 후 출혈로 다시 병원 갔을 때
+premature-ejaculation-silson | 조루 치료 실비 될까, 진료 전 확인할 것
+peyronies-disease-diagnosed | 페이로니병 진단받았을 때 보험 확인
+mobile-policy-certificate-valid | 모바일 보험증권도 종이 증권과 같을까
+summary-vs-terms-difference | 상품설명서와 약관, 뭐가 다른가요
+policy-reissue-after-change | 계약 변경 후 보험증권 다시 받아야 할까
+disclosure-record-check | 가입 때 고지한 내용, 어디서 확인하나요
+surgery-table-in-terms | 약관 속 수술분류표, 어디서 찾나요
 motorcycle-insurance | 오토바이 운전자라면 확인할 보험
 long-term-care-insurance | 장기요양등급 연계 보험 살펴보기
 income-protection | 아파서 일을 못 할 때, 소득보장 보험
 single-premium-insurance | 일시납 보험, 가입 전 따져볼 것
 lifelong-health-insurance | 100세 만기 건강보험, 장단점 살펴보기
+annuity-cancel-during-payout | 연금 받는 중에 연금보험 해지할 수 있나요
+retirement-lump-sum-premium-prepay | 퇴직금으로 남은 보험료 미리 내도 될까
+over-100-maturity-policy | 100세 넘으면 100세 만기 보험은 어떻게 되나요
+cancer-cover-keep-in-70s | 70대에 암 진단비 계속 유지해야 할까
+annuity-premium-unpaid-after-retire | 은퇴 후 연금보험료 못 내면 연금은 어떻게 되나요
 diagnosis-code-check | 진단서 질병코드, 청구 전에 확인하는 법
 hospital-transfer-claim | 병원을 옮겼을 때 보험금 청구 서류
 dormant-insurance-money | 잊고 있던 휴면보험금·미청구 환급금 찾기
