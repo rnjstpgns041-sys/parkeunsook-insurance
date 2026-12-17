@@ -1863,6 +1863,46 @@ retirement-lump-sum-premium-prepay | 퇴직금으로 남은 보험료 미리 내
 over-100-maturity-policy | 100세 넘으면 100세 만기 보험은 어떻게 되나요
 cancer-cover-keep-in-70s | 70대에 암 진단비 계속 유지해야 할까
 annuity-premium-unpaid-after-retire | 은퇴 후 연금보험료 못 내면 연금은 어떻게 되나요
+group-claim-after-resignation | 퇴사 후 재직 중 진료비, 단체보험 청구될까
+contract-gap-injury | 계약직 재계약 공백기에 다쳤을 때 보험
+retiree-group-insurance-offer | 퇴직자 단체보험 가입 안내 받았을 때
+sickness-allowance-insurance-claim | 상병수당 받는 중 보험금 청구해도 될까
+parental-leave-resign-family-cover | 육아휴직 후 퇴사할 때 가족 보장 점검
+kids-winter-ski-camp-injury | 겨울방학 스키캠프에서 아이가 다쳤을 때
+vacation-academy-walk-injury | 방학 학원 오가는 길에 아이가 다쳤을 때
+kids-bunk-bed-fall | 아이가 이층침대에서 떨어졌을 때 보험
+home-alone-child-injury | 혼자 집에 있던 아이가 다쳤을 때 보험
+vacation-care-class-injury | 방학 돌봄교실에서 아이가 다쳤을 때
+ovarian-hyperstimulation-claim | 난소과자극증후군 입원, 보험 청구 전 확인할 것
+egg-freezing-insurance | 난자 동결 실비 될까, 시술 전 확인할 것
+vasectomy-reversal-insurance | 정관 복원 수술 실비 될까, 먼저 확인할 것
+gyn-surgery-pregnancy-planning | 자궁근종·내막증 수술 후 임신 준비, 보험 점검
+ivf-pregnancy-fetal-insurance | 시험관 임신 태아보험, 가입 전 확인할 것
+car-hit-cyclist-driver | 운전 중 자전거를 쳤을 때 운전자 보험
+car-door-opening-crash | 차 문 열다 자전거·오토바이와 부딪혔을 때
+parking-lot-reverse-pedestrian | 주차장 후진하다 보행자를 쳤을 때
+parking-pillar-gate-crash | 주차장 기둥·차단기 들이받았을 때 보험
+rental-car-repair-bill-after-return | 렌터카 반납 후 수리비 청구받았을 때
+deceased-unclaimed-diagnosis-benefit | 고인이 생전에 못 받은 진단비 청구
+injured-during-funeral | 장례 치르다 다쳤을 때 보험 확인
+deceased-home-fire-insurance | 고인 명의 주택 화재보험, 집 정리 전 확인
+heir-abroad-death-benefit-claim | 해외 사는 상속인, 사망보험금 청구 서류
+minor-child-share-death-benefit | 배우자 사망보험금, 미성년 자녀 몫 청구
+candle-baking-class-burn | 캔들·베이킹 클래스에서 화상 입었을 때
+craft-class-hurt-other-student | 공방 수업 중 다른 수강생 다치게 했을 때
+resin-craft-skin-burn | 레진 공예 하다 피부 화상·발진 생겼을 때
+helping-friend-home-repair-injury | 지인 집 수리 도와주다 다쳤을 때 보험
+rusty-nail-puncture-tetanus | 녹슨 못에 찔렸을 때 파상풍 주사와 보험
+hospital-payback-offer | 병원 페이백 제안, 받아도 괜찮을까
+friend-staged-accident-offer | 지인이 사고 내고 보험금 나누자고 할 때
+clinic-busted-patient-liability | 다닌 병원이 보험사기 적발, 나도 처벌될까
+many-policies-fraud-worry | 보험 여러 개 있으면 사기 의심받을까
+claim-broker-offer | 보험금 더 받아준다는 브로커, 믿어도 될까
+divorce-property-division-surrender-value | 이혼 재산분할에 보험 해지환급금도 들어갈까
+divorce-child-policy-ex-spouse-holder | 이혼 후 아이 보험, 전 배우자가 계약자라면
+common-law-spouse-couple-driver-rider | 사실혼 배우자도 부부한정 운전 되나요
+stepparent-as-policyholder-for-stepchild | 재혼 배우자 자녀 보험, 내가 계약자 돼도 될까
+divorce-ex-spouse-premium-autopay | 이혼 후 전 배우자 보험료, 내 통장 끊어도 될까
 diagnosis-code-check | 진단서 질병코드, 청구 전에 확인하는 법
 hospital-transfer-claim | 병원을 옮겼을 때 보험금 청구 서류
 dormant-insurance-money | 잊고 있던 휴면보험금·미청구 환급금 찾기
