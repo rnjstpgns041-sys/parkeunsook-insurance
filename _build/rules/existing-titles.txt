@@ -1903,11 +1903,51 @@ divorce-child-policy-ex-spouse-holder | 이혼 후 아이 보험, 전 배우자�
 common-law-spouse-couple-driver-rider | 사실혼 배우자도 부부한정 운전 되나요
 stepparent-as-policyholder-for-stepchild | 재혼 배우자 자녀 보험, 내가 계약자 돼도 될까
 divorce-ex-spouse-premium-autopay | 이혼 후 전 배우자 보험료, 내 통장 끊어도 될까
+abdominal-aortic-aneurysm-found | 복부 대동맥류 소견 나왔을 때 보험 확인
+carotid-stenosis-procedure-recommended | 경동맥 협착 수술·스텐트 권유받았을 때
+ivc-filter-recommended | 하대정맥 필터 시술 권유받았을 때 보험
+renal-artery-stenosis-found | 신장동맥 협착 소견 나왔을 때 보험 확인
+acute-leg-artery-occlusion-surgery | 다리 동맥 혈전으로 응급 수술받았을 때
 diagnosis-code-check | 진단서 질병코드, 청구 전에 확인하는 법
 hospital-transfer-claim | 병원을 옮겼을 때 보험금 청구 서류
 dormant-insurance-money | 잊고 있던 휴면보험금·미청구 환급금 찾기
 accident-report-writing | 상해 사고 경위서 쓰는 법
 claim-power-of-attorney | 위임장으로 보험금 대리 청구하기
+flood-recovery-volunteer-injury | 수해 복구 봉사 중 다쳤을 때 보험
+religious-facility-event-injury | 종교시설 행사 중 다쳤을 때 보험
+hiking-club-leader-liability | 산악회 산행대장, 회원 사고 책임 물을 때
+apartment-resident-event-injury | 아파트·마을 행사에서 다쳤을 때 보험
+church-van-volunteer-driver-accident | 교회 차량 봉사 운전 중 사고 났을 때
+pension-room-damage-liability | 펜션 객실 기물 파손, 배상 요구받았을 때
+lodging-belongings-stolen | 여행 숙소에서 소지품 도난당했을 때
+lodging-parking-car-damaged | 숙소 주차장에서 내 차가 긁혔을 때
+travel-er-followup-near-home | 여행지 응급실 다녀온 뒤 집 근처 병원 치료
+lodging-room-fire-liability | 숙소 객실에 불을 냈을 때 배상 확인
+immunotherapy-noncovered-recommended | 면역항암제 비급여 권유받았을 때 보험 확인
+oral-targeted-drug-silson | 먹는 표적항암제 약값, 실비 청구할 때
+overseas-heavy-ion-therapy | 해외 중입자치료 받으러 갈 때 보험 확인
+cancer-clinical-trial-offered | 암 임상시험 참여 권유받았을 때 보험
+cancer-silson-limit-reached | 암 치료 중 실비 한도 다 찼을 때
+senior-center-fall-injury | 경로당에서 넘어져 다쳤을 때 보험
+welfare-center-exercise-class-injury | 복지관 운동교실에서 다쳤을 때 보험
+senior-driver-pedal-error-accident | 고령 운전자 페달 착각 사고 났을 때
+grandchild-injured-in-grandparent-care | 손주 돌보다 손주가 다쳤을 때 보험
+senior-job-third-party-injury | 노인일자리 중 남을 다치게 했을 때
+petting-zoo-animal-cafe-bite | 동물체험 카페·농장에서 물렸을 때 보험
+monkey-dog-bite-abroad-rabies | 해외여행 중 원숭이·개에 물렸을 때
+wild-boar-attack-hiking | 등산 중 멧돼지에게 다쳤을 때 보험
+bike-fall-animal-darted-out | 자전거 타다 동물이 튀어나와 넘어졌을 때
+child-dog-bite-scar-settlement | 아이가 남의 개에 물려 흉터 남았을 때
+silson-diagnosis-claim-same-time | 실비랑 진단비 같이 청구할 수 있나요
+group-personal-claim-together | 단체보험이랑 개인보험 같이 청구하는 법
+dental-and-silson-same-treatment | 치과 치료, 치아보험이랑 실비 둘 다 되나
+disability-claim-multiple-policies | 후유장해 보험 여러 개, 진단서 하나로 될까
+one-surgery-multiple-surgery-riders | 수술 한 번에 수술비 특약 여러 개 다 나오나
+lifelong-coverage-ad-meaning | 평생 보장 보험이라는 말, 정말 평생일까
+no-underwriting-ad-meaning | 무심사 보험, 정말 아무 조건 없이 될까
+premium-from-price-ad | 보험료 월 몇천 원부터, 내 보험료도 그럴까
+diagnosis-instant-payout-ad | 진단만 받으면 바로 지급, 조건은 없을까
+no-renewal-premium-fixed-ad | 갱신 없음 보험, 보험료 정말 안 오를까
 premium-autopay-change | 보험료 자동이체 계좌·카드 바꾸는 법과 주의점
 coverage-reduction-request | 감액 신청, 보장을 줄일 때 알아둘 점
 find-my-policies | 내가 가입한 보험 한 번에 조회하기
