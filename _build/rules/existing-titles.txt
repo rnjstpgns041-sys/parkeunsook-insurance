@@ -1993,11 +1993,51 @@ premium-direct-deposit | 보험료 자동이체 말고 직접 내도 될까
 e-cigarette-nonsmoker-discount | 전자담배 피워도 비흡연 할인 될까
 healthy-body-discount-test-prep | 건강체 할인 검사 전에 뭘 조심해야 할까
 third-child-multi-child-discount | 셋째 태어나면 다자녀 할인 받을 수 있나
+marathon-collapse-during-race | 마라톤 대회 중 쓰러졌을 때 보험 확인
+sports-negligent-injury-complaint | 운동 중 상대 부상으로 고소당했을 때
+amateur-tournament-organizer-claim | 생활체육 대회 부상, 주최측 보험 청구
+club-match-mutual-collision | 동호회 경기 중 충돌해 둘 다 다쳤을 때
+club-event-host-participant-injured | 동호회 대회 주최했는데 참가자가 다쳤을 때
+kids-ear-tube-reinsertion | 아이 환기관 재삽입 권유받았을 때 보험
+kids-umbilical-hernia-surgery | 아이 배꼽탈장 수술 권유받았을 때 보험
+kids-congenital-surgery-claim-denied | 아이 수술비, 선천성이라 거절됐을 때
+kids-surgery-history-new-policy | 편도·탈장 수술한 아이, 보험 가입 고지
+kids-surgery-parent-group-insurance | 아이 수술비, 부모 단체보험도 청구될까
+pneumoconiosis-diagnosed-sanjae | 진폐 판정 받았을 때 산재와 개인보험
+special-health-exam-occupational-finding | 특수건강진단 유소견 판정 받았을 때
+sanjae-closed-relapse-reyoyang | 산재 종결 후 허리·어깨 재발했을 때
+customer-abuse-psychiatric-treatment | 고객 폭언으로 정신과 치료받을 때
+overwork-death-family-sanjae-claim | 과로사 의심될 때 유족 산재와 보험
+parents-claimed-my-benefit | 내 보험금을 부모님이 받아 갔을 때
+sibling-cancelled-parents-policy | 형제가 부모님 보험을 해지했을 때
+grandparent-holder-grandchild-policy | 조부모가 계약자인 손주 보험, 바꾸고 싶을 때
+separated-spouse-holds-my-policy | 별거 중 배우자가 계약자인 내 보험
+sibling-kept-parents-payout | 형제가 부모님 보험금을 받아 안 줄 때
+rare-disease-special-copay-registration | 희귀질환 산정특례 등록 안내 받았을 때
+rare-disease-long-diagnosis-claim | 진단까지 몇 년 걸린 희귀질환 보험 청구
+diagnosis-name-changed-claim | 진단명이 바뀌었을 때 보험금 확인
+kids-rare-disease-diagnosed | 아이 희귀질환 진단받았을 때 보험 확인
+rare-disease-drug-silson | 희귀질환 약값 비급여 처방받았을 때 실비
 gallstone-surgery | 담석·담낭 수술과 보험
 hemorrhoid-surgery | 치질 수술, 보험으로 받을 수 있는 것
 varicose-veins | 하지정맥류 치료와 보험 확인
 sleep-apnea | 수면무호흡증 검사·치료와 보험
 kidney-stone | 요로결석 치료와 보험
+home-hospice-care-insurance | 가정 호스피스 받을 때 보험 확인할 것
+life-sustaining-treatment-decision-claims | 연명의료 중단 결정 후 진료비와 보험
+palliative-care-caregiver-cost | 완화의료 중 간병비, 간병 특약 될까
+terminal-illness-accelerated-death-benefit | 말기 진단받았을 때 사망보험금 선지급
+parents-end-of-life-unclaimed-benefits | 임종 앞둔 부모님, 밀린 보험금 미리 청구
+injury-vs-disease-disability | 상해후유장해와 질병후유장해 차이는 뭔가요
+disaster-vs-injury-terms | 재해와 상해, 같은 말인가요
+pathologic-vs-clinical-diagnosis | 암 병리진단과 임상진단, 뭐가 다른가요
+hospitalization-definition | 보험에서 입원으로 인정되는 기준은
+hairline-crack-fracture | 뼈에 금 간 것도 골절인가요
+material-cause-termination | 보험사 중대사유 해지 통보, 무슨 뜻일까
+undisclosed-unrelated-claim | 고지 안 한 병과 무관한 사고도 보험금 못 받나
+lapse-without-notice | 보험료 미납 안내 못 받았는데 해지됐다면
+discontinued-policy-change | 판매 중지된 보험, 특약 추가나 변경 될까
+insurer-solvency-ratio | 보험사 지급여력비율 낮다는데 괜찮을까
 silson-claim-rejected | 실손 청구 거절됐을 때 먼저 확인할 것
 silson-after-surgery | 실손 보험금 적게 나왔을 때, 수술 후 확인법
 silson-family-check | 가족 실손보험 점검, 한 번에 정리하는 법
