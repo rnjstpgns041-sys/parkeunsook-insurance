@@ -2038,11 +2038,51 @@ undisclosed-unrelated-claim | 고지 안 한 병과 무관한 사고도 보험�
 lapse-without-notice | 보험료 미납 안내 못 받았는데 해지됐다면
 discontinued-policy-change | 판매 중지된 보험, 특약 추가나 변경 될까
 insurer-solvency-ratio | 보험사 지급여력비율 낮다는데 괜찮을까
+asthma-attack-er-admission | 천식 발작으로 응급실 거쳐 입원했을 때
+kids-inhaler-no-diagnosis-disclosure | 흡입기 처방받은 아이, 천식 진단 없어도 고지할까
+immunotherapy-ongoing-join | 알레르기 면역치료 중 보험 가입, 고지할 것
+school-lunch-allergy-reaction | 학교 급식 먹고 아이 알레르기 반응 왔을 때
+allergy-test-disclosure-join | 알레르기 검사 받은 뒤 보험 가입, 고지할까
+rental-studio-fire-landlord | 임대 원룸에 불났을 때 집주인이 할 일
+tenant-leak-downstairs-landlord | 세입자 누수로 아랫집 피해, 집주인 책임은
+vacant-home-accident-owner | 비워둔 집에서 사고 났을 때 보험 확인
+vacant-store-passerby-injury | 빈 상가 앞에서 행인이 다쳤을 때
+building-facade-tile-fell | 건물 외벽 타일 떨어져 피해 났을 때
+firefighter-cancer-public-duty-claim | 소방관 암 진단받았을 때, 공무상 질병과 암보험
+volunteer-firefighter-injury | 의용소방대원 활동 중 다쳤을 때 보험
+special-security-guard-insurance | 특수경비원 보험, 시설 경비와 직업 고지
+responder-trauma-psychiatry | 출동 트라우마로 정신과 진료받을 때 보험
+emergency-dispatch-crash-injury | 긴급출동 중 교통사고로 다쳤을 때 보험
+nonpay-charge-not-explained | 비급여 설명 못 듣고 진료비 냈을 때
+closed-hospital-claim-records | 병원 폐업으로 서류 못 받을 때 실비 청구
+medical-receipt-error-correction | 진료비 영수증이 잘못 발급됐을 때
+extra-bill-after-discharge | 퇴원 후 병원에서 추가 진료비 청구 왔을 때
+sanjae-approved-bill-refund-silson | 산재 승인 후 병원비 돌려받을 때 실비
+phone-identity-theft-insurance-check | 휴대폰 명의도용 당했을 때 보험 확인
+data-breach-notice-insurance-check | 개인정보 유출 통지 받았을 때 보험 점검
+unknown-policy-loan-on-my-policy | 내 보험에 모르는 약관대출이 있을 때
+claim-filed-under-my-name | 내 이름으로 보험금 청구됐다는 연락 받았을 때
+policy-info-changed-without-me | 보험 계좌·연락처가 몰래 바뀌었을 때
+taxi-driver-passenger-alighting-injury | 택시 손님이 타고 내리다 다쳤을 때
+bus-driver-sudden-stop-passenger-fall | 버스 기사, 급정거로 승객이 다쳤을 때
+truck-cargo-fell-on-road | 화물차 적재물이 떨어져 사고 났을 때
+courier-van-crash-downtime | 택배 차량 사고로 일 못 할 때
+designated-driver-injured-between-calls | 대리운전 기사, 콜 이동 중 다쳤을 때
+kids-insurance-30-maturity-end | 어린이보험 30세 만기 끝나면 어떻게 되나
+kids-insurance-extend-maturity | 어린이보험 만기 나중에 늘릴 수 있을까
+fetal-rider-short-term-worth | 태아 특약 짧게 끝나는데 꼭 넣어야 할까
+siblings-kids-insurance-same | 형제 어린이보험 똑같이 들어야 할까
+kids-renewal-rider-premium | 어린이보험 갱신형 담보, 커서 보험료 오를까
 silson-claim-rejected | 실손 청구 거절됐을 때 먼저 확인할 것
 silson-after-surgery | 실손 보험금 적게 나왔을 때, 수술 후 확인법
 silson-family-check | 가족 실손보험 점검, 한 번에 정리하는 법
 silson-with-disease | 지병 있어도 실손보험 가입, 유병자 실손 확인법
 silson-cancel-regret | 실손보험 해지 전, 먼저 확인할 것
+dental-reduction-period-treat-now | 치아보험 감액기간에 치료하면 손해일까
+dental-implant-count-limit | 치아보험 임플란트 몇 개까지 보장될까
+dental-old-crown-replacement | 가입 전 씌운 이, 다시 씌우면 보장될까
+dental-crown-vs-bridge-claim | 치아보험 크라운과 브릿지 뭐가 다를까
+dental-insurance-cancel-after-treatment | 치과 치료 끝나면 치아보험 해지해도 될까
 cancer-amount-check | 내 보험 암 진단비 얼마인지 확인하는 법
 brain-heart-check | 내 보험 뇌혈관·심장 보장 범위 확인하는 법
 surgery-amount-check | 수술하면 보험금이 얼마 나오는지 미리 확인하기
