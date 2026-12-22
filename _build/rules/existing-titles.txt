@@ -2083,6 +2083,46 @@ dental-implant-count-limit | 치아보험 임플란트 몇 개까지 보장될�
 dental-old-crown-replacement | 가입 전 씌운 이, 다시 씌우면 보장될까
 dental-crown-vs-bridge-claim | 치아보험 크라운과 브릿지 뭐가 다를까
 dental-insurance-cancel-after-treatment | 치과 치료 끝나면 치아보험 해지해도 될까
+driving-school-practice-accident | 운전면허 도로주행 연습 중 사고 났을 때
+new-driver-first-accident | 면허 딴 지 얼마 안 돼 사고 냈을 때
+repeat-exam-academy-dorm-injury | 재수 기숙학원에서 다쳤을 때 보험
+exam-stress-treatment-then-join | 수험 스트레스로 진료받은 뒤 보험 가입
+university-student-group-insurance | 대학 학생 단체보험 안내 받았을 때
+ev-charging-fire-neighbor-cars | 전기차 충전 중 불나 옆 차까지 탔을 때
+ebike-battery-fire-common-hallway | 복도에 둔 전기자전거 배터리 불났을 때
+power-strip-defect-fire-liability | 멀티탭 화재, 제품 불량이 의심될 때
+air-fryer-kitchen-fire-smoke | 에어프라이어 화재로 주방이 그을렸을 때
+power-bank-fire-others-property | 보조배터리 불로 남의 물건 태웠을 때
+noise-dispute-mutual-assault | 층간소음 다툼이 쌍방폭행 됐을 때
+parking-scuffle-neighbor-fell | 주차 실랑이 중 이웃이 넘어져 다쳤을 때
+neighbor-vandalized-my-car | 이웃이 내 차를 고의로 파손했을 때
+neighbor-broke-my-belongings | 이웃이 내 물건 망가뜨렸을 때 배상 받는 법
+neighbor-construction-crack | 이웃 공사로 우리 집에 금이 갔을 때
+infant-scald-bath-formula | 아기 목욕물·분유에 화상 입었을 때
+infant-fever-under-100-days-admission | 백일 전 아기 열나서 입원했을 때 보험
+infant-hospitalized-before-insurance | 보험 가입 전 아기가 입원했을 때
+infant-milk-choking-er | 아기가 분유 먹다 숨 막혀 응급실 갔을 때
+infant-car-seat-accident | 카시트 탄 아기, 교통사고 났을 때 보험
+overseas-business-trip-illness | 해외 출장 중 병에 걸렸을 때 산재와 보험
+business-trip-rental-car-crash | 출장지 렌터카 사고, 회사와 내 보험 정리
+company-group-travel-policy-claim | 회사 단체 여행자보험 청구할 때 확인할 것
+overseas-hotel-injury-business-trip | 해외 출장 호텔에서 다쳤을 때 보험 확인
+own-car-business-trip-accident | 내 차로 출장 가다 사고 났을 때 보험
+earthquake-falling-object-injury | 지진 때 떨어진 물건에 다쳤을 때 보험
+nearby-gas-explosion-window-damage | 인근 가스 폭발로 집 유리창이 깨졌을 때
+blackout-shop-fridge-spoilage | 정전으로 가게 냉장 식자재가 상했을 때
+karaoke-pc-room-fire-injury | 노래방·PC방 화재로 다쳤을 때 보험
+workplace-fire-evacuation-injury | 회사 건물 화재로 대피하다 다쳤을 때
+fire-insurance-contents-scope | 화재보험 가재도구, 어디까지 보상되나요
+own-home-water-leak-rider | 누수로 우리 집이 젖으면 보험 되나요
+fire-claim-replacement-vs-actual-value | 화재보험 보상, 새것 값으로 받나요
+fire-temporary-housing-cost | 불나서 집에 못 살면 숙박비 나오나요
+apartment-group-policy-unit-claim | 아파트 단체보험으로 우리 집 피해 청구되나요
+pension-savings-payout-tax | 연금저축보험 연금 받을 때 세금 내나요
+variable-return-check | 변액보험 수익률 어디서 확인하나요
+annuity-withdrawal-payout-effect | 연금보험 중도인출하면 연금이 줄어드나요
+pension-savings-start-age | 연금저축 몇 살부터 연금 받을 수 있나요
+annuity-lump-sum-instead | 연금보험 연금 대신 일시금으로 받을 수 있나요
 cancer-amount-check | 내 보험 암 진단비 얼마인지 확인하는 법
 brain-heart-check | 내 보험 뇌혈관·심장 보장 범위 확인하는 법
 surgery-amount-check | 수술하면 보험금이 얼마 나오는지 미리 확인하기
