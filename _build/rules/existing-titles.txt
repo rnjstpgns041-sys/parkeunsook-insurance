@@ -2123,11 +2123,51 @@ variable-return-check | 변액보험 수익률 어디서 확인하나요
 annuity-withdrawal-payout-effect | 연금보험 중도인출하면 연금이 줄어드나요
 pension-savings-start-age | 연금저축 몇 살부터 연금 받을 수 있나요
 annuity-lump-sum-instead | 연금보험 연금 대신 일시금으로 받을 수 있나요
+wrist-fracture-disability-claim | 손목 골절 후 후유장해 청구할 때
+ankle-fracture-surgery-recommended | 발목 골절 수술 권유받았을 때 보험 확인
+cough-rib-fracture | 기침하다 갈비뼈 금 갔을 때 보험
+achilles-rerupture-diagnosed | 아킬레스건 수술 후 재파열됐을 때
+fracture-nonunion-revision-surgery | 골절 뼈가 안 붙어 재수술할 때 보험
 cancer-amount-check | 내 보험 암 진단비 얼마인지 확인하는 법
 brain-heart-check | 내 보험 뇌혈관·심장 보장 범위 확인하는 법
 surgery-amount-check | 수술하면 보험금이 얼마 나오는지 미리 확인하기
 coverage-shortage-signs | 내 보험 보장이 부족하다는 신호
 rider-expiry-check | 특약 만기가 끝났는지 확인하는 법
+sunrise-trip-hypothermia-er | 해돋이 보러 갔다 저체온증으로 응급실 갔을 때
+countdown-crowd-pushed-someone | 타종 인파 속에서 남을 넘어뜨렸을 때
+home-party-guest-food-poisoning | 홈파티 음식으로 손님이 식중독 걸렸을 때
+new-year-shoulder-stop-rear-ended | 해맞이 가다 갓길 정차 중 추돌당했을 때
+concert-cloakroom-lost-bag | 공연장 물품보관소에 맡긴 짐이 없어졌을 때
+pacemaker-battery-replacement | 심박조율기 배터리 교체 앞두고 보험 확인
+iol-dislocation-after-cataract | 백내장 수술 후 인공수정체 탈구됐을 때
+breast-implant-recall-notice | 유방보형물 리콜 안내 받았을 때 보험
+implanted-device-recall-notice | 체내 의료기기 리콜 통지 받았을 때
+hip-replacement-dislocation | 인공 고관절 탈구됐을 때 보험 확인
+mart-cart-child-fall | 마트 카트에서 아이가 떨어졌을 때
+hit-by-shopper-cart | 마트에서 다른 손님 카트에 다쳤을 때
+store-auto-door-injury | 매장 자동문·유리문에 다쳤을 때
+mart-sampling-booth-injury | 마트 시식 코너에서 다쳤을 때
+broke-item-in-store | 마트에서 물건 깨뜨려 변상 요구받았을 때
+sauna-collapse-family | 사우나에서 쓰러졌을 때 보험과 업소 책임
+jjimjilbang-low-temp-burn | 찜질방 저온화상 입었을 때 보험 청구
+cold-plunge-chest-pain | 냉탕·온탕 오가다 가슴 통증 왔을 때 보험
+bathhouse-scrub-injury | 세신 받다 피부 다쳤을 때 배상과 실비
+jjimjilbang-child-injury | 찜질방에서 아이가 다쳤을 때 보험과 배상
+wedding-photoshoot-injury | 웨딩촬영 중 다쳤을 때 보험 청구
+wedding-reception-food-poisoning | 결혼식 피로연 식중독, 하객이 아플 때
+pregnant-honeymoon-travel-insurance | 임신 중 신혼여행, 여행자보험 확인할 것
+honeymoon-belongings-loss | 신혼여행 중 휴대품 파손·분실했을 때
+wedding-diet-medication-side-effect | 결혼 전 다이어트약 부작용으로 진료받았을 때
+living-alone-hospital-no-guardian | 혼자 사는데 입원하면 간병은 어떻게 하나요
+lonely-death-insurance-prep | 고독사가 걱정될 때 보험으로 준비할 것
+no-family-beneficiary-friend | 가족 없는데 보험 수익자를 친구로 해도 될까
+no-heir-death-benefit | 상속인이 아무도 없으면 사망보험금은
+single-household-daily-liability | 1인 가구 일상배상책임, 본인형이면 될까
+funeral-cost-rider-need | 장례비 특약 꼭 필요할까
+whole-life-for-funeral-cost | 장례비 대비로 종신보험 들어도 될까
+parents-funeral-fund-prep | 부모님 장례비 미리 어떻게 준비할까
+deceased-parent-sangjo-check | 돌아가신 부모님 상조 가입 확인하는 법
+sangjo-cancel-switch-insurance | 상조 해약하고 보험으로 바꿔도 될까
 diabetes-join | 당뇨 있어도 보험 가입할 수 있을까
 hypertension-join | 고혈압 약 먹어도 보험 가입할 수 있을까
 cancer-survivor-join | 암 치료 후 보험 다시 가입할 수 있을까
