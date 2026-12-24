@@ -1,6 +1,6 @@
 # 박은숙 보험상담
 
-> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 2495가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
+> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 2535가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
 
 - 운영자: 박은숙 (보험설계사)
 - 상담: 무료 전화 상담, 가입 권유 없음, 전화 010-6378-6964
@@ -309,6 +309,11 @@
 - [에피네프린 자가주사기 처방 실비 청구](https://parkeunsook-insurance.netlify.app/guide/silson-epinephrine-autoinjector.html): 음식 알레르기로 에피네프린 자가주사기를 처방받았을 때 실비 청구가 되는지, 급여 여부와 약제비 처리, 재처방과 유효기간 문제까지 청구 전에 볼 점을 정리했습니다.
 - [하임리히 처치 후 갈비뼈 다쳤을 때 보험](https://parkeunsook-insurance.netlify.app/guide/heimlich-rib-injury.html): 음식이 목에 걸려 하임리히법으로 구조받은 뒤 갈비뼈 통증이나 골절이 생겼을 때, 실손과 상해 담보 확인법, 처치한 사람의 책임 문제를 차분히 정리했습니다.
 - [틀니 삼켰을 때 내시경 제거 보험](https://parkeunsook-insurance.netlify.app/guide/swallowed-denture-endoscopy.html): 부분 틀니나 보철물을 식사 중 삼켜 내시경으로 꺼냈을 때 실손 청구 흐름과 수술비 담보 확인법, 틀니를 다시 만드는 비용이 보장되는지 청구 전에 볼 점을 정리했습니다.
+- [한방병원 입원비 실비 일부만 나왔을 때](https://parkeunsook-insurance.netlify.app/guide/korean-hospital-inpatient-partial-pay.html): 한방병원 입원비 실비가 일부만 나왔을 때 급여·비급여 구분, 약침·한약 같은 한방 비급여 제외, 병실료 차액과 세부내역서 확인 순서, 흔한 실수까지 정리했습니다.
+- [한의원에서 한약 권유받았을 때 실비](https://parkeunsook-insurance.netlify.app/guide/herbal-medicine-prescribed-silson.html): 한의원에서 한약을 권유받았을 때 실비가 되는지, 비급여 첩약과 건강보험 첩약 시범사업의 차이, 결제 전에 확인할 것과 흔한 실수를 정리했습니다.
+- [재활병원 옮겨야 할 때 실비 확인](https://parkeunsook-insurance.netlify.app/guide/rehab-hospital-transfer-silson.html): 재활병원을 옮겨야 할 때 실비가 이어지는지, 입원 기간 계산과 전원 서류, 보험사가 입원 필요성을 묻는 경우와 흔한 실수, 미리 챙길 것을 정리했습니다.
+- [장기 입원 중 실비 보장 끝났다고 할 때](https://parkeunsook-insurance.netlify.app/guide/long-stay-silson-coverage-ended.html): 장기 입원 중 보험사가 실비 보장이 끝났다고 안내할 때 보장 기간과 한도 규정, 세대별 차이, 다시 보장되는 시점과 확인할 서류, 흔한 실수를 정리했습니다.
+- [재활병원 퇴원 후 통원 재활, 실비 확인](https://parkeunsook-insurance.netlify.app/guide/rehab-outpatient-after-discharge.html): 재활병원 퇴원 후 통원 재활을 시작할 때 실비 통원 보장 방식, 횟수와 한도, 비급여 재활치료 기준, 미리 챙길 서류와 흔한 실수를 정리했습니다.
 
 ## 진단비 · 특약
 
@@ -778,6 +783,11 @@
 - [기침하다 갈비뼈 금 갔을 때 보험](https://parkeunsook-insurance.netlify.app/guide/cough-rib-fracture.html): 넘어지거나 부딪힌 일 없이 심한 기침이나 재채기로 갈비뼈에 금이 갔을 때 상해와 질병 중 어떻게 보는지, 골절진단비와 실손 청구 전에 확인할 점을 정리했습니다.
 - [아킬레스건 수술 후 재파열됐을 때](https://parkeunsook-insurance.netlify.app/guide/achilles-rerupture-diagnosed.html): 아킬레스건 봉합 수술 뒤 재활 중 다시 끊어졌을 때 재수술 비용과 수술비 담보, 상해 여부 판단, 첫 수술 서류와 함께 확인할 점, 자주 하는 실수를 정리했습니다.
 - [골절 뼈가 안 붙어 재수술할 때 보험](https://parkeunsook-insurance.netlify.app/guide/fracture-nonunion-revision-surgery.html): 쇄골이나 손목 골절 수술 뒤 뼈가 제대로 붙지 않아 불유합으로 재수술을 권유받았을 때 수술비 담보와 실손, 첫 사고와의 연결, 챙길 서류와 실수를 정리했습니다.
+- [머리 부딪혀 CT 찍었는데 이상 없을 때](https://parkeunsook-insurance.netlify.app/guide/head-bump-ct-normal-claim.html): 머리를 부딪혀 응급실에서 CT를 찍었는데 이상이 없다고 들었을 때, 실비 청구 방법과 상해 담보 확인, 나중에 증상이 생길 때를 대비해 챙길 기록을 보험설계사가 정리했습니다.
+- [두피 찢어져 스테이플 봉합했을 때 보험](https://parkeunsook-insurance.netlify.app/guide/scalp-laceration-staples-claim.html): 머리를 부딪혀 두피가 찢어져 스테이플이나 실로 봉합했을 때 실비 청구, 수술비 특약 해당 여부, 제거와 소독 통원까지 확인할 점을 보험설계사가 차례로 정리했습니다.
+- [부모님 외상성 뇌출혈로 머리 수술받을 때](https://parkeunsook-insurance.netlify.app/guide/parents-traumatic-brain-bleed-surgery.html): 넘어지거나 부딪힌 부모님이 외상성 뇌출혈로 응급 머리 수술을 받게 될 때, 뇌출혈 진단비와 상해 담보 구분, 수술비와 실손, 간병 관련 서류를 차분히 정리했습니다.
+- [아이 머리 찢어져 진정하고 꿰맸을 때](https://parkeunsook-insurance.netlify.app/guide/kids-head-stitches-sedation.html): 아이가 머리를 부딪혀 찢어진 상처를 진정제 투여 후 꿰맸을 때 실비 청구, 진정·CT 비용 처리, 어린이보험 상해 특약과 응급실 내원비까지 확인할 점을 정리했습니다.
+- [뇌진탕 후 두통·어지럼 계속될 때 보험](https://parkeunsook-insurance.netlify.app/guide/post-concussion-syndrome-claim.html): 뇌진탕 진단 뒤 몇 주가 지나도 두통과 어지럼이 계속될 때, 뇌진탕후증후군 진단코드와 실비 보장 범위, 상해 담보 확인과 후유장해 판단 시기까지 정리했습니다.
 
 ## 보험 구조 이해
 
@@ -949,6 +959,11 @@
 - [단체보험, 입사 전부터 앓던 병도 보장될까](https://parkeunsook-insurance.netlify.app/guide/group-insurance-preexisting-condition.html): 입사 전부터 치료받던 질환을 회사 단체보험으로 보장받을 수 있는지, 개별 고지가 생략되는 이유와 예외, 청구 전에 확인할 약관 내용을 보험설계사가 정리했습니다.
 - [단체실손이랑 개인실손 보장 똑같나요](https://parkeunsook-insurance.netlify.app/guide/group-silson-vs-personal-silson.html): 회사 단체실손과 개인실손이 보장 범위와 자기부담금, 갱신 방식에서 어떻게 다른지, 두 보험을 같이 둘 때 무엇을 비교해야 하는지 보험설계사가 정리했습니다.
 - [회사 단체보험 보장 내용 어디서 확인하나요](https://parkeunsook-insurance.netlify.app/guide/find-my-group-insurance-coverage.html): 회사 단체보험에 무엇이 들어 있는지 모를 때 보장 내용을 확인하는 곳과 요청할 서류, 가입내역 조회에서 보이지 않을 때 대처 방법까지 보험설계사가 정리했습니다.
+- [사망보험금 일시금과 분할지급, 뭐가 나을까](https://parkeunsook-insurance.netlify.app/guide/death-benefit-lump-vs-installment.html): 사망보험금을 일시금으로 받을지 나눠 받을지 고민될 때, 두 방식의 차이와 가족 상황별 선택 기준, 지급 방법을 정할 때 확인할 약관 내용을 보험설계사가 정리했습니다.
+- [60대 부모님 보험, 갱신형 비갱신형 뭐가 나을까](https://parkeunsook-insurance.netlify.app/guide/parents-60s-renewal-vs-nonrenewal.html): 60대 부모님 보험을 갱신형과 비갱신형 중 무엇으로 할지 고민될 때, 은퇴 후 소득과 갱신 보험료 변화, 건강 상태에 따른 선택 기준을 보험설계사가 정리했습니다.
+- [20년납과 전기납, 어느 쪽이 유리할까](https://parkeunsook-insurance.netlify.app/guide/pay-20yr-vs-full-term.html): 보험료를 20년납으로 낼지 전기납으로 낼지 고민될 때, 월 보험료와 총 납입액의 차이, 은퇴 시점과 납입면제에 따른 선택 기준을 보험설계사가 정리했습니다.
+- [암 치료비, 정액형 특약과 실비 뭐가 다를까](https://parkeunsook-insurance.netlify.app/guide/cancer-treatment-fixed-vs-silson.html): 암 치료비를 실비로 받을지 정액형 치료비 특약으로 준비할지 고민될 때, 두 방식의 보상 원리와 서로 메우는 부분, 가입 전 확인할 약관 조건을 보험설계사가 정리했습니다.
+- [어린이보험 순수보장형 환급형, 뭐가 나을까](https://parkeunsook-insurance.netlify.app/guide/kids-pure-vs-refund-type.html): 어린이보험을 순수보장형으로 할지 만기환급형으로 할지 고민될 때, 보험료 차이와 만기까지의 기간, 아이 성장에 따른 보장 조정까지 보험설계사가 선택 기준을 정리했습니다.
 
 ## 리모델링 · 보장 분석
 
@@ -1559,6 +1574,11 @@
 - [손주 돌보다 남의 물건 파손됐을 때](https://parkeunsook-insurance.netlify.app/guide/grandchild-broke-item-in-grandparent-care.html): 조부모가 손주를 돌보는 중에 아이가 남의 물건을 망가뜨렸을 때 누구의 일상생활배상책임으로 처리하는지, 동거 여부와 감독 책임, 주의할 점을 정리했습니다.
 - [유모차 밀다 행인을 다치게 했을 때](https://parkeunsook-insurance.netlify.app/guide/stroller-hit-passerby-injury.html): 손주 유모차를 밀다 행인과 부딪혀 상대가 다쳤을 때 일상생활배상책임으로 볼 수 있는지, 치료비 요구 대응과 현장 기록, 합의 전 확인할 점을 정리했습니다.
 - [이웃 아이 함께 봐주다 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/neighbor-child-hurt-while-watching.html): 손주와 함께 이웃이나 지인의 아이를 잠시 봐주다 그 아이가 다쳤을 때 배상책임 여부, 일상생활배상책임 확인법, 아이 보험과의 관계를 정리했습니다.
+- [군 장병 민간병원 진료비, 실비 청구할 때](https://parkeunsook-insurance.netlify.app/guide/soldier-civilian-hospital-silson.html): 현역병이 휴가나 외진 중 민간병원에서 진료받았을 때 군 지원과 실손이 어떻게 맞물리는지, 영수증에서 볼 것과 흔한 실수, 청구 전 준비할 서류를 정리했습니다.
+- [군병원 입원했을 때 개인 보험 청구](https://parkeunsook-insurance.netlify.app/guide/military-hospital-admission-claim.html): 복무 중 군병원에 입원하거나 수술을 받았을 때 개인 보험에서 무엇을 청구할 수 있는지, 군병원 서류 발급과 실손·정액 담보 구분, 흔한 실수를 정리했습니다.
+- [훈련소에서 귀가 조치됐을 때 보험](https://parkeunsook-insurance.netlify.app/guide/boot-camp-sent-home-insurance.html): 훈련소 입소 후 질병이나 부상으로 귀가 조치를 받았을 때 검사비와 치료비 실비 청구, 재입영 전 치료 기록 관리, 새 보험 가입 시 고지까지 순서대로 정리했습니다.
+- [의병 전역 앞두고 확인할 보험](https://parkeunsook-insurance.netlify.app/guide/medical-discharge-insurance-check.html): 복무 중 질병이나 부상으로 의병 전역을 앞두고 있을 때 개인 보험의 후유장해·진단비 청구 가능성, 군 보상 절차와의 관계, 서류 준비와 흔한 실수를 정리했습니다.
+- [전역 후 복무 중 병원비 청구하려면](https://parkeunsook-insurance.netlify.app/guide/after-discharge-service-medical-claim.html): 전역한 뒤 복무 중에 생긴 병원비나 부상을 개인 보험으로 청구하려 할 때 청구 기한, 군 진료 서류 발급, 민간병원 영수증 정리 순서와 흔한 실수를 정리했습니다.
 
 ## 상품별 가이드
 
@@ -2219,6 +2239,21 @@
 - [도서관·주민센터에서 넘어져 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/library-community-center-fall.html): 도서관·주민센터 같은 공공기관 건물에서 계단, 젖은 바닥, 출입문 때문에 넘어져 다쳤을 때 신고 방법과 내 실비·상해보험 확인, 주의할 점을 정리했습니다.
 - [맨홀·배수구 덮개에 빠져 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/manhole-cover-fall-injury.html): 길을 걷다 맨홀이나 배수구 덮개가 들리거나 빠져 다쳤을 때 현장 기록 방법, 관리 주체 확인, 실비·상해보험 청구와 배상 신청 시 주의할 점을 정리했습니다.
 - [구청이 영조물배상보험으로 처리한다고 할 때](https://parkeunsook-insurance.netlify.app/guide/municipal-liability-insurer-call.html): 공공시설에서 다친 뒤 구청이 영조물배상보험으로 처리하겠다며 보험사 연락처를 줄 때, 진행 흐름과 내 보험 청구, 국가배상 신청과의 관계, 주의할 점을 정리했습니다.
+- [펜션·숙소에서 일산화탄소 중독됐을 때](https://parkeunsook-insurance.netlify.app/guide/lodging-co-poisoning-claim.html): 펜션이나 숙소에서 일산화탄소 중독으로 치료받았을 때 먼저 할 일, 내 실손·상해 담보와 숙박업소 배상책임보험 확인, 합의 전 주의할 점을 정리했습니다.
+- [식당 가스버너 폭발로 다쳤을 때 보험](https://parkeunsook-insurance.netlify.app/guide/restaurant-gas-burner-explosion-injury.html): 식당에서 휴대용 가스버너나 부탄캔이 터져 손님으로 다쳤을 때 먼저 할 일, 식당 배상책임보험과 내 실손·상해 보험 확인, 합의 전 주의점을 정리했습니다.
+- [가스배상책임보험 가입 안내 받았을 때](https://parkeunsook-insurance.netlify.app/guide/gas-liability-insurance-notice.html): 식당·숙박업소 사장님이 가스사고 배상책임보험 가입 안내를 받았을 때 의무 대상 여부, 기존 영업배상과의 차이, 갱신 전 확인할 서류를 정리했습니다.
+- [세입자가 보일러 가스 중독됐다고 할 때](https://parkeunsook-insurance.netlify.app/guide/tenant-boiler-co-landlord-response.html): 세입자가 보일러 배기 문제로 일산화탄소 중독 증상을 호소할 때 집주인이 먼저 할 일, 임대인 배상책임보험 확인, 합의 전 주의할 점을 정리했습니다.
+- [고압산소치료 실비 청구, 횟수와 서류](https://parkeunsook-insurance.netlify.app/guide/hyperbaric-oxygen-silson-claim.html): 일산화탄소 중독 등으로 고압산소치료를 여러 번 받았을 때 실비 청구 방법, 통원·입원 계산과 급여 여부, 빠뜨리기 쉬운 서류와 상해 담보 확인법을 정리했습니다.
+- [결로 물이 아랫집으로 번졌을 때](https://parkeunsook-insurance.netlify.app/guide/condensation-water-downstairs.html): 결로 물이 아랫집 천장으로 번져 배상 요청을 받았을 때, 배관 누수와 결로의 차이, 일상생활배상책임 특약에서 확인할 점과 흔한 실수를 정리했습니다.
+- [한파에 세탁기 물이 역류했을 때](https://parkeunsook-insurance.netlify.app/guide/winter-washer-drain-backflow.html): 한파에 배수관이 얼어 세탁기 물이 역류해 우리 집과 아랫집이 젖었을 때, 공용 배관과 세대 책임 구분, 보험 특약 확인과 흔한 실수를 정리했습니다.
+- [눈 치우다 남의 차 긁었을 때](https://parkeunsook-insurance.netlify.app/guide/snow-shovel-scratched-car.html): 집 앞이나 가게 앞 눈을 치우다 삽이나 제설 도구로 남의 차를 긁었을 때, 일상생활배상책임 특약과 영업배상 구분, 처리 순서와 흔한 실수를 정리했습니다.
+- [아파트 제설 작업 나갔다 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/apartment-snow-volunteer-injury.html): 아파트 입주민 제설 작업에 참여했다가 미끄러지거나 허리를 다쳤을 때, 개인 보험과 단지 보험 확인 순서, 관리사무소 기록과 흔한 실수를 정리했습니다.
+- [곰팡이 제거제가 눈에 튀었을 때](https://parkeunsook-insurance.netlify.app/guide/mold-cleaner-eye-skin-splash.html): 대청소 중 곰팡이 제거제나 락스가 눈이나 피부에 튀어 다쳤을 때, 응급 대처 뒤 실손과 상해 담보에서 확인할 점, 진료 기록과 흔한 실수를 정리했습니다.
+- [실손 전산 청구하면 진료기록 다 넘어갈까](https://parkeunsook-insurance.netlify.app/guide/silson-e-claim-data-sent.html): 실손 청구 전산화로 병원에서 보험사로 어떤 서류가 넘어가는지, 진료기록 전체가 가는 것인지, 동의 범위와 개인정보 걱정을 줄이는 방법을 보험설계사가 정리했습니다.
+- [실손 전산 청구 안 되는 병원이면 어떻게](https://parkeunsook-insurance.netlify.app/guide/silson-e-claim-clinic-not-linked.html): 다녀온 병원이나 약국이 실손 전산 청구에 연결되지 않았을 때 청구하는 방법, 확인할 점, 병원과 약국이 섞인 경우 처리 순서를 보험설계사가 차분히 정리했습니다.
+- [앱으로 실비 청구할 때 자주 하는 실수](https://parkeunsook-insurance.netlify.app/guide/claim-app-common-mistakes.html): 보험금 간편청구 앱으로 실비를 청구할 때 피보험자 선택, 사고·질병 구분, 계좌 입력, 약국 영수증 누락처럼 자주 생기는 실수와 확인 방법을 보험설계사가 정리했습니다.
+- [마이데이터 보험 연결 끊으면 정보 지워질까](https://parkeunsook-insurance.netlify.app/guide/mydata-insurance-disconnect.html): 마이데이터로 연결한 보험 정보를 끊고 싶을 때 전송요구 철회와 정보 삭제 요청의 차이, 앱 탈퇴 전 확인할 점, 연결을 정리하는 순서를 보험설계사가 정리했습니다.
+- [부모님 보험, 자녀 폰으로 비대면 가입해도 될까](https://parkeunsook-insurance.netlify.app/guide/parents-remote-signup-child-phone.html): 부모님 보험을 자녀 휴대폰으로 비대면 가입하려 할 때 본인인증과 전자서명은 누가 해야 하는지, 고지 답변과 설명 확인에서 주의할 점을 보험설계사가 정리했습니다.
 
 ## 가입 · 계약 제도
 
@@ -2526,3 +2561,8 @@
 - [현장직에서 사무직 됐을 때 보험료 조정](https://parkeunsook-insurance.netlify.app/guide/desk-job-switch-premium-reduce.html): 현장직에서 사무직으로 옮겼는데 보험료가 그대로라면, 위험이 줄어든 직업 변경을 알리는 방법과 보험료 조정, 차액 정산 여부를 확인하는 순서를 정리했습니다.
 - [오토바이 탄다고 안 알렸는데 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/motorcycle-unreported-injury.html): 가입 후 오토바이를 타기 시작했는데 보험사에 알리지 않은 채 다쳤을 때, 보험금이 줄어드는 구조와 확인할 약관 조항, 청구 전 피해야 할 실수를 정리했습니다.
 - [해외 현장 파견 발령 났을 때 보험](https://parkeunsook-insurance.netlify.app/guide/overseas-site-dispatch-notice.html): 해외 건설·플랜트 현장으로 파견 발령이 났을 때, 국내 보험에 직무 변경을 알릴지와 해외 사고 보장 범위, 실손 처리, 출국 전 확인할 것을 정리했습니다.
+- [암보험 부활하면 면책기간 다시 시작될까](https://parkeunsook-insurance.netlify.app/guide/cancer-policy-revival-waiting-period.html): 실효된 암보험을 부활하면 면책기간과 감액기간이 다시 적용되는지, 부활 전 확인할 약관 조항과 고지할 내용, 흔한 오해와 상담이 필요한 경우까지 정리했습니다.
+- [실효된 보험 여러 개, 무엇부터 부활할까](https://parkeunsook-insurance.netlify.app/guide/multiple-lapsed-policies-revival-order.html): 보험료가 밀려 여러 계약이 한꺼번에 실효됐을 때 부활 우선순위를 정하는 기준, 계약별로 확인할 부활 기간과 조건, 흔한 실수와 상담이 필요한 경우를 정리했습니다.
+- [퇴사 후 보험 연락처가 회사 번호일 때](https://parkeunsook-insurance.netlify.app/guide/resigned-work-phone-policy-contact.html): 개인 보험의 연락처나 이메일을 회사 것으로 등록해둔 채 퇴사했을 때 생길 수 있는 일, 확인할 계약 정보, 흔한 실수와 연락처를 바로잡는 순서를 정리했습니다.
+- [이혼 후 지정대리청구인이 전 배우자일 때](https://parkeunsook-insurance.netlify.app/guide/divorce-designated-claimant-ex-spouse.html): 이혼 뒤에도 보험의 지정대리청구인이 전 배우자로 남아 있을 때 생길 수 있는 일, 수익자와의 차이, 확인할 서류와 변경 순서, 흔한 실수를 정리했습니다.
+- [고인 통장 정지로 가족 보험료 미납될 때](https://parkeunsook-insurance.netlify.app/guide/deceased-account-frozen-family-premium.html): 보험료를 내던 가족이 돌아가신 뒤 통장이 정지돼 남은 가족의 보험료가 빠지지 않을 때, 실효를 막는 순서와 계약자 변경, 확인할 서류와 흔한 실수를 정리했습니다.
