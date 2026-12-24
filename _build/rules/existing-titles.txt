@@ -2168,11 +2168,51 @@ whole-life-for-funeral-cost | 장례비 대비로 종신보험 들어도 될까
 parents-funeral-fund-prep | 부모님 장례비 미리 어떻게 준비할까
 deceased-parent-sangjo-check | 돌아가신 부모님 상조 가입 확인하는 법
 sangjo-cancel-switch-insurance | 상조 해약하고 보험으로 바꿔도 될까
+apartment-elevator-trapped | 아파트 엘리베이터에 갇혔을 때 보험 처리
+apartment-parking-gate-arm-hit-car | 주차 차단기가 내려와 차가 파손됐을 때
+apartment-recycling-area-slip | 아파트 분리수거장에서 미끄러져 다쳤을 때
+apartment-falling-object-car-damage | 아파트 시설물이 떨어져 내 차가 파손됐을 때
+apartment-office-denies-liability | 관리사무소가 공용시설 사고 책임 없다고 할 때
+pufferfish-poisoning-er | 복어 먹고 중독 증상 왔을 때 보험
+wild-mushroom-poisoning | 산에서 딴 버섯 먹고 중독됐을 때 보험
+silson-epinephrine-autoinjector | 에피네프린 자가주사기 처방 실비 청구
+heimlich-rib-injury | 하임리히 처치 후 갈비뼈 다쳤을 때 보험
+swallowed-denture-endoscopy | 틀니 삼켰을 때 내시경 제거 보험
+grandparent-back-injury-lifting-grandchild | 손주 안다가 허리 다쳤을 때 보험
+grandparent-driving-child-car-crash | 자녀 차로 손주 태우다 사고 났을 때
+grandchild-broke-item-in-grandparent-care | 손주 돌보다 남의 물건 파손됐을 때
+stroller-hit-passerby-injury | 유모차 밀다 행인을 다치게 했을 때
+neighbor-child-hurt-while-watching | 이웃 아이 함께 봐주다 다쳤을 때
 diabetes-join | 당뇨 있어도 보험 가입할 수 있을까
 hypertension-join | 고혈압 약 먹어도 보험 가입할 수 있을까
 cancer-survivor-join | 암 치료 후 보험 다시 가입할 수 있을까
 surgery-history-join | 수술 이력 있을 때 보험 가입 확인할 것
 depression-history-join | 우울증 치료 이력 있을 때 보험 가입
+park-exercise-equipment-injury | 공원 운동기구 쓰다 다쳤을 때 보험
+public-sports-center-injury | 구민체육센터 시설에서 다쳤을 때
+library-community-center-fall | 도서관·주민센터에서 넘어져 다쳤을 때
+manhole-cover-fall-injury | 맨홀·배수구 덮개에 빠져 다쳤을 때
+municipal-liability-insurer-call | 구청이 영조물배상보험으로 처리한다고 할 때
+field-assignment-duty-change-notice | 현장 부서로 발령 났을 때 보험 통지
+job-notice-premium-increase-letter | 직업 변경 알린 뒤 보험료 인상 안내 받았을 때
+desk-job-switch-premium-reduce | 현장직에서 사무직 됐을 때 보험료 조정
+motorcycle-unreported-injury | 오토바이 탄다고 안 알렸는데 다쳤을 때
+overseas-site-dispatch-notice | 해외 현장 파견 발령 났을 때 보험
+waiver-status-renewal-notice | 납입면제 중인데 갱신 보험료 안내 받았을 때
+maturity-call-new-policy-pitch | 만기 안내 전화에서 새 보험 권유받을 때
+unclaimed-before-rider-cancel | 갱신형 특약 정리 전 미청구 건 확인하기
+missed-renewal-notice-premium-debited | 갱신 안내 못 보고 오른 보험료 빠져나갔을 때
+parents-renewal-notice-found | 부모님 보험 갱신 안내문 대신 받았을 때
+group-insurance-during-leave | 휴직 중에도 회사 단체보험 적용되나요
+contract-dispatch-group-insurance | 계약직·파견직도 회사 단체보험 되나요
+group-insurance-preexisting-condition | 단체보험, 입사 전부터 앓던 병도 보장될까
+group-silson-vs-personal-silson | 단체실손이랑 개인실손 보장 똑같나요
+find-my-group-insurance-coverage | 회사 단체보험 보장 내용 어디서 확인하나요
+ltc-grade-upgrade-extra-claim | 장기요양등급 올라가면 보험금 더 받나요
+ltc-grade-application-disclosure | 장기요양등급 신청하면 보험 가입 불리할까
+caregiver-support-service-how-to-use | 간병인 지원 보험, 실제로 어떻게 부르나요
+dementia-monthly-care-fund-vs-lump-sum | 치매 간병비 매달 받는 보험, 일시금과 차이
+care-insurance-max-join-age | 간병보험 몇 살까지 가입할 수 있나요
 claim-time-limit | 보험금 청구 소멸시효 3년, 지난 보험금도 받을 수 있을까
 claim-documents | 보험금 청구 서류, 한 번에 정리하기
 claim-denied | 보험금 지급이 거절됐을 때 대처 순서
