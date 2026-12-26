@@ -2268,11 +2268,51 @@ silson-e-claim-clinic-not-linked | 실손 전산 청구 안 되는 병원이면 
 claim-app-common-mistakes | 앱으로 실비 청구할 때 자주 하는 실수
 mydata-insurance-disconnect | 마이데이터 보험 연결 끊으면 정보 지워질까
 parents-remote-signup-child-phone | 부모님 보험, 자녀 폰으로 비대면 가입해도 될까
+curling-iron-child-burn | 고데기·다리미에 아이가 데었을 때
+household-chemical-skin-burn | 락스·세제에 피부 화상 입었을 때
+burn-degree-deep-second-dispute | 화상진단비, 심재성 2도 인정 안 될 때
+hot-drink-spill-liability-burn | 남에게 뜨거운 음료 쏟아 화상 입혔을 때
+burn-pressure-garment-claim | 화상 후 압박복 처방받았을 때 실비
+community-child-center-injury | 지역아동센터에서 아이가 다쳤을 때 보험
+academy-claim-stalled-child-injury | 학원이 보험 처리 미룰 때, 다친 아이 대처
+family-trip-school-absence-injury | 교외체험학습 가족여행 중 아이가 다쳤을 때
+after-school-outside-instructor-injury | 방과후학교 외부강사 수업 중 아이가 다쳤을 때
+academy-student-group-insurance-notice | 학원 원생 단체보험 안내받았을 때
+sebaceous-cyst-drainage-surgery-denied | 피지낭종 째고 고름만 뺐을 때 수술비 거절
+ingrown-toenail-recurrence-resurgery | 내성발톱 재발해 다시 수술할 때 보험
+corn-cryotherapy-surgery-claim-denied | 티눈 냉동치료 수술비 거절됐을 때
+mole-biopsy-reexcision-recommended | 점 조직검사 후 추가 절제 권유받았을 때
+large-lipoma-surgery-admission | 지방종 커서 입원 수술 권유받았을 때
+peritoneal-dialysis-home-start | 복막투석 집에서 시작할 때 보험 확인
+urinary-catheter-home-discharge | 소변줄 차고 퇴원했을 때 보험 확인
+ostomy-disability-registration | 장루 장애 등록 안내받았을 때 보험
+home-ventilator-start | 가정용 인공호흡기 쓰게 됐을 때 보험
+pressure-ulcer-flap-surgery | 욕창 수술 권유받았을 때 보험 확인
+stadium-stand-stairs-fall | 경기장 관중석 계단에서 넘어졌을 때
+concert-stage-prop-hit-audience | 공연 중 무대 장치에 관객이 다쳤을 때
+gran-fondo-crash-insurance | 자전거 대회 중 낙차 사고 났을 때 보험
+fireworks-festival-debris-injury | 불꽃축제 관람 중 파편에 다쳤을 때
+trail-running-race-injury | 트레일러닝 대회 중 다쳤을 때 보험
+mortgage-paid-off-insurance-review | 주택담보대출 다 갚은 후 보험 점검
+spouse-death-family-type-policy | 배우자 사망 후 가족형 보험, 내 보장은
+child-married-car-driver-scope | 자녀 결혼 후 자동차보험 운전자 범위
+child-moved-out-designated-claimant | 자녀 독립 후 지정대리청구인 다시 보기
+retire-take-over-company-policy | 퇴직하며 회사 보험 넘겨받을 때
+facial-scar-disfigurement-disability | 얼굴 흉터도 후유장해로 인정되나요
+disability-worsened-after-payout | 후유장해 받은 뒤 더 나빠지면 또 청구되나요
+temporary-disability-hansi | 한시장해가 뭔가요, 영구장해와 차이
+outpatient-revisit-test-result-count | 검사 결과 들으러 또 가면 통원 2회인가요
+readmission-different-diagnosis-same-disease | 진단명 다른 재입원도 같은 입원으로 보나요
 cancer-diagnosed-claim | 암 진단을 받았을 때 보험금 청구 순서
 stroke-diagnosed-claim | 뇌경색·뇌출혈 진단 후 보험금 청구하기
 heart-attack-claim | 심근경색·스텐트 시술 후 보험금 청구하기
 surgery-scheduled-check | 수술 날짜를 잡았다면 먼저 확인할 보험
 hospitalized-now | 지금 입원 중이라면 확인할 보험과 서류
+dislocation-fracture-diagnosis-benefit | 탈구도 골절진단비 받을 수 있나요
+two-jobs-injury-risk-class | 투잡이면 상해급수는 어느 직업 기준인가요
+disability-multiple-body-parts | 후유장해 여러 부위면 지급률 합산되나요
+injury-daily-same-accident-readmission | 같은 사고로 재입원해도 상해입원일당 나오나요
+lifting-back-strain-injury-or-disease | 무거운 것 들다 허리 삐끗하면 상해인가요
 fall-injury-claim | 넘어져 다쳤을 때 청구할 수 있는 보험
 dementia-diagnosed-claim | 치매 진단 후 보험금 청구하기
 disability-claim-how | 후유장해 보험금 청구 방법과 시기
