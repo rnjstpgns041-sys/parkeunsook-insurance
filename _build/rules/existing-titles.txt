@@ -2313,6 +2313,46 @@ two-jobs-injury-risk-class | 투잡이면 상해급수는 어느 직업 기준�
 disability-multiple-body-parts | 후유장해 여러 부위면 지급률 합산되나요
 injury-daily-same-accident-readmission | 같은 사고로 재입원해도 상해입원일당 나오나요
 lifting-back-strain-injury-or-disease | 무거운 것 들다 허리 삐끗하면 상해인가요
+rental-car-cdw-choice-at-counter | 렌터카 빌릴 때 자차 보험 고민될 때
+car-sharing-borrowed-account-crash | 남의 카셰어링 계정으로 운전하다 사고 났을 때
+rented-campervan-crash | 캠핑카 렌트 여행 중 사고 났을 때
+public-bike-share-injury | 공공자전거 타다 다쳤을 때 보험
+study-cafe-injury | 스터디카페에서 다쳤을 때 보험
+exchange-student-host-school-insurance | 교환학생 학교 지정 보험 가입하라고 할 때
+dorm-laptop-stolen | 기숙사에서 노트북 도난당했을 때 보험
+mt-pension-property-damage | MT 숙소 기물 파손 배상 요구받았을 때
+college-festival-booth-burn | 대학 축제 주점 부스에서 화상 입었을 때
+work-study-student-injury | 근로장학생 업무 중 다쳤을 때 보험
+lacquer-tree-rash-claim | 옻 올랐을 때 실비 청구, 옻닭·옻나무
+sea-urchin-spine-sting-claim | 성게 가시에 찔렸을 때 보험, 바다생물 독
+tick-found-on-skin-what-to-do | 진드기 물린 걸 발견했을 때 병원과 보험
+bite-sting-not-injury-denied | 벌레 물림 상해 아니라고 거절됐을 때
+anaphylaxis-history-new-policy | 벌 쏘임 쇼크 후 보험 가입, 고지할 것
+carpool-passenger-injury | 카풀 차에 탔다가 사고로 다쳤을 때
+company-shuttle-bus-accident | 회사 통근버스 사고로 다쳤을 때
+seatbelt-unbuckled-passenger-injury | 안전벨트 안 매고 타다 다쳤을 때
+two-car-crash-passenger-claim | 쌍방 사고 차에 타고 있다 다쳤을 때
+coworker-company-car-passenger-injury | 동료가 운전한 회사 차에서 다쳤을 때
+switched-policy-restore-old | 보험 갈아탄 뒤 기존 보험 되살리고 싶을 때
+missed-disclosure-right-after-signing | 가입 직후 고지 빠뜨린 병력이 생각났을 때
+former-agent-new-company-switch | 퇴사한 설계사가 새 회사 상품 권할 때
+conditional-acceptance-after-signing | 가입 후 부담보·할증 조건 승낙 통보받았을 때
+policy-wrong-occupation-recorded | 보험증권 직업이 실제와 다르게 적혔을 때
+inpatient-consult-other-dept-silson | 입원 중 다른 과 협진 받았을 때 실비
+two-hospitals-same-illness-silson | 두 병원 동시에 다닐 때 실비 통원 계산
+outpatient-clinic-switch-silson | 통원 치료 중 병원 바꿀 때 실비 확인
+imaging-at-other-hospital-silson | 검사만 다른 병원에서 받을 때 실비
+multidisciplinary-clinic-silson | 다학제 진료 받을 때 실비 청구
+experience-life-table-premium | 경험생명표 바뀌면 보험료도 바뀌나요
+insurance-age-existing-policy | 상령일 지나면 가입한 보험료도 오르나요
+loss-ratio-vs-risk-rate | 손해율과 위험률은 어떻게 다른가요
+insurer-raise-premium-freely | 보험사가 보험료를 마음대로 올릴 수 있나요
+premium-not-based-on-income | 소득이 높으면 보험료도 비싸지나요
+travel-insurance-necessary-ai | 해외여행자보험 꼭 들어야 하나요
+card-free-travel-insurance | 카드 무료 여행자보험만 믿어도 될까
+domestic-travel-insurance-needed | 국내여행자보험 따로 들어야 할까
+one-month-stay-abroad-insurance | 해외 한 달 살기, 여행자보험 어떻게 들까
+flight-delay-airline-vs-insurance | 항공기 지연 보상, 항공사와 보험 중 어디서
 fall-injury-claim | 넘어져 다쳤을 때 청구할 수 있는 보험
 dementia-diagnosed-claim | 치매 진단 후 보험금 청구하기
 disability-claim-how | 후유장해 보험금 청구 방법과 시기
