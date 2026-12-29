@@ -2353,11 +2353,51 @@ card-free-travel-insurance | 카드 무료 여행자보험만 믿어도 될까
 domestic-travel-insurance-needed | 국내여행자보험 따로 들어야 할까
 one-month-stay-abroad-insurance | 해외 한 달 살기, 여행자보험 어떻게 들까
 flight-delay-airline-vs-insurance | 항공기 지연 보상, 항공사와 보험 중 어디서
+febrile-seizure-history-new-policy | 열성경련 했던 아이, 보험 가입 고지할까
+kawasaki-coronary-dilation-finding | 가와사키병 관상동맥 확장 소견 받았을 때
+intussusception-surgery-after-failed-reduction | 장중첩증 정복술 실패로 수술받았을 때
+hfmd-herpangina-dehydration-admission | 수족구·헤르판지나로 아이가 입원했을 때
+bronchiolitis-readmission-after-discharge | 모세기관지염 퇴원 후 다시 입원했을 때
 fall-injury-claim | 넘어져 다쳤을 때 청구할 수 있는 보험
 dementia-diagnosed-claim | 치매 진단 후 보험금 청구하기
 disability-claim-how | 후유장해 보험금 청구 방법과 시기
 dental-implant-claim | 임플란트·크라운 치료 후 보험금 청구
 fracture-claim-how | 골절 진단 후 보험금 청구 방법
+noncontact-car-dodge-fall | 차에 치일 뻔해 피하다 넘어졌을 때
+dodged-bicycle-fall-pedestrian | 자전거 피하다 넘어져 다쳤을 때
+noncontact-driver-left-no-contact | 비접촉 사고 가해 차량 연락처 모를 때
+senior-startled-fell-driver-liability | 내 차에 놀라 노인이 넘어졌을 때
+noncontact-accident-dashcam-proof | 비접촉 사고 블랙박스로 입증하려면
+thyroid-rfa-claim-denied | 갑상선 고주파 실비 거절됐을 때
+varicose-vein-procedure-recommended | 하지정맥류 시술 권유받았을 때 실비 확인
+hyperhidrosis-surgery-recommended | 다한증 수술 권유받았을 때 보험 확인
+iv-nutrition-claim-opinion-requested | 영양주사 청구 후 소견서 요청받았을 때
+snoring-surgery-claim-denied | 코골이 수술 실비 거절됐을 때
+child-hospital-parent-work-leave | 아이 입원으로 회사 쉴 때 부모 보험 확인
+parent-caught-child-illness-hospitalized | 아이 병 옮아 부모도 입원했을 때 보험
+parental-leave-lapse-notice | 육아휴직 중 보험 실효 안내 받았을 때
+grandparent-injured-while-babysitting | 손주 봐주던 부모님이 다쳤을 때 보험
+pickup-helper-car-accident-child | 등하원 도우미 차 타다 아이가 다쳤을 때
+payout-refund-installment | 보험금 반환, 한 번에 갚기 어려울 때
+clawback-offset-other-payout | 환수금을 다른 보험금에서 뺀다는 통보
+payout-bank-account-seized | 보험금 들어온 통장이 압류됐을 때
+disability-payout-partial-return | 후유장해 보험금 일부 반환 요구받았을 때
+disclosure-termination-new-policy | 고지의무 위반 해지 뒤 새 보험 가입할 때
+gap-found-no-silson | 보장 분석 해보니 실손이 없을 때
+gap-whole-life-only | 종신보험만 있고 치료비 보장이 없을 때
+gap-short-maturity-60-70 | 건강보험 보장 만기가 60세·70세일 때
+gap-spouse-no-insurance | 배우자가 보험이 하나도 없을 때
+gap-injury-only-no-disease | 상해보험만 있고 질병 보장이 없을 때
+insured-consent-withdrawal | 피보험자 동의, 나중에 철회할 수 있을까
+minor-joined-alone-cancel | 미성년자가 혼자 든 보험, 취소할 수 있을까
+fetal-policyholder-change | 태아보험 계약자, 출생 전후에 바꿀 수 있을까
+insured-view-policy-details | 피보험자인데 내 보험 내용 볼 수 있을까
+dementia-parent-insured-consent | 치매 부모님 피보험자 동의, 자녀가 대신 될까
+n-surgery-rider-bigger-number | N대 수술비, 숫자가 클수록 좋은 건가요
+circulatory-surgery-rider-need | 순환계 수술비, 진단비 있으면 필요 없을까
+surgery-policies-many-worth-adding | 수술비 보험 여러 개, 더 드는 게 맞을까
+hospital-daily-from-day-one | 입원일당, 1일부터 나오는 상품이 나을까
+disease-surgery-rider-covers-all | 질병수술비 하나면 수술 다 보장될까
 premium-too-high | 보험료 너무 많이 나갈 때, 상담 전 정리할 것
 insurance-consult-prep | 보험 상담 전 준비, 미리 챙기면 좋은 것
 parents-policy-check | 부모님 보험 점검, 자녀가 대신 확인하는 법
