@@ -1,6 +1,6 @@
 # 박은숙 보험상담
 
-> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 2695가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
+> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 2735가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
 
 - 운영자: 박은숙 (보험설계사)
 - 상담: 무료 전화 상담, 가입 권유 없음, 전화 010-6378-6964
@@ -334,6 +334,11 @@
 - [골다공증 주사 비급여 안내받았을 때 실비](https://parkeunsook-insurance.netlify.app/guide/silson-osteoporosis-injection.html): 골다공증 주사가 비급여라는 안내를 받았을 때 실비 청구가 되는지, 급여 기준과 세대별 비급여 주사 보장 차이, 주사 전 확인할 서류와 약관을 정리했습니다.
 - [고지혈증약 장기 처방, 실비 청구할 때](https://parkeunsook-insurance.netlify.app/guide/silson-cholesterol-med-long-rx.html): 고지혈증약을 몇 달 치씩 장기 처방받을 때 실비 청구가 되는지, 처방전별 자기부담금, 혈액검사비와 묶어 청구하는 방법, 놓치기 쉬운 기한을 정리했습니다.
 - [갑상선 호르몬약 꾸준히 먹을 때 실비 청구](https://parkeunsook-insurance.netlify.app/guide/silson-thyroid-hormone-med.html): 갑상선 호르몬약을 꾸준히 복용할 때 실비 청구가 되는지, 정기 혈액검사와 초음파 비용, 수술 후 복용과 가입 전 이력에 따른 차이, 청구 전 서류를 정리했습니다.
+- [수술 취소됐을 때 이미 받은 검사비 실비](https://parkeunsook-insurance.netlify.app/guide/surgery-cancelled-pretest-cost-silson.html): 수술이 취소됐을 때 이미 받은 수술 전 검사비를 실비로 청구할 수 있는지, 환불·예약금과 구분하는 법, 필요한 서류와 자주 하는 실수를 정리했습니다.
+- [마취 전 검사 이상으로 수술 미뤄졌을 때](https://parkeunsook-insurance.netlify.app/guide/anesthesia-pretest-abnormal-delay.html): 마취 전 검사에서 심전도·폐기능·혈액 이상이 나와 수술이 미뤄졌을 때, 추가 검사비 실비 청구와 새 보험 가입 시 고지, 먼저 확인할 서류를 정리했습니다.
+- [수술 전 검사 여러 날 나눠 받을 때 실비](https://parkeunsook-insurance.netlify.app/guide/pretest-multiple-days-visit-count.html): 수술 전 검사를 여러 날에 나눠 받았을 때 실비 통원이 어떻게 세어지는지, 날짜별 자기부담금과 통원 한도, 같은 날 여러 과 진료, 서류 정리법을 정리했습니다.
+- [수술 전 검사 후 실비 갱신일이 지났을 때](https://parkeunsook-insurance.netlify.app/guide/pretest-surgery-across-renewal-date.html): 수술 전 검사와 수술 사이에 실비 갱신일이 끼었을 때 한도와 약관이 어느 기준으로 적용되는지, 연간 한도와 확인할 서류, 흔한 오해를 정리했습니다.
+- [수술 병원 고르려고 여러 곳 진료받을 때 실비](https://parkeunsook-insurance.netlify.app/guide/surgery-hospital-shopping-tests-silson.html): 수술 병원을 정하기 전 여러 병원에서 진료와 검사를 받을 때 실비가 어떻게 계산되는지, 같은 검사 반복과 서류 발급비, 놓치기 쉬운 영수증을 정리했습니다.
 
 ## 진단비 · 특약
 
@@ -828,6 +833,11 @@
 - [각막 찰과상으로 응급실 갔을 때 보험](https://parkeunsook-insurance.netlify.app/guide/corneal-abrasion-er-visit.html): 아이 손톱, 종이, 나뭇가지 등에 눈이 긁혀 각막 찰과상으로 응급실이나 야간 안과를 다녀왔을 때 실손 통원 청구와 상해 담보, 놓치기 쉬운 서류를 정리했습니다.
 - [눈 화학화상 진단받았을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/eye-chemical-burn-diagnosed.html): 작업장이나 실험실에서 산·알칼리 같은 화학물질이 눈에 들어가 각막 화학화상 진단을 받았을 때 산재와 개인보험 순서, 화상 담보와 실손 확인 포인트를 정리했습니다.
 - [눈 맞고 전방출혈 진단받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/traumatic-hyphema-diagnosed.html): 공이나 주먹, 물건에 눈을 맞아 전방출혈 진단을 받고 안정 치료나 입원을 하게 됐을 때 실손과 상해 담보, 재출혈과 안압 관리 중 챙길 서류를 정리했습니다.
+- [충수염 천공으로 입원 길어졌을 때 보험](https://parkeunsook-insurance.netlify.app/guide/perforated-appendicitis-long-stay.html): 충수염 천공이나 복막염으로 입원이 길어졌을 때 수술비 종 분류, 입원일당 한도, 실손 입원 청구에서 확인할 점과 퇴원 전 챙길 서류를 보험설계사가 정리했습니다.
+- [담낭염 배액술 후 담낭 수술 앞뒀을 때](https://parkeunsook-insurance.netlify.app/guide/cholecystitis-drainage-then-surgery.html): 급성 담낭염으로 배액관 시술을 먼저 받고 나중에 담낭 절제 수술을 앞둔 경우, 두 번의 입원과 시술·수술 횟수, 실손과 수술비 청구 순서를 보험설계사가 정리했습니다.
+- [치질 수술비, 종 분류가 예상과 다를 때](https://parkeunsook-insurance.netlify.app/guide/hemorrhoid-surgery-class-differs.html): 치질 수술 후 수술비가 생각한 종보다 낮게 안내되었을 때 수술분류표 읽는 법, 수술확인서의 수술명과 코드 확인, 이의 제기 전 준비할 서류를 보험설계사가 정리했습니다.
+- [서혜부 탈장 재발해 다시 수술할 때 보험](https://parkeunsook-insurance.netlify.app/guide/inguinal-hernia-recurrence-resurgery.html): 성인 서혜부 탈장이 수술 후 재발해 재수술을 앞두었을 때 수술비 재지급 여부, 실손 보상 기간, 새 보험 가입 시 고지까지 확인할 점을 보험설계사가 정리했습니다.
+- [치루 재발로 여러 번 수술할 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/anal-fistula-recurrence-staged-surgery.html): 치루가 재발했거나 세톤 시술처럼 여러 단계로 나눠 수술하는 경우 수술비 횟수 인정, 입원일당과 실손 통원·입원 구분, 서류 준비를 보험설계사가 정리했습니다.
 
 ## 보험 구조 이해
 
@@ -1024,6 +1034,11 @@
 - [작년 병원비, 올해 청구해도 될까](https://parkeunsook-insurance.netlify.app/guide/claim-last-year-medical-bills.html): 해가 바뀐 뒤 작년 병원비를 청구해도 되는지, 청구 기한과 연간 한도 기준, 진료일과 청구일 중 무엇을 보는지, 미리 챙길 서류를 보험설계사가 정리했습니다.
 - [치료 중간에 청구하면 심사가 까다로울까](https://parkeunsook-insurance.netlify.app/guide/claim-mid-treatment-review.html): 치료가 끝나기 전 중간에 보험금을 청구하면 심사가 까다로워지는지, 추가 서류 요청이 오는 이유와 나눠 청구할 때 주의할 점을 보험설계사가 정리했습니다.
 - [보험 여러 개, 청구는 동시에 해도 될까](https://parkeunsook-insurance.netlify.app/guide/claim-several-insurers-at-once.html): 같은 치료로 여러 보험사에 청구할 때 동시에 해도 되는지, 순서가 결과에 영향을 주는지, 서류 원본과 사본 준비, 실손이 겹칠 때 주의할 점을 보험설계사가 정리했습니다.
+- [보험 리모델링이 뭐예요, 해지와 다를까](https://parkeunsook-insurance.netlify.app/guide/what-is-insurance-remodeling.html): 보험 리모델링이 무엇인지, 해지나 갈아타기와 어떻게 다른지, 유지·감액·특약 정리·보완까지 포함되는 범위와 시작 전 확인할 점을 보험설계사가 정리했습니다.
+- [보험 리모델링하면 손해일까](https://parkeunsook-insurance.netlify.app/guide/remodeling-loss-or-not.html): 보험 리모델링을 하면 손해인지, 해지환급금·보험료 재산정·면책기간 재시작처럼 손해가 생기는 지점과 오히려 도움이 되는 경우, 비교할 항목을 정리했습니다.
+- [보험 리모델링, 건강할 때 해야 할까](https://parkeunsook-insurance.netlify.app/guide/remodeling-while-healthy.html): 보험 리모델링을 건강할 때 하는 것이 유리한지, 진료 이력이 생긴 뒤 달라지는 점과 이미 아픈 곳이 있을 때 기존 보험을 지키는 순서, 확인할 점을 정리했습니다.
+- [보험 리모델링 상담료 내라고 하면](https://parkeunsook-insurance.netlify.app/guide/remodeling-consult-fee-request.html): 보험 리모델링 상담에서 상담료나 컨설팅비를 요구받았을 때, 설계사 상담이 보통 어떻게 운영되는지와 돈을 내기 전 확인할 자격·계약 내용·주의 신호를 정리했습니다.
+- [보험 리모델링하면 보험료 줄어들까](https://parkeunsook-insurance.netlify.app/guide/remodeling-lower-premium-claim.html): 보험 리모델링하면 보험료가 줄어든다는 권유가 맞는지, 갱신형 전환·보장 기간 단축·보장 축소처럼 보험료만 낮아 보이는 경우와 비교할 항목을 정리했습니다.
 
 ## 리모델링 · 보장 분석
 
@@ -1170,6 +1185,11 @@
 - [건강보험 보장 만기가 60세·70세일 때](https://parkeunsook-insurance.netlify.app/guide/gap-short-maturity-60-70.html): 보장 분석에서 진단비와 수술비 만기가 60세나 70세로 짧게 나왔을 때 먼저 확인할 것, 갱신형과 만기형 구분, 해지 전에 따질 점과 흔한 실수를 정리했습니다.
 - [배우자가 보험이 하나도 없을 때](https://parkeunsook-insurance.netlify.app/guide/gap-spouse-no-insurance.html): 가족 보험을 정리하다 배우자 명의 보험이 하나도 없다는 걸 알았을 때 먼저 확인할 것, 가입 전 준비할 기록, 서명과 고지에서 흔히 하는 실수를 정리했습니다.
 - [상해보험만 있고 질병 보장이 없을 때](https://parkeunsook-insurance.netlify.app/guide/gap-injury-only-no-disease.html): 보장 분석에서 운전자보험이나 상해보험만 있고 질병 진단비·입원비가 비어 있을 때 먼저 확인할 것, 상해와 질병의 차이, 흔한 실수와 준비할 서류를 정리했습니다.
+- [납입 몇 달 남기고 진단받았을 때](https://parkeunsook-insurance.netlify.app/guide/final-months-diagnosis-waiver.html): 보험료 납입이 몇 달 남지 않은 시점에 큰 병 진단을 받았다면 납입면제 신청이 의미가 있는지, 진단일과 면제 시점, 이미 낸 보험료 처리와 확인할 서류를 정리했습니다.
+- [완납 후 큰 병 진단, 납입면제 신청할까](https://parkeunsook-insurance.netlify.app/guide/waiver-after-paid-off.html): 보험료 납입을 마친 뒤 큰 병 진단을 받았을 때 납입면제 신청이 필요한지, 남아 있는 갱신형 특약과 실손 보험료, 진단비 청구와 함께 확인할 점을 정리했습니다.
+- [완납한 보험에 특약 추가하고 싶을 때](https://parkeunsook-insurance.netlify.app/guide/paid-off-policy-add-rider.html): 보험료 납입을 마친 계약에 특약을 새로 붙이고 싶을 때 가능한지, 추가하면 보험료와 납입기간이 어떻게 되는지, 새 보험 가입과 비교할 점을 정리했습니다.
+- [완납 보험 감액해서 목돈 마련하려 할 때](https://parkeunsook-insurance.netlify.app/guide/paid-off-reduce-for-cash.html): 완납한 보험의 가입금액을 줄여 환급금을 받으려 할 때 어떻게 처리되는지, 해지나 약관대출과 무엇이 다른지, 감액 전에 확인할 보장과 서류를 정리했습니다.
+- [완납 보험 환급금이 낸 돈보다 적을 때](https://parkeunsook-insurance.netlify.app/guide/paid-off-refund-below-premiums.html): 보험료를 다 냈는데 해지환급금 조회 금액이 낸 보험료보다 적어 해지를 고민할 때, 그 이유와 내 계약에서 볼 항목, 해지 전에 비교할 선택지를 정리했습니다.
 
 ## 가족 · 연령별 보험
 
@@ -1669,6 +1689,11 @@
 - [맞벌이 부부 보험료 연말정산 누가 받나](https://parkeunsook-insurance.netlify.app/guide/dual-income-premium-tax-credit.html): 맞벌이 부부가 보험료 연말정산 공제를 받을 때 계약자와 피보험자 요건, 배우자와 자녀 보험에서 둘 다 공제받지 못하는 경우, 명의를 볼 때 주의할 점을 정리했습니다.
 - [장애인전용 보험료 연말정산 공제 확인](https://parkeunsook-insurance.netlify.app/guide/disability-premium-tax-credit.html): 가족 중 장애인이 있을 때 장애인전용 보장성보험 연말정산 공제가 일반 보험과 어떻게 다른지, 증권과 간소화 자료에서 확인할 점과 자주 놓치는 부분을 정리했습니다.
 - [연말정산 간소화에 보험료가 안 보일 때](https://parkeunsook-insurance.netlify.app/guide/year-end-premium-missing-simplified.html): 연말정산 간소화 자료에 낸 보험료가 보이지 않을 때 계약자 명의와 상품 종류, 단체보험과 미납 여부 등 먼저 확인할 것과 제출 전 흔한 실수, 문의 순서를 정리했습니다.
+- [전업주부 교통사고 휴업손해, 소득 없을 때](https://parkeunsook-insurance.netlify.app/guide/homemaker-car-accident-lost-income.html): 전업주부가 교통사고로 다쳐 집안일을 못 할 때 휴업손해를 어떻게 보는지, 소득 증빙이 없을 때 확인할 점과 합의 전 실수, 손해사정사 상담이 필요한 경우를 정리했습니다.
+- [엄마 입원 중 아이 돌봄 비용, 보험 될까](https://parkeunsook-insurance.netlify.app/guide/mom-hospitalized-childcare-cost.html): 엄마가 입원해 아이를 맡겨야 할 때 돌봄 비용을 보험으로 받을 수 있는지, 간병 특약과의 차이, 입원일당·가사지원 특약 확인법과 흔한 착각까지 정리했습니다.
+- [전업주부 직업 분류, 알바 시작했을 때](https://parkeunsook-insurance.netlify.app/guide/homemaker-starts-part-time-job.html): 가입 때 전업주부로 고지했는데 알바나 부업을 시작했다면 보험사에 알려야 하는지, 상해 직업 분류가 바뀌는 경우와 알리지 않았을 때의 문제, 확인 순서를 정리했습니다.
+- [집안일하다 깁스했을 때 주부 보험 청구](https://parkeunsook-insurance.netlify.app/guide/homemaker-chores-cast-claim.html): 전업주부가 집안일을 하다 다쳐 깁스를 했을 때 내 보험에서 확인할 골절·깁스 담보와 실손 청구, 산재가 안 되는 점, 가사 공백 비용의 한계와 서류를 정리했습니다.
+- [보험료 부담에 아내 보험부터 해지하려 할 때](https://parkeunsook-insurance.netlify.app/guide/cut-wife-policy-first-budget.html): 외벌이 가계 보험료가 부담돼 전업주부인 아내 보험부터 해지하려 할 때 먼저 확인할 실손·진단비, 다시 가입하기 어려운 경우, 해지 대신 고려할 방법을 정리했습니다.
 
 ## 상품별 가이드
 
@@ -1868,6 +1893,11 @@
 - [간편보험 추가검사 소견 질문은 무슨 뜻](https://parkeunsook-insurance.netlify.app/guide/simple-issue-extra-test-question.html): 간편보험 첫 번째 고지 질문인 최근 3개월 추가검사 필요 소견의 뜻을 정리하고, 재검사 권유와 정기 추적검사가 해당하는지, 답하기 전 확인할 기록을 설명했습니다.
 - [간편보험 고지, 통원 치료도 알려야 하나](https://parkeunsook-insurance.netlify.app/guide/simple-issue-outpatient-disclosure.html): 간편보험 고지 질문에서 통원 치료와 약 복용을 알려야 하는지 정리하고, 입원·수술 질문과 3개월 소견 질문의 범위 차이, 답하기 전에 볼 기록을 설명했습니다.
 - [유병자 실손 약값도 보장되나요](https://parkeunsook-insurance.netlify.app/guide/simple-silson-pharmacy-coverage.html): 유병자 실손에서 약국 약값이 보장되는지, 일반 실손과 다른 처방조제비 구조와 자기부담, 비급여 보장 범위, 가입 전에 약관에서 확인할 항목을 보험설계사가 정리했습니다.
+- [일상배상으로 가게 사고도 보상될까](https://parkeunsook-insurance.netlify.app/guide/daily-liability-vs-business-liability.html): 일상생활배상책임으로 가게나 일하다 낸 사고도 보상되는지, 영업배상책임과 무엇이 다른지, 부업·프리랜서가 헷갈리는 경우와 확인할 약관 문구까지 정리했습니다.
+- [시설소유자배상책임보험이 뭐예요](https://parkeunsook-insurance.netlify.app/guide/facility-owner-liability-meaning.html): 시설소유자배상책임보험이 무엇인지, 영업배상책임과는 어떤 관계인지, 보장되는 사고와 빠지기 쉬운 사고, 가입 전에 정리할 사업장 정보까지 쉽게 설명했습니다.
+- [일상배상 자기부담금은 왜 빠지나요](https://parkeunsook-insurance.netlify.app/guide/daily-liability-deductible.html): 일상배상책임 보험금에서 자기부담금이 왜 빠지는지, 대인과 대물에 다르게 적용되는 점, 누수 사고와 가입 시기별 차이, 내 계약에서 확인하는 방법까지 정리했습니다.
+- [반려견 사고, 일상배상으로 될까요](https://parkeunsook-insurance.netlify.app/guide/dog-liability-daily-vs-pet-rider.html): 반려견이 남을 물거나 물건을 망가뜨렸을 때 일상배상책임으로 보상되는지, 펫보험 배상책임 특약과의 차이, 맹견처럼 따로 확인할 경우까지 보험설계사가 정리했습니다.
+- [일상배상 사고 나면 합의는 누가 하나요](https://parkeunsook-insurance.netlify.app/guide/daily-liability-claim-who-settles.html): 일상배상책임 사고를 냈을 때 피해자와 합의를 내가 해야 하는지 보험사가 하는지, 먼저 연락할 곳과 혼자 약속하면 안 되는 이유, 청구 순서를 정리했습니다.
 
 ## 보험금 청구
 
@@ -2399,6 +2429,16 @@
 - [공놀이하다 남의 집 유리창 깼을 때](https://parkeunsook-insurance.netlify.app/guide/ball-play-broke-neighbor-window.html): 공놀이하다 남의 집 유리창이나 창틀을 깼을 때 먼저 할 일, 일상생활배상책임으로 처리되는 경우, 아이가 깼을 때 확인할 점, 접수 전 챙길 서류와 흔한 실수를 정리했습니다.
 - [친구 차 빌려 운전하다 남의 차 박았을 때](https://parkeunsook-insurance.netlify.app/guide/friend-car-borrowed-property-damage.html): 친구 차를 빌려 운전하다 남의 차나 시설물을 파손했을 때, 차주 보험의 운전자 범위와 내 다른자동차운전 특약 확인법, 흔한 실수와 상담 전 준비할 것을 정리했습니다.
 - [주유기 호스 꽂고 출발해 파손했을 때](https://parkeunsook-insurance.netlify.app/guide/gas-pump-nozzle-drive-off-damage.html): 주유 노즐을 꽂은 채 출발해 주유기나 호스를 파손했을 때 먼저 할 일, 자동차보험 대물배상으로 처리하는 흐름, 주유소 수리비 청구에서 확인할 점과 흔한 실수를 정리했습니다.
+- [눈길 단독사고로 가드레일 받았을 때](https://parkeunsook-insurance.netlify.app/guide/snow-road-guardrail-single-crash.html): 눈길에 미끄러져 가드레일이나 전신주를 받은 단독사고에서 내 차 수리비와 시설물 변상, 운전자 본인 치료비를 자동차보험과 운전자보험에서 어떻게 확인할지 정리했습니다.
+- [스노체인 감다가 다쳤을 때 보험](https://parkeunsook-insurance.netlify.app/guide/snow-chain-install-injury.html): 눈길에서 스노체인을 감다가 손을 다치거나 미끄러져 넘어졌을 때 자동차보험 자기신체사고와 운전자보험, 상해보험·실손 중 어디서 확인할지와 준비할 서류를 정리했습니다.
+- [배터리 방전 점프 후 차가 고장났을 때](https://parkeunsook-insurance.netlify.app/guide/battery-jump-start-electrical-damage.html): 한파에 배터리가 방전되어 긴급출동이나 지인 차로 점프를 한 뒤 전기장치가 고장났을 때 누구 책임인지, 자차와 서비스 업체 배상을 어떻게 확인할지 정리했습니다.
+- [블랙아이스 다중추돌, 도로 책임 따질 때](https://parkeunsook-insurance.netlify.app/guide/black-ice-pileup-road-authority-claim.html): 블랙아이스 구간에서 다중추돌이 났을 때 제설·결빙 관리 소홀로 도로 관리 주체에 책임을 물을 수 있는지, 내 자동차보험 처리와 함께 확인할 순서와 자료를 정리했습니다.
+- [폭설에 차가 고립됐을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/heavy-snow-car-stranded.html): 폭설로 도로에 차가 고립됐을 때 안전 수칙과 함께, 차를 두고 대피한 뒤 파손·견인 비용, 고립 중 저체온·일산화탄소 치료비를 어떤 보험에서 확인할지 정리했습니다.
+- [전동휠체어 타다 넘어져 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/power-wheelchair-tipover-injury.html): 전동휠체어나 의료용 전동스쿠터를 타다 턱이나 경사로에서 넘어져 다쳤을 때 상해보험과 실손 청구, 장소 책임 확인, 기기 수리와 서류 준비를 정리했습니다.
+- [보행보조기 쓰다 넘어져 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/walker-rollator-fall-injury.html): 보행보조기나 실버카를 밀다 넘어져 다쳤을 때 상해보험과 실손 청구, 바퀴나 브레이크 고장이 원인일 때 확인할 점, 흔한 실수와 미리 챙길 서류를 정리했습니다.
+- [버스에서 내리다 넘어져 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/bus-alighting-fall-injury.html): 버스에서 내리거나 타다가 출발이나 문 닫힘 때문에 넘어져 다쳤을 때 버스 공제 처리 흐름과 내 실손·상해 청구, 증거 확보와 합의 전 주의할 점을 정리했습니다.
+- [전동휠체어 타다 차와 부딪혔을 때](https://parkeunsook-insurance.netlify.app/guide/power-wheelchair-hit-by-car.html): 전동휠체어나 의료용 전동스쿠터를 타다 차와 부딪혀 다쳤을 때 보행자로 보는 경우와 상대 차 대인배상, 내 상해·실손 확인, 합의 전 주의할 점을 정리했습니다.
+- [전동스쿠터로 남의 차를 긁었을 때](https://parkeunsook-insurance.netlify.app/guide/mobility-scooter-damaged-car.html): 부모님이 의료용 전동스쿠터나 전동휠체어로 주차된 차나 가게 물건을 긁거나 부쉈을 때 일상생활배상책임 대물 처리와 확인할 점, 합의 전 주의할 점을 정리했습니다.
 
 ## 가입 · 계약 제도
 
