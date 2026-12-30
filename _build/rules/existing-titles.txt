@@ -2398,11 +2398,51 @@ circulatory-surgery-rider-need | 순환계 수술비, 진단비 있으면 필요
 surgery-policies-many-worth-adding | 수술비 보험 여러 개, 더 드는 게 맞을까
 hospital-daily-from-day-one | 입원일당, 1일부터 나오는 상품이 나을까
 disease-surgery-rider-covers-all | 질병수술비 하나면 수술 다 보장될까
+orbital-fracture-diagnosed | 안와골절 진단받았을 때 보험 확인
+retinal-detachment-emergency-surgery | 망막박리 응급수술 받을 때 보험 확인
+corneal-abrasion-er-visit | 각막 찰과상으로 응급실 갔을 때 보험
+eye-chemical-burn-diagnosed | 눈 화학화상 진단받았을 때 보험 확인
+traumatic-hyphema-diagnosed | 눈 맞고 전방출혈 진단받았을 때 보험
+bowling-ball-dropped-on-companion | 볼링공 떨어뜨려 일행이 다쳤을 때
+billiards-cue-hit-other-guest | 당구 큐에 옆 손님이 다쳤을 때
+karaoke-room-fall-injury | 노래방에서 넘어져 다쳤을 때 보험
+climbing-gym-waiver-signed-injury | 클라이밍짐 면책동의서 쓰고 다쳤을 때
+vr-arcade-ride-injury | VR체험관에서 기구 타다 다쳤을 때
+silson-cgm-sensor-purchase | 연속혈당측정기 센서 실비 청구 될까
+silson-hospital-cgm-test | 병원에서 연속혈당검사 받았을 때 실비
+silson-osteoporosis-injection | 골다공증 주사 비급여 안내받았을 때 실비
+silson-cholesterol-med-long-rx | 고지혈증약 장기 처방, 실비 청구할 때
+silson-thyroid-hormone-med | 갑상선 호르몬약 꾸준히 먹을 때 실비 청구
 premium-too-high | 보험료 너무 많이 나갈 때, 상담 전 정리할 것
 insurance-consult-prep | 보험 상담 전 준비, 미리 챙기면 좋은 것
 parents-policy-check | 부모님 보험 점검, 자녀가 대신 확인하는 법
 acquaintance-policy-check | 지인 권유 보험 점검, 다시 확인할 것
 second-opinion | 보험 설계서 검토, 다른 시각으로 받아보기
+car-renewal-premium-increase | 자동차보험 갱신 보험료 올랐을 때
+car-insurance-renewal-missed | 자동차보험 갱신 놓쳤을 때 할 일
+dual-income-premium-tax-credit | 맞벌이 부부 보험료 연말정산 누가 받나
+disability-premium-tax-credit | 장애인전용 보험료 연말정산 공제 확인
+year-end-premium-missing-simplified | 연말정산 간소화에 보험료가 안 보일 때
+parking-hit-house-wall-gate | 주차하다 남의 집 담장·대문 부쉈을 때
+moving-elevator-damage-claim | 이사 중 엘리베이터 파손, 수리비 청구받았을 때
+ball-play-broke-neighbor-window | 공놀이하다 남의 집 유리창 깼을 때
+friend-car-borrowed-property-damage | 친구 차 빌려 운전하다 남의 차 박았을 때
+gas-pump-nozzle-drive-off-damage | 주유기 호스 꽂고 출발해 파손했을 때
+refund-agency-call | 보험료 돌려준다는 업체 연락 받았을 때
+cancel-to-invest-advice | 보험 깨서 투자하라는 권유 받았을 때
+cancel-while-awaiting-results | 검사 결과 기다리는 중 보험 해지해도 될까
+sick-right-after-cancel-request | 보험 해지 신청 직후 아프기 시작했을 때
+unexpected-cancel-sms | 신청 안 했는데 보험 해지 문자 받았을 때
+claim-diagnosis-before-treatment | 진단 받자마자 진단비 청구해도 될까
+claim-after-discharge-or-followup | 퇴원하면 바로 청구할까, 통원 끝나고 할까
+claim-last-year-medical-bills | 작년 병원비, 올해 청구해도 될까
+claim-mid-treatment-review | 치료 중간에 청구하면 심사가 까다로울까
+claim-several-insurers-at-once | 보험 여러 개, 청구는 동시에 해도 될까
+simple-issue-325-vs-355 | 간편보험 3.2.5와 3.5.5 차이가 뭔가요
+simple-issue-premium-why-higher | 간편보험이 일반보험보다 비싼 이유
+simple-issue-extra-test-question | 간편보험 추가검사 소견 질문은 무슨 뜻
+simple-issue-outpatient-disclosure | 간편보험 고지, 통원 치료도 알려야 하나
+simple-silson-pharmacy-coverage | 유병자 실손 약값도 보장되나요
 cancer-insurance-late | 암보험, 지금 가입해도 늦지 않을까
 kids-insurance-compare | 어린이보험 고를 때 비교할 포인트
 nonrenewal-switch-consult | 갱신형 보험을 비갱신형으로 바꾸고 싶을 때
