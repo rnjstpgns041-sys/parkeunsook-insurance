@@ -2443,11 +2443,51 @@ simple-issue-premium-why-higher | 간편보험이 일반보험보다 비싼 이�
 simple-issue-extra-test-question | 간편보험 추가검사 소견 질문은 무슨 뜻
 simple-issue-outpatient-disclosure | 간편보험 고지, 통원 치료도 알려야 하나
 simple-silson-pharmacy-coverage | 유병자 실손 약값도 보장되나요
+perforated-appendicitis-long-stay | 충수염 천공으로 입원 길어졌을 때 보험
+cholecystitis-drainage-then-surgery | 담낭염 배액술 후 담낭 수술 앞뒀을 때
+hemorrhoid-surgery-class-differs | 치질 수술비, 종 분류가 예상과 다를 때
+inguinal-hernia-recurrence-resurgery | 서혜부 탈장 재발해 다시 수술할 때 보험
+anal-fistula-recurrence-staged-surgery | 치루 재발로 여러 번 수술할 때 보험 확인
+snow-road-guardrail-single-crash | 눈길 단독사고로 가드레일 받았을 때
+snow-chain-install-injury | 스노체인 감다가 다쳤을 때 보험
+battery-jump-start-electrical-damage | 배터리 방전 점프 후 차가 고장났을 때
+black-ice-pileup-road-authority-claim | 블랙아이스 다중추돌, 도로 책임 따질 때
+heavy-snow-car-stranded | 폭설에 차가 고립됐을 때 보험 확인
+surgery-cancelled-pretest-cost-silson | 수술 취소됐을 때 이미 받은 검사비 실비
+anesthesia-pretest-abnormal-delay | 마취 전 검사 이상으로 수술 미뤄졌을 때
+pretest-multiple-days-visit-count | 수술 전 검사 여러 날 나눠 받을 때 실비
+pretest-surgery-across-renewal-date | 수술 전 검사 후 실비 갱신일이 지났을 때
+surgery-hospital-shopping-tests-silson | 수술 병원 고르려고 여러 곳 진료받을 때 실비
+homemaker-car-accident-lost-income | 전업주부 교통사고 휴업손해, 소득 없을 때
+mom-hospitalized-childcare-cost | 엄마 입원 중 아이 돌봄 비용, 보험 될까
+homemaker-starts-part-time-job | 전업주부 직업 분류, 알바 시작했을 때
+homemaker-chores-cast-claim | 집안일하다 깁스했을 때 주부 보험 청구
+cut-wife-policy-first-budget | 보험료 부담에 아내 보험부터 해지하려 할 때
+power-wheelchair-tipover-injury | 전동휠체어 타다 넘어져 다쳤을 때
+walker-rollator-fall-injury | 보행보조기 쓰다 넘어져 다쳤을 때
+bus-alighting-fall-injury | 버스에서 내리다 넘어져 다쳤을 때
+power-wheelchair-hit-by-car | 전동휠체어 타다 차와 부딪혔을 때
+mobility-scooter-damaged-car | 전동스쿠터로 남의 차를 긁었을 때
 cancer-insurance-late | 암보험, 지금 가입해도 늦지 않을까
 kids-insurance-compare | 어린이보험 고를 때 비교할 포인트
 nonrenewal-switch-consult | 갱신형 보험을 비갱신형으로 바꾸고 싶을 때
 senior-premium-burden | 60대 이후 보험료 부담 줄이는 방법
 regular-before-simple | 간편보험 가입 전 일반심사부터 확인해야 하는 이유
+final-months-diagnosis-waiver | 납입 몇 달 남기고 진단받았을 때
+waiver-after-paid-off | 완납 후 큰 병 진단, 납입면제 신청할까
+paid-off-policy-add-rider | 완납한 보험에 특약 추가하고 싶을 때
+paid-off-reduce-for-cash | 완납 보험 감액해서 목돈 마련하려 할 때
+paid-off-refund-below-premiums | 완납 보험 환급금이 낸 돈보다 적을 때
+what-is-insurance-remodeling | 보험 리모델링이 뭐예요, 해지와 다를까
+remodeling-loss-or-not | 보험 리모델링하면 손해일까
+remodeling-while-healthy | 보험 리모델링, 건강할 때 해야 할까
+remodeling-consult-fee-request | 보험 리모델링 상담료 내라고 하면
+remodeling-lower-premium-claim | 보험 리모델링하면 보험료 줄어들까
+daily-liability-vs-business-liability | 일상배상으로 가게 사고도 보상될까
+facility-owner-liability-meaning | 시설소유자배상책임보험이 뭐예요
+daily-liability-deductible | 일상배상 자기부담금은 왜 빠지나요
+dog-liability-daily-vs-pet-rider | 반려견 사고, 일상배상으로 될까요
+daily-liability-claim-who-settles | 일상배상 사고 나면 합의는 누가 하나요
 cancel-notice-received | 보험사에서 계약 해지 통보를 받았을 때
 lapse-notice-received | 보험료 미납으로 실효 안내를 받았을 때
 policy-agent-change | 담당 설계사를 바꾸고 싶을 때 알아둘 점
