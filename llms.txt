@@ -1,6 +1,6 @@
 # 박은숙 보험상담
 
-> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 2735가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
+> 보험설계사 박은숙이 운영하는 보험 정보 사이트입니다. 실손보험(실비), 진단비·특약, 보험 구조, 보험 리모델링, 가족·연령별 보험, 상품별 가이드, 보험금 청구, 가입·계약 제도에 관한 질문 2775가지를 약관 기준으로 정리했습니다. 무료 보장 분석 전화 상담: 010-6378-6964.
 
 - 운영자: 박은숙 (보험설계사)
 - 상담: 무료 전화 상담, 가입 권유 없음, 전화 010-6378-6964
@@ -339,6 +339,11 @@
 - [수술 전 검사 여러 날 나눠 받을 때 실비](https://parkeunsook-insurance.netlify.app/guide/pretest-multiple-days-visit-count.html): 수술 전 검사를 여러 날에 나눠 받았을 때 실비 통원이 어떻게 세어지는지, 날짜별 자기부담금과 통원 한도, 같은 날 여러 과 진료, 서류 정리법을 정리했습니다.
 - [수술 전 검사 후 실비 갱신일이 지났을 때](https://parkeunsook-insurance.netlify.app/guide/pretest-surgery-across-renewal-date.html): 수술 전 검사와 수술 사이에 실비 갱신일이 끼었을 때 한도와 약관이 어느 기준으로 적용되는지, 연간 한도와 확인할 서류, 흔한 오해를 정리했습니다.
 - [수술 병원 고르려고 여러 곳 진료받을 때 실비](https://parkeunsook-insurance.netlify.app/guide/surgery-hospital-shopping-tests-silson.html): 수술 병원을 정하기 전 여러 병원에서 진료와 검사를 받을 때 실비가 어떻게 계산되는지, 같은 검사 반복과 서류 발급비, 놓치기 쉬운 영수증을 정리했습니다.
+- [아토피 주사 실비 거절됐을 때 확인할 것](https://parkeunsook-insurance.netlify.app/guide/atopic-biologic-claim-denied.html): 아토피 생물학적제제 주사 실비가 거절됐을 때 거절 사유 읽는 법, 급여·비급여와 세대별 주사료 기준, 다시 청구하기 전 준비할 서류와 흔한 실수를 정리했습니다.
+- [만성 두드러기 주사 치료 권유받았을 때](https://parkeunsook-insurance.netlify.app/guide/chronic-urticaria-biologic-recommended.html): 만성 두드러기로 주사 치료를 권유받았을 때 급여 기준과 비급여 여부, 실손 세대별로 확인할 점, 치료 시작 전 하지 말아야 할 일과 준비할 서류를 정리했습니다.
+- [원형탈모 치료 실비 미용이라 거절될 때](https://parkeunsook-insurance.netlify.app/guide/alopecia-areata-claim-denied.html): 원형탈모 치료비가 미용 목적이라는 이유로 실비 거절됐을 때 질병 탈모와 미용 탈모 구분, 확인할 진단명과 세부내역, 재청구 전 준비 서류를 정리했습니다.
+- [백반증 광선치료 청구 후 서류 요청받았을 때](https://parkeunsook-insurance.netlify.app/guide/vitiligo-phototherapy-documents-requested.html): 백반증 광선치료를 자주 청구했다가 보험사에서 진료기록이나 소견서를 요청받았을 때 이유와 대응 순서, 동의서 서명 전 확인할 점과 준비 서류를 정리했습니다.
+- [건선 산정특례 등록했을 때 실비 청구](https://parkeunsook-insurance.netlify.app/guide/psoriasis-special-copay-registered.html): 중증 건선으로 산정특례 등록 후 실비 청구가 어떻게 달라지는지, 본인부담 감소와 자기부담금 관계, 확인할 서류와 흔한 착각, 보험 가입 시 고지까지 정리했습니다.
 
 ## 진단비 · 특약
 
@@ -838,6 +843,11 @@
 - [치질 수술비, 종 분류가 예상과 다를 때](https://parkeunsook-insurance.netlify.app/guide/hemorrhoid-surgery-class-differs.html): 치질 수술 후 수술비가 생각한 종보다 낮게 안내되었을 때 수술분류표 읽는 법, 수술확인서의 수술명과 코드 확인, 이의 제기 전 준비할 서류를 보험설계사가 정리했습니다.
 - [서혜부 탈장 재발해 다시 수술할 때 보험](https://parkeunsook-insurance.netlify.app/guide/inguinal-hernia-recurrence-resurgery.html): 성인 서혜부 탈장이 수술 후 재발해 재수술을 앞두었을 때 수술비 재지급 여부, 실손 보상 기간, 새 보험 가입 시 고지까지 확인할 점을 보험설계사가 정리했습니다.
 - [치루 재발로 여러 번 수술할 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/anal-fistula-recurrence-staged-surgery.html): 치루가 재발했거나 세톤 시술처럼 여러 단계로 나눠 수술하는 경우 수술비 횟수 인정, 입원일당과 실손 통원·입원 구분, 서류 준비를 보험설계사가 정리했습니다.
+- [손가락 접합수술 후 후유장해 청구할 때](https://parkeunsook-insurance.netlify.app/guide/finger-replantation-disability-claim.html): 손가락 절단 뒤 접합수술이 잘 됐다면 후유장해는 어떻게 볼까요. 절단 장해와 기능 장해의 차이, 청구 시기, 진단서에서 확인할 점과 흔한 실수를 보험설계사가 정리했습니다.
+- [손목터널증후군 양손 수술할 때 보험](https://parkeunsook-insurance.netlify.app/guide/carpal-tunnel-both-hands-surgery.html): 손목터널증후군으로 양손을 수술해야 할 때 수술비가 한 번만 나오는지, 날짜를 나눠 받으면 달라지는지, 실손 청구 방식과 수술 전 확인할 점을 보험설계사가 정리했습니다.
+- [망치손가락 골절 진단받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/bony-mallet-finger-fracture-benefit.html): 망치손가락이 힘줄만 끊어진 경우와 뼈 조각이 떨어진 골절형으로 나뉠 때 골절진단비, 상해수술비, 실손 청구가 어떻게 달라지는지와 진단서 확인 방법을 보험설계사가 정리했습니다.
+- [방아쇠수지 주사치료 받을 때 보험 확인](https://parkeunsook-insurance.netlify.app/guide/trigger-finger-steroid-injection.html): 방아쇠수지로 스테로이드 주사를 먼저 맞을 때 실손 통원 청구가 되는지, 수술비 담보와의 차이, 주사 치료 이력이 새 보험 가입 고지에 미치는 영향을 보험설계사가 정리했습니다.
+- [아이 손가락 문에 끼었을 때 보험](https://parkeunsook-insurance.netlify.app/guide/child-finger-caught-home-door.html): 아이 손가락이 집이나 친구 집 현관문, 방문에 끼었을 때 어린이보험과 실손에서 확인할 담보, 남의 집에서 다친 경우의 배상 문제, 병원 기록 남기는 법을 보험설계사가 정리했습니다.
 
 ## 보험 구조 이해
 
@@ -1039,6 +1049,11 @@
 - [보험 리모델링, 건강할 때 해야 할까](https://parkeunsook-insurance.netlify.app/guide/remodeling-while-healthy.html): 보험 리모델링을 건강할 때 하는 것이 유리한지, 진료 이력이 생긴 뒤 달라지는 점과 이미 아픈 곳이 있을 때 기존 보험을 지키는 순서, 확인할 점을 정리했습니다.
 - [보험 리모델링 상담료 내라고 하면](https://parkeunsook-insurance.netlify.app/guide/remodeling-consult-fee-request.html): 보험 리모델링 상담에서 상담료나 컨설팅비를 요구받았을 때, 설계사 상담이 보통 어떻게 운영되는지와 돈을 내기 전 확인할 자격·계약 내용·주의 신호를 정리했습니다.
 - [보험 리모델링하면 보험료 줄어들까](https://parkeunsook-insurance.netlify.app/guide/remodeling-lower-premium-claim.html): 보험 리모델링하면 보험료가 줄어든다는 권유가 맞는지, 갱신형 전환·보장 기간 단축·보장 축소처럼 보험료만 낮아 보이는 경우와 비교할 항목을 정리했습니다.
+- [실비 있으면 병원비 다 나온다던데 사실일까](https://parkeunsook-insurance.netlify.app/guide/myth-silson-pays-all-bills.html): 실비보험이 있으면 병원비가 전부 나오는지, 자기부담금과 보장 한도, 비급여와 보장 제외 항목, 가입 세대별 차이까지 보험설계사가 차분히 정리했습니다.
+- [보험사는 보험금 잘 안 준다던데 사실일까](https://parkeunsook-insurance.netlify.app/guide/myth-insurer-never-pays.html): 보험사는 보험금을 잘 안 준다는 말이 사실인지, 거절과 감액이 생기는 주된 이유와 약관·고지 문제, 거절됐을 때 확인할 순서까지 보험설계사가 정리했습니다.
+- [20대는 암보험 필요 없다던데 사실일까](https://parkeunsook-insurance.netlify.app/guide/myth-twenties-no-cancer-cover.html): 20대는 암보험이 필요 없다는 말이 맞는지, 젊을 때 암 진단비를 준비하는 의미와 보험료·심사 측면의 차이, 가입 전 따져볼 조건까지 보험설계사가 정리했습니다.
+- [비싼 보험일수록 보험금 잘 나온다던데 사실일까](https://parkeunsook-insurance.netlify.app/guide/myth-higher-premium-easier-payout.html): 보험료가 비싼 보험일수록 보험금이 잘 나온다는 말이 맞는지, 보험료를 정하는 요소와 지급 심사의 기준이 어떻게 다른지, 비교할 때 볼 점을 보험설계사가 정리했습니다.
+- [보험사가 돈 버니 가입자는 손해일까](https://parkeunsook-insurance.netlify.app/guide/myth-insurer-profit-means-loss.html): 보험사가 이익을 내니 가입자는 결국 손해라는 말이 맞는지, 보험료 구성과 위험을 나누는 구조, 실제로 손해가 되는 경우와 점검할 점을 보험설계사가 정리했습니다.
 
 ## 리모델링 · 보장 분석
 
@@ -1694,6 +1709,11 @@
 - [전업주부 직업 분류, 알바 시작했을 때](https://parkeunsook-insurance.netlify.app/guide/homemaker-starts-part-time-job.html): 가입 때 전업주부로 고지했는데 알바나 부업을 시작했다면 보험사에 알려야 하는지, 상해 직업 분류가 바뀌는 경우와 알리지 않았을 때의 문제, 확인 순서를 정리했습니다.
 - [집안일하다 깁스했을 때 주부 보험 청구](https://parkeunsook-insurance.netlify.app/guide/homemaker-chores-cast-claim.html): 전업주부가 집안일을 하다 다쳐 깁스를 했을 때 내 보험에서 확인할 골절·깁스 담보와 실손 청구, 산재가 안 되는 점, 가사 공백 비용의 한계와 서류를 정리했습니다.
 - [보험료 부담에 아내 보험부터 해지하려 할 때](https://parkeunsook-insurance.netlify.app/guide/cut-wife-policy-first-budget.html): 외벌이 가계 보험료가 부담돼 전업주부인 아내 보험부터 해지하려 할 때 먼저 확인할 실손·진단비, 다시 가입하기 어려운 경우, 해지 대신 고려할 방법을 정리했습니다.
+- [금연 시작했을 때 보험, 지금 들까 기다릴까](https://parkeunsook-insurance.netlify.app/guide/quit-smoking-when-to-join.html): 새해에 금연을 시작했다면 보험을 지금 가입할지 비흡연 기준을 채울 때까지 기다릴지 고민됩니다. 보장 공백과 보험료 차이, 청약서 흡연 질문에 답하는 법까지 정리했습니다.
+- [금연치료제 먹는 중 보험 가입 고지](https://parkeunsook-insurance.netlify.app/guide/smoking-cessation-drug-disclosure.html): 보건소나 병원에서 금연치료제를 처방받아 먹는 중에 보험에 가입한다면 무엇을 알려야 할까요. 투약 고지와 흡연 질문, 청약서 작성 때 자주 하는 실수를 정리했습니다.
+- [금연·감량 성공 후 보험료 할인 신청하기](https://parkeunsook-insurance.netlify.app/guide/healthy-habit-discount-midterm.html): 금연이나 체중 감량에 성공했다면 이미 가입한 보험에서도 비흡연·건강체 할인을 받을 수 있을까요. 중간 신청 가능 여부와 검사 준비, 적용 시점까지 정리했습니다.
+- [운동 시작 전 보험 점검, 다치기 전에 볼 것](https://parkeunsook-insurance.netlify.app/guide/workout-start-insurance-check.html): 새해에 헬스나 러닝, 클라이밍 같은 운동을 시작하기 전에 상해 보장과 배상책임, 기존 질환 부위와 알릴 의무를 미리 점검해두면 다쳤을 때 덜 당황합니다. 확인 순서를 정리했습니다.
+- [건강검진 추가 검사 권유받았을 때 보험](https://parkeunsook-insurance.netlify.app/guide/checkup-addon-test-offered.html): 건강검진을 예약하거나 받는 중에 유료 추가 검사를 권유받았다면 실비가 되는지, 결과가 보험 가입에 어떤 영향을 주는지 먼저 확인해보세요. 판단 순서를 정리했습니다.
 
 ## 상품별 가이드
 
@@ -1898,6 +1918,11 @@
 - [일상배상 자기부담금은 왜 빠지나요](https://parkeunsook-insurance.netlify.app/guide/daily-liability-deductible.html): 일상배상책임 보험금에서 자기부담금이 왜 빠지는지, 대인과 대물에 다르게 적용되는 점, 누수 사고와 가입 시기별 차이, 내 계약에서 확인하는 방법까지 정리했습니다.
 - [반려견 사고, 일상배상으로 될까요](https://parkeunsook-insurance.netlify.app/guide/dog-liability-daily-vs-pet-rider.html): 반려견이 남을 물거나 물건을 망가뜨렸을 때 일상배상책임으로 보상되는지, 펫보험 배상책임 특약과의 차이, 맹견처럼 따로 확인할 경우까지 보험설계사가 정리했습니다.
 - [일상배상 사고 나면 합의는 누가 하나요](https://parkeunsook-insurance.netlify.app/guide/daily-liability-claim-who-settles.html): 일상배상책임 사고를 냈을 때 피해자와 합의를 내가 해야 하는지 보험사가 하는지, 먼저 연락할 곳과 혼자 약속하면 안 되는 이유, 청구 순서를 정리했습니다.
+- [통합보험 해지하면 보장이 다 없어질까](https://parkeunsook-insurance.netlify.app/guide/integrated-policy-cancel-all.html): 통합보험 하나를 해지하면 담긴 보장이 모두 사라지는지, 일부 담보만 정리하는 방법과 실효·감액 시 영향, 해지 전에 확인할 점을 보험설계사가 정리했습니다.
+- [주계약은 왜 최소 금액으로 넣을까](https://parkeunsook-insurance.netlify.app/guide/main-contract-minimum-amount.html): 건강보험 설계서에서 주계약을 최소 금액으로 넣는 이유, 주계약 뜻과 역할, 최소로 넣었을 때 생각할 점과 감액 시 제한까지 보험설계사가 차근차근 정리했습니다.
+- [주계약만 해지하고 특약 남길 수 있을까](https://parkeunsook-insurance.netlify.app/guide/cancel-main-keep-riders.html): 주계약만 해지하고 특약은 남길 수 있는지, 주계약과 특약의 관계, 보험료를 줄이고 싶을 때 쓸 수 있는 방법과 확인할 약관 조항을 보험설계사가 정리했습니다.
+- [필수 가입 특약은 왜 못 빼나요](https://parkeunsook-insurance.netlify.app/guide/mandatory-riders-cannot-remove.html): 보험 가입할 때 필수 가입 특약을 왜 뺄 수 없는지, 의무 부가 특약의 뜻과 기본계약과의 관계, 원하지 않는 담보가 있을 때 확인할 점을 보험설계사가 정리했습니다.
+- [통합보험과 종합보험, 같은 말일까](https://parkeunsook-insurance.netlify.app/guide/integrated-vs-comprehensive-terms.html): 통합보험과 종합보험이 같은 뜻인지, 각각 어떤 의미로 쓰이는지, 건강보험 상담에서 헷갈리기 쉬운 이름과 상품명보다 확인할 담보 구성을 보험설계사가 정리했습니다.
 
 ## 보험금 청구
 
@@ -2439,6 +2464,21 @@
 - [버스에서 내리다 넘어져 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/bus-alighting-fall-injury.html): 버스에서 내리거나 타다가 출발이나 문 닫힘 때문에 넘어져 다쳤을 때 버스 공제 처리 흐름과 내 실손·상해 청구, 증거 확보와 합의 전 주의할 점을 정리했습니다.
 - [전동휠체어 타다 차와 부딪혔을 때](https://parkeunsook-insurance.netlify.app/guide/power-wheelchair-hit-by-car.html): 전동휠체어나 의료용 전동스쿠터를 타다 차와 부딪혀 다쳤을 때 보행자로 보는 경우와 상대 차 대인배상, 내 상해·실손 확인, 합의 전 주의할 점을 정리했습니다.
 - [전동스쿠터로 남의 차를 긁었을 때](https://parkeunsook-insurance.netlify.app/guide/mobility-scooter-damaged-car.html): 부모님이 의료용 전동스쿠터나 전동휠체어로 주차된 차나 가게 물건을 긁거나 부쉈을 때 일상생활배상책임 대물 처리와 확인할 점, 합의 전 주의할 점을 정리했습니다.
+- [PT 받다 트레이너 과실로 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/pt-trainer-negligence-injury.html): PT 받다 트레이너가 무게를 무리하게 올리거나 보조를 놓쳐 다쳤을 때, 업소 배상과 내 상해 보장을 어떻게 나눠 확인할지와 피해야 할 실수를 정리했습니다.
+- [필라테스 리포머 기구에 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/pilates-reformer-equipment-injury.html): 필라테스 수업 중 리포머 스프링이나 스트랩이 풀려 다쳤을 때, 기구 결함과 강사 과실을 나눠 확인하는 법, 스튜디오 배상과 내 보험 청구 순서를 정리했습니다.
+- [헬스장 기구 고장으로 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/gym-machine-broke-injury.html): 헬스장 머신 케이블이 끊기거나 핀이 빠지고 러닝머신이 오작동해 다쳤을 때, 시설 배상 접수와 증거 보전, 내 실손·상해 청구에서 확인할 점을 정리했습니다.
+- [요가 수업 중 다쳤을 때 보험](https://parkeunsook-insurance.netlify.app/guide/yoga-class-adjustment-injury.html): 요가 수업 중 강사의 자세 교정(핸즈온)이나 무리한 동작으로 허리·목·무릎을 다쳤을 때, 상해와 질병 구분, 강사 책임과 내 보험 확인 순서를 정리했습니다.
+- [헬스장에서 다른 회원 때문에 다쳤을 때](https://parkeunsook-insurance.netlify.app/guide/gym-other-member-dropped-weight.html): 헬스장에서 다른 회원이 떨어뜨린 덤벨이나 원판에 맞아 다쳤을 때, 상대 회원의 일상생활배상과 헬스장 책임, 내 실손·상해 청구에서 확인할 점을 정리했습니다.
+- [테트라포드에서 떨어졌을 때 보험](https://parkeunsook-insurance.netlify.app/guide/tetrapod-breakwater-fall.html): 방파제 테트라포드에서 떨어져 다쳤을 때 출입통제 구역이어도 상해·실손 청구가 되는지, 구조 후 확인할 담보와 기록, 자주 하는 실수와 도움이 필요한 시점을 정리했습니다.
+- [낚싯바늘이 손에 박혔을 때 실비](https://parkeunsook-insurance.netlify.app/guide/fishhook-stuck-in-hand-claim.html): 낚싯바늘이 손이나 얼굴에 박혀 병원에서 제거했을 때 실손 통원 청구, 제거 시술이 수술비 담보에 해당하는지, 파상풍 주사와 영수증 챙기는 법을 정리했습니다.
+- [낚싯배 충돌·전복 사고 났을 때 보험](https://parkeunsook-insurance.netlify.app/guide/fishing-boat-collision-capsize.html): 낚싯배가 충돌하거나 전복돼 다쳤을 때 낚시어선 승객 보험과 내 상해·실손 담보를 확인하는 순서, 합의 제안 전에 챙길 서류와 전문가 도움이 필요한 경우를 정리했습니다.
+- [갯벌에 고립돼 구조됐을 때 보험](https://parkeunsook-insurance.netlify.app/guide/mudflat-stranded-rescue.html): 물때를 놓쳐 갯벌에 고립됐다가 구조됐을 때 치료비 실손 청구, 상해와 질병 구분, 구조 관련 비용 담보 확인법과 자주 하는 실수, 상담이 필요한 경우를 정리했습니다.
+- [갯벌 체험하다 다쳤을 때 보험](https://parkeunsook-insurance.netlify.app/guide/mudflat-experience-program-injury.html): 갯벌 체험 프로그램에서 껍데기에 베이거나 펄에 빠져 다쳤을 때 운영 측 배상책임과 내 실손·상해 청구 순서, 아이가 다친 경우 챙길 기록과 서류를 정리했습니다.
+- [보험사 콜센터 연결 안 될 때 청구 문의법](https://parkeunsook-insurance.netlify.app/guide/insurer-call-center-unreachable.html): 보험사 콜센터 연결이 안 될 때 보험금 청구 문의를 남기는 다른 창구, 연락 시도를 기록하는 방법, 기다리다 놓치기 쉬운 점까지 상담 현장 기준으로 정리했습니다.
+- [보험금 담당자가 계속 바뀔 때](https://parkeunsook-insurance.netlify.app/guide/claim-handler-keeps-changing.html): 보험금 심사 담당자가 계속 바뀌어 같은 설명을 반복하게 될 때, 내 청구 건을 한 줄로 정리하는 법과 인계 내용 확인, 연락 창구를 하나로 정하는 요령을 정리했습니다.
+- [보험사 답변 서면으로 받고 싶을 때](https://parkeunsook-insurance.netlify.app/guide/claim-answer-in-writing.html): 보험금 심사 결과나 거절 이유를 전화로만 들었을 때 서면이나 전자문서로 답변을 요청하는 방법, 요청할 때 적을 내용과 받은 뒤 확인할 점을 정리했습니다.
+- [전화로 된다던 보험금이 거절됐을 때](https://parkeunsook-insurance.netlify.app/guide/verbal-ok-then-claim-denied.html): 보험사 상담에서 전화로 지급된다고 안내받았는데 실제로는 거절됐을 때, 통화 녹취 요청과 약관 확인 순서, 감정적으로 대응하다 놓치는 점을 정리했습니다.
+- [손해사정사가 연락이 안 될 때](https://parkeunsook-insurance.netlify.app/guide/adjuster-not-responding.html): 보험사가 배정한 손해사정사가 전화나 문자에 답이 없을 때 확인할 것, 보험사에 진행 상황을 묻는 방법, 조사 중 하지 말아야 할 일을 상담 현장 기준으로 정리했습니다.
 
 ## 가입 · 계약 제도
 
