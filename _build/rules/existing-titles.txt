@@ -2488,11 +2488,51 @@ facility-owner-liability-meaning | 시설소유자배상책임보험이 뭐예�
 daily-liability-deductible | 일상배상 자기부담금은 왜 빠지나요
 dog-liability-daily-vs-pet-rider | 반려견 사고, 일상배상으로 될까요
 daily-liability-claim-who-settles | 일상배상 사고 나면 합의는 누가 하나요
+finger-replantation-disability-claim | 손가락 접합수술 후 후유장해 청구할 때
+carpal-tunnel-both-hands-surgery | 손목터널증후군 양손 수술할 때 보험
+bony-mallet-finger-fracture-benefit | 망치손가락 골절 진단받았을 때 보험
+trigger-finger-steroid-injection | 방아쇠수지 주사치료 받을 때 보험 확인
+child-finger-caught-home-door | 아이 손가락 문에 끼었을 때 보험
+pt-trainer-negligence-injury | PT 받다 트레이너 과실로 다쳤을 때
+pilates-reformer-equipment-injury | 필라테스 리포머 기구에 다쳤을 때
+gym-machine-broke-injury | 헬스장 기구 고장으로 다쳤을 때
+yoga-class-adjustment-injury | 요가 수업 중 다쳤을 때 보험
+gym-other-member-dropped-weight | 헬스장에서 다른 회원 때문에 다쳤을 때
+atopic-biologic-claim-denied | 아토피 주사 실비 거절됐을 때 확인할 것
+chronic-urticaria-biologic-recommended | 만성 두드러기 주사 치료 권유받았을 때
+alopecia-areata-claim-denied | 원형탈모 치료 실비 미용이라 거절될 때
+vitiligo-phototherapy-documents-requested | 백반증 광선치료 청구 후 서류 요청받았을 때
+psoriasis-special-copay-registered | 건선 산정특례 등록했을 때 실비 청구
+quit-smoking-when-to-join | 금연 시작했을 때 보험, 지금 들까 기다릴까
+smoking-cessation-drug-disclosure | 금연치료제 먹는 중 보험 가입 고지
+healthy-habit-discount-midterm | 금연·감량 성공 후 보험료 할인 신청하기
+workout-start-insurance-check | 운동 시작 전 보험 점검, 다치기 전에 볼 것
+checkup-addon-test-offered | 건강검진 추가 검사 권유받았을 때 보험
+tetrapod-breakwater-fall | 테트라포드에서 떨어졌을 때 보험
+fishhook-stuck-in-hand-claim | 낚싯바늘이 손에 박혔을 때 실비
+fishing-boat-collision-capsize | 낚싯배 충돌·전복 사고 났을 때 보험
+mudflat-stranded-rescue | 갯벌에 고립돼 구조됐을 때 보험
+mudflat-experience-program-injury | 갯벌 체험하다 다쳤을 때 보험
+insurer-call-center-unreachable | 보험사 콜센터 연결 안 될 때 청구 문의법
+claim-handler-keeps-changing | 보험금 담당자가 계속 바뀔 때
+claim-answer-in-writing | 보험사 답변 서면으로 받고 싶을 때
+verbal-ok-then-claim-denied | 전화로 된다던 보험금이 거절됐을 때
+adjuster-not-responding | 손해사정사가 연락이 안 될 때
+myth-silson-pays-all-bills | 실비 있으면 병원비 다 나온다던데 사실일까
+myth-insurer-never-pays | 보험사는 보험금 잘 안 준다던데 사실일까
+myth-twenties-no-cancer-cover | 20대는 암보험 필요 없다던데 사실일까
+myth-higher-premium-easier-payout | 비싼 보험일수록 보험금 잘 나온다던데 사실일까
+myth-insurer-profit-means-loss | 보험사가 돈 버니 가입자는 손해일까
 cancel-notice-received | 보험사에서 계약 해지 통보를 받았을 때
 lapse-notice-received | 보험료 미납으로 실효 안내를 받았을 때
 policy-agent-change | 담당 설계사를 바꾸고 싶을 때 알아둘 점
 old-policy-claim | 오래전에 가입한 보험으로도 청구할 수 있을까
 claim-without-agent | 담당자 없이 혼자 보험금 청구할 때
+integrated-policy-cancel-all | 통합보험 해지하면 보장이 다 없어질까
+main-contract-minimum-amount | 주계약은 왜 최소 금액으로 넣을까
+cancel-main-keep-riders | 주계약만 해지하고 특약 남길 수 있을까
+mandatory-riders-cannot-remove | 필수 가입 특약은 왜 못 빼나요
+integrated-vs-comprehensive-terms | 통합보험과 종합보험, 같은 말일까
 parents-hospitalized | 부모님 입원 보험, 먼저 확인할 것 정리
 child-hospitalized | 아이 입원 보험 청구, 순서대로 정리
 spouse-diagnosed | 배우자 암 진단 보험, 가족이 확인할 것
